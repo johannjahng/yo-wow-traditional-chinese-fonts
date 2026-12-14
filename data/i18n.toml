@@ -57,10 +57,10 @@ zh-TW = "回報問題或建議"
 zh-CN = "反馈问题或建议"
 en = "Report a problem or suggest something"
 
-[author]
-zh-TW = "作者：Johann 約翰"
-zh-CN = "作者：Johann 约翰"
-en = "By Johann 約翰"
+[copyright]
+zh-TW = "© 2027 Johann 約翰"
+zh-CN = "© 2027 Johann 约翰"
+en = "© 2027 Johann 約翰"
 
 [footer_license]
 zh-TW = "網站與指令以 AGPL-3.0 授權；每套字型依它自己的授權。"

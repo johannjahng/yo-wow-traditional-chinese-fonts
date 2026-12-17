@@ -10,7 +10,8 @@ coverage figures or the site's headings.
 
 It writes data/downloads.json (each download's SHA-256 and size), data/resolved.json (the file
 that replaces each game font file, per family and weight, and how much of each client's characters
-it covers), data/previews.json and the preview fonts in site/static/preview/. Downloads are kept in
+it covers), data/previews.json and the preview fonts in site/static/preview/, and the site's own
+heading and title fonts in site/static/fonts/. Downloads are kept in
 .cache/ so a second run only fetches what changed.
 """
 
@@ -39,6 +40,8 @@ from yo_wow_fonts import wow  # noqa: E402
 CACHE = ROOT / ".cache"
 PREVIEW_DIR = ROOT / "site" / "static" / "preview"
 DISPLAY_URL = "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf"
+TITLE_URL = "https://raw.githubusercontent.com/mant0u0/MantouSans/v1.013/Font/MantouSans-Regular.ttf"
+TITLE_SC_URL = "https://raw.githubusercontent.com/maoken-fonts/unbounded-sans/v1.100/fonts/UnboundedSans-Regular.ttf"
 TAR = pathlib.Path(r"C:\Windows\System32\tar.exe") if sys.platform == "win32" else pathlib.Path("bsdtar")
 
 
@@ -357,6 +360,32 @@ def main() -> None:
     )
     (fonts_dir / "display.txt").write_text("".join(sorted(set(chars))) + "\n", encoding="utf-8")
     print(f"display font: {len(set(chars))} characters, {(fonts_dir / 'display.woff2').stat().st_size // 1024} KiB")
+
+    # The title fonts for the site's name: MantouSans, with the name's characters in every language,
+    # and Unbounded Sans, built from the same Dela Gothic, for the Simplified ones MantouSans lacks.
+    names = set("".join(tomllib.loads((ROOT / "data" / "i18n.toml").read_text(encoding="utf-8"))["site_name"].values()))
+    src = fetch(TITLE_URL, "MantouSans-Regular.ttf")
+    have = "".join(sorted(names & {chr(c) for c in font_cmap(src)}))
+    sc_src = fetch(TITLE_SC_URL, "UnboundedSans-Regular.ttf")
+    sc_have = "".join(sorted((names - set(have)) & {chr(c) for c in font_cmap(sc_src)}))
+    make_preview(
+        sc_src,
+        sc_have,
+        "title-sc",
+        f"Subset of UnboundedSans-Regular from {TITLE_SC_URL}, renamed as its license asks.",
+        fonts_dir / "title-sc.woff2",
+        "YoTitleSC",
+    )
+    make_preview(
+        src,
+        have,
+        "title",
+        f"Subset of MantouSans-Regular from {TITLE_URL}, renamed as its license asks.",
+        fonts_dir / "title.woff2",
+        "YoTitle",
+    )
+    (fonts_dir / "title.txt").write_text(have + sc_have + "\n", encoding="utf-8")
+    print(f"title fonts: {len(have)} + {len(sc_have)} characters")
 
 
 if __name__ == "__main__":

@@ -27,7 +27,7 @@
 <body class="page-root">
 <main class="root-choice">
   {% for code, dir in langs.items() %}
-  <p><a class="display" href="{{ dir }}/" lang="{{ code }}">{{ titles[code] }} · {{ names[code] }}</a></p>
+  <p><a class="display site-title" href="{{ dir }}/" lang="{{ code }}">{{ titles[code] }} · {{ names[code] }}</a></p>
   {% endfor %}
 </main>
 </body>

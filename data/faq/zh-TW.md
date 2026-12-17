@@ -107,6 +107,10 @@ Nowar 系列和更紗黑體是 `.7z` 壓縮檔。Windows 11 內建的工具就�
 
 有些字型沒有韓文字母（例如台北黑體和霞鶩系列），有些簡體字不齊（例如芫荽）。這些語言的檔案會保留遊戲預設字型，所以韓文的名字仍然看得到。
 
+### 想新增字型怎麼辦？
+
+歡迎到 GitHub [開一個 issue](https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/issues/new) 告訴作者，寫上字型的名稱和官方網站或下載頁的連結。
+
 ### Medium 和 Regular 選哪一個？
 
 遊戲字通常很小，Medium 比 Regular 稍粗，在小字和描邊下比較清楚；Regular 比較細緻。可以到「自訂與預覽」比較看看。有些字型只有一種粗細，就只列那一種。

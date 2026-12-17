@@ -107,6 +107,10 @@ No. World of Warcraft draws with one font per font file and doesn't borrow missi
 
 Some fonts have no Korean letters (Taipei Sans and the LXGW fonts, for example), and some lack Simplified characters (Iansui). Those languages' files keep the game's own fonts, so Korean names still show.
 
+### How do I suggest another font?
+
+[Open an issue on GitHub](https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/issues/new) and tell the author the font's name, with a link to its official site or download page.
+
 ### Medium or Regular?
 
 Game text is usually small. Medium is a little heavier than Regular and stays clearer at small sizes and with outlines; Regular looks finer. Compare them in Mix and preview. Fonts with a single weight list just that one.

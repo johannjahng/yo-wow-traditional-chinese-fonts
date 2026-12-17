@@ -17,6 +17,11 @@ zh-TW = "一行指令，換掉魔獸世界的遊戲字型"
 zh-CN = "一行命令，换掉魔兽世界的游戏字体"
 en = "Swap World of Warcraft's fonts with one line of PowerShell"
 
+[og_alt]
+zh-TW = "Yo 魔獸世界字型：一行指令，換掉魔獸世界的遊戲字型。下方列出源泉圓體、霞鶩文楷、源雲明體、台北黑體和源樣黑體。"
+zh-CN = "Yo 魔兽世界字体：一行命令，换掉魔兽世界的游戏字体。下方列出源泉圆体、霞鹜文楷、源云明体、台北黑体和源样黑体。"
+en = "Yo WoW Fonts: swap World of Warcraft's fonts with one line of PowerShell. Below are the names of five of its fonts, each in its own font."
+
 [nav_fonts]
 zh-TW = "字型"
 zh-CN = "字体"
@@ -636,15 +641,15 @@ zh-TW = "內文使用 justfont 的 jf open 粉圓（SIL OFL 1.1，漢字改自 M
 zh-CN = "正文使用 justfont 的 jf open 粉圆（SIL OFL 1.1，汉字改自 MOTOYA 以 Apache-2.0 授权的 Kosugi Maru）的子集，每种语言只含它页面上的字，并依授权改名。"
 en = "Body text uses subsets of jf open huninn by justfont (SIL OFL 1.1, its Chinese characters from Kosugi Maru by MOTOYA under Apache-2.0), each holding only its language's characters, renamed as the license asks."
 
-[credits_previews]
-zh-TW = "字型範例和預覽用的是各字型的子集，只含範例文字，依各自的授權改名，並保留原本的著作權與授權資訊。"
-zh-CN = "字体示例和预览用的是各字体的子集，只含示例文字，依各自的授权改名，并保留原本的著作权与授权信息。"
-en = "The samples and the preview use subsets of each font that hold only the sample text, renamed as each license asks, with their copyright and license notices kept."
-
 [credits_mono]
 zh-TW = "指令和程式碼使用 GitHub 的 Monaspace Krypton（SIL OFL 1.1）的子集，只含英文字母、數字和標點，並依授權改名；其中的中文使用內文字型。"
 zh-CN = "命令和代码使用 GitHub 的 Monaspace Krypton（SIL OFL 1.1）的子集，只含英文字母、数字和标点，并依授权改名；其中的中文使用正文字体。"
 en = "Commands and code use a subset of Monaspace Krypton by GitHub (SIL OFL 1.1) with Latin letters, digits and punctuation only, renamed as its license asks; Chinese in them uses the body font."
+
+[credits_previews]
+zh-TW = "字型範例和預覽用的是各字型的子集，只含範例文字，依各自的授權改名，並保留原本的著作權與授權資訊。"
+zh-CN = "字体示例和预览用的是各字体的子集，只含示例文字，依各自的授权改名，并保留原本的著作权与授权信息。"
+en = "The samples and the preview use subsets of each font that hold only the sample text, renamed as each license asks, with their copyright and license notices kept."
 
 [credits_thanks]
 zh-TW = "致謝"

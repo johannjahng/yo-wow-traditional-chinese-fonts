@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ titles["zh-TW"] }} · {{ titles["zh-CN"] }} · {{ titles["en"] }}</title>
 <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+<meta name="description" content="{{ og.hero_lead }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ og.site_name }}">
+<meta property="og:title" content="{{ titles["zh-TW"] }} · {{ titles["en"] }}">
+<meta property="og:description" content="{{ og.hero_lead }}">
+<meta property="og:url" content="{{ site_url }}">
+<meta property="og:image" content="{{ site_url }}static/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ og.og_alt }}">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="static/css/site.css">
 {% for code, dir in langs.items() %}
 <link rel="alternate" hreflang="{{ code }}" href="{{ dir }}/">

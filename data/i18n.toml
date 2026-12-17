@@ -631,6 +631,11 @@ zh-TW = "中文標題使用源流明體（But Ko，SIL OFL 1.1）的子集，只
 zh-CN = "中文标题使用源流明体（But Ko，SIL OFL 1.1）的子集，只含网站用到的字，并依授权改名。"
 en = "Chinese headings use a subset of GenRyu Serif (But Ko, SIL OFL 1.1) with only the characters the site uses, renamed as its license asks."
 
+[credits_body]
+zh-TW = "內文使用 justfont 的 jf open 粉圓（SIL OFL 1.1，漢字改自 MOTOYA 以 Apache-2.0 授權的 Kosugi Maru）的子集，每種語言只含它頁面上的字，並依授權改名。"
+zh-CN = "正文使用 justfont 的 jf open 粉圆（SIL OFL 1.1，汉字改自 MOTOYA 以 Apache-2.0 授权的 Kosugi Maru）的子集，每种语言只含它页面上的字，并依授权改名。"
+en = "Body text uses subsets of jf open huninn by justfont (SIL OFL 1.1, its Chinese characters from Kosugi Maru by MOTOYA under Apache-2.0), each holding only its language's characters, renamed as the license asks."
+
 [credits_previews]
 zh-TW = "字型範例和預覽用的是各字型的子集，只含範例文字，依各自的授權改名，並保留原本的著作權與授權資訊。"
 zh-CN = "字体示例和预览用的是各字体的子集，只含示例文字，依各自的授权改名，并保留原本的著作权与授权信息。"

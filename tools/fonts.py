@@ -42,6 +42,7 @@ PREVIEW_DIR = ROOT / "site" / "static" / "preview"
 DISPLAY_URL = "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf"
 TITLE_URL = "https://raw.githubusercontent.com/mant0u0/MantouSans/v1.013/Font/MantouSans-Regular.ttf"
 TITLE_SC_URL = "https://raw.githubusercontent.com/maoken-fonts/unbounded-sans/v1.100/fonts/UnboundedSans-Regular.ttf"
+BODY_URL = "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf"
 TAR = pathlib.Path(r"C:\Windows\System32\tar.exe") if sys.platform == "win32" else pathlib.Path("bsdtar")
 
 
@@ -386,6 +387,24 @@ def main() -> None:
     )
     (fonts_dir / "title.txt").write_text(have + sc_have + "\n", encoding="utf-8")
     print(f"title fonts: {len(have)} + {len(sc_have)} characters")
+
+    # The body font: jf open huninn, one subset per language with every character of its pages.
+    # Characters it lacks fall back to the system's fonts.
+    src = fetch(BODY_URL, "jf-openhuninn-2.1.ttf")
+    body_has = {chr(c) for c in font_cmap(src)}
+    for folder, text in site.body_text(CACHE / "site").items():
+        make_preview(
+            src,
+            text + ascii_chars,
+            f"body-{folder}",
+            f"Subset of jf-openhuninn-2.1 from {BODY_URL}, renamed as its license asks.",
+            fonts_dir / f"body-{folder}.woff2",
+            f"YoBody {folder}",
+        )
+        (fonts_dir / f"body-{folder}.txt").write_text(text, encoding="utf-8")
+        lacks = "".join(c for c in text if ord(c) > 0x2E7F and c not in body_has)
+        size = (fonts_dir / f"body-{folder}.woff2").stat().st_size // 1024
+        print(f"body font {folder}: {size} KiB, lacks {len(lacks)}: {lacks}")
 
 
 if __name__ == "__main__":

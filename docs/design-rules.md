@@ -1,0 +1,40 @@
+# Design Rules
+
+## Commands
+
+- Every install and remove command is one line that can be pasted into
+  PowerShell and run as is, on any computer: it finds the game by itself, from
+  Battle.net's install records or the registry, never from a fixed path.
+- A command shows a progress bar while it downloads, with the size and speed, so
+  that a slow download doesn't look stuck.
+- The game versions are Retail (正式版, 正式服), Classic (經典版, 怀旧服) and
+  World of Warcraft: Forever (永恆, 无限). Where the commands differ by version,
+  a tab per version switches between them.
+- A command replaces only the font files of the client languages whose
+  characters the font covers, and leaves the others as the game has them, so
+  that no font needs Warcraft Font Merger first.
+- There is one remove command for every font, and it restores the files the
+  install replaced.
+- Next to each command, a `.cmd` file runs it for people who would rather
+  double-click a file than open PowerShell.
+
+## Site
+
+- The site is in Traditional Chinese, Simplified Chinese and English, listed in
+  that order.
+- It looks like classic World of Warcraft: dark framed panels, gold headings,
+  parchment and red buttons, drawn in CSS without the game's art. English
+  headings use Goodmountain.
+- The font list has a table of contents that follows the reader down the page.
+- A font with both Medium and Regular offers both, Medium first; a font with
+  only one weight offers that one.
+- On the Chinese pages, a font with a Chinese name shows that name.
+- Every font links to its official source, where its original files can be
+  downloaded.
+- The site links to the GitHub repository and its issues, and names the author,
+  Johann 約翰. A page of its own lists every font's license and the credits.
+- The preview page lets each part of the game, such as quests and chat, have its
+  own font and weight, or all share one, previews it live, and makes the command
+  for it.
+
+[Back to the README](../README.md)

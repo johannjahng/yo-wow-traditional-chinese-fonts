@@ -1,0 +1,642 @@
+# The site's text in Traditional Chinese (zh-TW), Simplified Chinese (zh-CN) and English (en).
+# {game} in the script messages is the game version's full name; {0}, {1} and {2} are filled in
+# by the script.
+
+[lang_name]
+zh-TW = "繁體中文"
+zh-CN = "简体中文"
+en = "English"
+
+[site_name]
+zh-TW = "Yo 魔獸字型"
+zh-CN = "Yo 魔兽字体"
+en = "Yo WoW Fonts"
+
+[site_tagline]
+zh-TW = "一行指令，換掉魔獸世界的遊戲字型"
+zh-CN = "一行命令，换掉魔兽世界的游戏字体"
+en = "Swap World of Warcraft's fonts with one line of PowerShell"
+
+[nav_fonts]
+zh-TW = "字型"
+zh-CN = "字体"
+en = "Fonts"
+
+[nav_preview]
+zh-TW = "自訂與預覽"
+zh-CN = "自定义与预览"
+en = "Mix and preview"
+
+[nav_faq]
+zh-TW = "常見問題"
+zh-CN = "常见问题"
+en = "FAQ"
+
+[nav_credits]
+zh-TW = "授權與致謝"
+zh-CN = "授权与致谢"
+en = "Licenses and credits"
+
+[toc]
+zh-TW = "目錄"
+zh-CN = "目录"
+en = "Contents"
+
+[github]
+zh-TW = "GitHub 原始碼"
+zh-CN = "GitHub 源代码"
+en = "Source on GitHub"
+
+[issues]
+zh-TW = "回報問題或建議"
+zh-CN = "反馈问题或建议"
+en = "Report a problem or suggest something"
+
+[author]
+zh-TW = "作者：Johann 約翰"
+zh-CN = "作者：Johann 约翰"
+en = "By Johann 約翰"
+
+[footer_license]
+zh-TW = "網站與指令以 AGPL-3.0 授權；每套字型依它自己的授權。"
+zh-CN = "网站与命令以 AGPL-3.0 授权；每套字体依它自己的授权。"
+en = "The site and the commands are licensed under AGPL-3.0; each font under its own license."
+
+[footer_trademark]
+zh-TW = "魔獸世界（World of Warcraft）是 Blizzard Entertainment 的商標。本站與 Blizzard 無關。"
+zh-CN = "魔兽世界（World of Warcraft）是 Blizzard Entertainment 的商标。本站与 Blizzard 无关。"
+en = "World of Warcraft is a trademark of Blizzard Entertainment. This site is not affiliated with Blizzard."
+
+[flavor_retail]
+zh-TW = "正式版"
+zh-CN = "正式服"
+en = "Retail"
+
+[flavor_classic]
+zh-TW = "經典版"
+zh-CN = "怀旧服"
+en = "Classic"
+
+[flavor_forever]
+zh-TW = "永恆"
+zh-CN = "无限"
+en = "Forever"
+
+[game_retail]
+zh-TW = "魔獸世界正式版"
+zh-CN = "魔兽世界正式服"
+en = "World of Warcraft (Retail)"
+
+[game_classic]
+zh-TW = "魔獸世界經典版"
+zh-CN = "魔兽世界怀旧服"
+en = "World of Warcraft Classic"
+
+[game_forever]
+zh-TW = "魔獸世界：永恆"
+zh-CN = "魔兽世界：无限"
+en = "World of Warcraft: Forever"
+
+[flavor_note_classic]
+zh-TW = "經典版涵蓋《潘達利亞之謎》經典版、經典時代、《燃燒的遠征》週年紀念伺服器，以及中國大陸的泰坦時光服。"
+zh-CN = "怀旧服涵盖熊猫人之谜怀旧服、经典旧世、“燃烧的远征”周年纪念服，以及泰坦时光服。"
+en = "Classic covers Mists of Pandaria Classic, Classic Era, the Burning Crusade Anniversary realms and mainland China's Titan Reforged."
+
+[game_version]
+zh-TW = "遊戲版本"
+zh-CN = "游戏版本"
+en = "Game version"
+
+[copy]
+zh-TW = "複製"
+zh-CN = "复制"
+en = "Copy"
+
+[copied]
+zh-TW = "已複製"
+zh-CN = "已复制"
+en = "Copied"
+
+[download_cmd]
+zh-TW = "下載 .cmd"
+zh-CN = "下载 .cmd"
+en = "Download .cmd"
+
+[download_cmd_title]
+zh-TW = "下載一個執行這行指令的 .cmd 檔，雙擊即可執行"
+zh-CN = "下载一个运行这行命令的 .cmd 文件，双击即可运行"
+en = "Download a .cmd file that runs this command; double-click it to run"
+
+[weight]
+zh-TW = "粗細"
+zh-CN = "粗细"
+en = "Weight"
+
+[weight_Medium]
+zh-TW = "Medium（中）"
+zh-CN = "Medium（中）"
+en = "Medium"
+
+[weight_Regular]
+zh-TW = "Regular（標準）"
+zh-CN = "Regular（标准）"
+en = "Regular"
+
+[weight_SemiBold]
+zh-TW = "SemiBold（半粗）"
+zh-CN = "SemiBold（半粗）"
+en = "SemiBold"
+
+[group_sans]
+zh-TW = "黑體"
+zh-CN = "黑体"
+en = "Sans serif"
+
+[group_rounded]
+zh-TW = "圓體"
+zh-CN = "圆体"
+en = "Rounded"
+
+[group_serif]
+zh-TW = "明體與宋體"
+zh-CN = "明体与宋体"
+en = "Serif"
+
+[group_kai]
+zh-TW = "楷體與手寫"
+zh-CN = "楷体与手写"
+en = "Kai and handwriting"
+
+[group_nowar]
+zh-TW = "Nowar 有愛字型"
+zh-CN = "Nowar 有爱字体"
+en = "Nowar"
+
+[group_nowar_note]
+zh-TW = "Nowar 是專為魔獸世界製作的字型，每個遊戲字型檔都依它的用途另外調整過，例如聊天用較窄的字寬。"
+zh-CN = "Nowar 是专为魔兽世界制作的字体，每个游戏字体文件都依它的用途另外调整过，例如聊天用较窄的字宽。"
+en = "Nowar fonts are made for World of Warcraft: each game font file is tuned for its job, such as a narrower width for chat."
+
+[hero_lead]
+zh-TW = "選一套字型，把一行指令貼到 PowerShell 執行，就能換掉魔獸世界的遊戲字型。指令會自己找到遊戲，從字型的官方來源下載並核對檔案，支援正式版、經典版和永恆。"
+zh-CN = "选一套字体，把一行命令粘贴到 PowerShell 运行，就能换掉魔兽世界的游戏字体。命令会自己找到游戏，从字体的官方来源下载并核对文件，支持正式服、怀旧服和无限。"
+en = "Pick a font, paste one line into PowerShell, and World of Warcraft uses it. The command finds the game by itself, downloads the font from its official source and checks the file. It works for Retail, Classic and Forever."
+
+[howto]
+zh-TW = "使用方式"
+zh-CN = "使用方式"
+en = "How to use"
+
+[howto_steps]
+zh-TW = [
+  "關閉遊戲。",
+  "在下面挑一套字型和粗細，並在指令上方選你玩的遊戲版本。",
+  "按「複製」。在 Windows 的開始按鈕按右鍵，選「終端機」或「Windows PowerShell」，貼上指令後按 Enter。",
+  "看到「完成」後，重新啟動遊戲。",
+]
+zh-CN = [
+  "关闭游戏。",
+  "在下面挑一套字体和粗细，并在命令上方选你玩的游戏版本。",
+  "点“复制”。在 Windows 的开始按钮上点右键，选“终端”或“Windows PowerShell”，粘贴命令后按回车。",
+  "看到“完成”后，重新启动游戏。",
+]
+en = [
+  "Close the game.",
+  "Pick a font and weight below, and choose your game version above the command.",
+  "Click Copy. Right-click the Windows Start button, choose Terminal or Windows PowerShell, paste the command and press Enter.",
+  "When it says Done, start the game again.",
+]
+
+[howto_cmd]
+zh-TW = "不想用 PowerShell？按「下載 .cmd」，再雙擊下載的檔案，效果相同。"
+zh-CN = "不想用 PowerShell？点“下载 .cmd”，再双击下载的文件，效果相同。"
+en = "Rather not open PowerShell? Click Download .cmd and double-click the file you get; it does the same."
+
+[howto_safe]
+zh-TW = "指令只會改動遊戲的 Fonts 資料夾。字型只替換它字元齊全的語言，其餘保留遊戲預設；資料夾裡原本的檔案會先備份，移除時放回去。"
+zh-CN = "命令只会改动游戏的 Fonts 文件夹。字体只替换它字符齐全的语言，其余保留游戏默认；文件夹里原本的文件会先备份，移除时放回去。"
+en = "The command changes only the game's Fonts folder. A font replaces only the languages whose characters it fully covers; the rest keep the game's own fonts. Files already in the folder are backed up and put back when you remove the fonts."
+
+[uninstall]
+zh-TW = "移除字型，恢復預設"
+zh-CN = "移除字体，恢复默认"
+en = "Remove the fonts"
+
+[uninstall_lead]
+zh-TW = "這一行指令會移除這個網站安裝的任何字型，並放回原本的檔案。"
+zh-CN = "这一行命令会移除这个网站安装的任何字体，并放回原本的文件。"
+en = "This one command removes any font this site installed and puts the original files back."
+
+[fonts_heading]
+zh-TW = "字型"
+zh-CN = "字体"
+en = "Fonts"
+
+[author_label]
+zh-TW = "作者"
+zh-CN = "作者"
+en = "By"
+
+[license_label]
+zh-TW = "授權"
+zh-CN = "授权"
+en = "License"
+
+[version_label]
+zh-TW = "版本"
+zh-CN = "版本"
+en = "Version"
+
+[source_link]
+zh-TW = "官方網站，可下載原始字型檔"
+zh-CN = "官方网站，可下载原始字体文件"
+en = "Official site, where you can get the original font files"
+
+[download_size]
+zh-TW = "下載 {0}"
+zh-CN = "下载 {0}"
+en = "Downloads {0}"
+
+[covers]
+zh-TW = "替換的遊戲語言"
+zh-CN = "替换的游戏语言"
+en = "Game languages it replaces"
+
+[cov_tc]
+zh-TW = "繁中"
+zh-CN = "繁中"
+en = "Trad. Chinese"
+
+[cov_sc]
+zh-TW = "簡中"
+zh-CN = "简中"
+en = "Simp. Chinese"
+
+[cov_ko]
+zh-TW = "韓文"
+zh-CN = "韩文"
+en = "Korean"
+
+[cov_latin]
+zh-TW = "英文等"
+zh-CN = "英文等"
+en = "English etc."
+
+[cov_cyr]
+zh-TW = "俄文"
+zh-CN = "俄文"
+en = "Russian"
+
+[cov_kept]
+zh-TW = "沒打勾的語言保留遊戲預設字型。"
+zh-CN = "没打勾的语言保留游戏默认字体。"
+en = "Languages without a tick keep the game's own fonts."
+
+[rare_missing]
+zh-TW = "缺少部分罕用字：常用字齊全，但 Big5 只涵蓋 {0}，少見的字在遊戲裡會顯示成方框。"
+zh-CN = "缺少部分罕用字：常用字齐全，但 Big5 只涵盖 {0}，少见的字在游戏里会显示成方框。"
+en = "Some rare characters are missing: common ones are all there, but it covers only {0} of Big5, so rare characters show as boxes in the game."
+
+[latin_only]
+zh-TW = "只有英文字母，只會替換英文等西文版遊戲的字型。中文版遊戲要用它，得先用 Warcraft Font Merger 和中文字型合併，見常見問題。"
+zh-CN = "只有英文字母，只会替换英文等西文版游戏的字体。中文版游戏要用它，得先用 Warcraft Font Merger 和中文字体合并，见常见问题。"
+en = "It has Latin letters only, so it replaces the fonts of English and other Latin-script clients only. To use it in a Chinese client, merge it with a Chinese font in Warcraft Font Merger first; see the FAQ."
+
+[ipa_note]
+zh-TW = "以 IPA 字型授權發布。"
+zh-CN = "以 IPA 字体授权发布。"
+en = "Released under the IPA Font License."
+
+[sample_tc]
+zh-TW = "繁中"
+zh-CN = "繁中"
+en = "Traditional Chinese"
+
+[sample_sc]
+zh-TW = "簡中"
+zh-CN = "简中"
+en = "Simplified Chinese"
+
+[sample_en]
+zh-TW = "英文"
+zh-CN = "英文"
+en = "English"
+
+[sample_digits]
+zh-TW = "數字"
+zh-CN = "数字"
+en = "Digits"
+
+[sample_none]
+zh-TW = "不替換，保留遊戲預設字型"
+zh-CN = "不替换，保留游戏默认字体"
+en = "Not replaced; the game keeps its own font"
+
+[preview_title]
+zh-TW = "自訂與預覽"
+zh-CN = "自定义与预览"
+en = "Mix and preview"
+
+[preview_lead]
+zh-TW = "任務、聊天、滑鼠提示……遊戲的每個部分都能用不同字型。挑好之後即時預覽，下方會產生對應的安裝指令。"
+zh-CN = "任务、聊天、鼠标提示……游戏的每个部分都能用不同字体。挑好之后实时预览，下方会生成对应的安装命令。"
+en = "Quests, chat, tooltips: each part of the game can use its own font. Pick them, see the result at once, and copy the install command below."
+
+[preview_lang]
+zh-TW = "遊戲語言"
+zh-CN = "游戏语言"
+en = "Game language"
+
+[preview_lang_zhTW]
+zh-TW = "繁體中文"
+zh-CN = "繁体中文"
+en = "Traditional Chinese"
+
+[preview_lang_zhCN]
+zh-TW = "簡體中文"
+zh-CN = "简体中文"
+en = "Simplified Chinese"
+
+[preview_lang_enUS]
+zh-TW = "英文"
+zh-CN = "英文"
+en = "English"
+
+[preview_same]
+zh-TW = "所有部分使用同一套字型"
+zh-CN = "所有部分使用同一套字体"
+en = "Use one font for every part"
+
+[preview_all]
+zh-TW = "全部"
+zh-CN = "全部"
+en = "Everything"
+
+[preview_default]
+zh-TW = "遊戲預設"
+zh-CN = "游戏默认"
+en = "Game default"
+
+[preview_default_note]
+zh-TW = "選「遊戲預設」的部分不會被替換。預覽用一般字型代替遊戲預設字型。"
+zh-CN = "选“游戏默认”的部分不会被替换。预览用一般字体代替游戏默认字体。"
+en = "Parts set to Game default are left alone. The preview stands in a plain font for the game's own."
+
+[slot_zhTW_ui]
+zh-TW = "介面、名字、任務標題"
+zh-CN = "界面、名字、任务标题"
+en = "Interface, names, quest titles"
+
+[slot_zhTW_quest]
+zh-TW = "任務內文、傷害數字"
+zh-CN = "任务正文、伤害数字"
+en = "Quest text, damage numbers"
+
+[slot_zhTW_chat]
+zh-TW = "聊天、數字"
+zh-CN = "聊天、数字"
+en = "Chat, numbers"
+
+[slot_zhTW_tooltip]
+zh-TW = "滑鼠提示"
+zh-CN = "鼠标提示"
+en = "Tooltips"
+
+[slot_zhCN_ui]
+zh-TW = "介面、任務內文、名字"
+zh-CN = "界面、任务正文、名字"
+en = "Interface, quest text, names"
+
+[slot_zhCN_chat]
+zh-TW = "聊天、滑鼠提示"
+zh-CN = "聊天、鼠标提示"
+en = "Chat, tooltips"
+
+[slot_zhCN_damage]
+zh-TW = "傷害數字、數字"
+zh-CN = "伤害数字、数字"
+en = "Damage numbers, numbers"
+
+[slot_enUS_ui]
+zh-TW = "介面、任務內文、名字、滑鼠提示、傷害數字"
+zh-CN = "界面、任务正文、名字、鼠标提示、伤害数字"
+en = "Interface, quest text, names, tooltips, damage"
+
+[slot_enUS_chat]
+zh-TW = "聊天、數字"
+zh-CN = "聊天、数字"
+en = "Chat, numbers"
+
+[slot_enUS_title]
+zh-TW = "任務標題、書信"
+zh-CN = "任务标题、书信"
+en = "Quest titles, books"
+
+[slot_files]
+zh-TW = "遊戲字型檔：{0}"
+zh-CN = "游戏字体文件：{0}"
+en = "Game font files: {0}"
+
+[preview_quest]
+zh-TW = "任務"
+zh-CN = "任务"
+en = "Quest"
+
+[preview_objectives]
+zh-TW = "任務目標"
+zh-CN = "任务目标"
+en = "Objectives"
+
+[preview_chat]
+zh-TW = "聊天"
+zh-CN = "聊天"
+en = "Chat"
+
+[preview_note]
+zh-TW = "預覽用的字型只含範例文字。遊戲內的字級、行距和描邊會略有不同。"
+zh-CN = "预览用的字体只含示例文字。游戏内的字号、行距和描边会略有不同。"
+en = "The preview fonts hold only the sample text. Size, spacing and outlines in the game differ a little."
+
+[preview_command]
+zh-TW = "安裝指令"
+zh-CN = "安装命令"
+en = "Install command"
+
+[preview_nothing]
+zh-TW = "每個部分都是遊戲預設，沒有要安裝的字型。"
+zh-CN = "每个部分都是游戏默认，没有要安装的字体。"
+en = "Every part is set to Game default, so there is nothing to install."
+
+[open_in_preview]
+zh-TW = "在自訂與預覽中開啟"
+zh-CN = "在自定义与预览中打开"
+en = "Open in Mix and preview"
+
+[faq_title]
+zh-TW = "常見問題"
+zh-CN = "常见问题"
+en = "Frequently asked questions"
+
+[credits_title]
+zh-TW = "授權與致謝"
+zh-CN = "授权与致谢"
+en = "Licenses and credits"
+
+[back_to_top]
+zh-TW = "回到頂端"
+zh-CN = "回到顶部"
+en = "Back to top"
+
+[choose_language]
+zh-TW = "選擇語言"
+zh-CN = "选择语言"
+en = "Choose a language"
+
+# The script's messages.
+
+[msg_s]
+zh-TW = "正在尋找{game}……"
+zh-CN = "正在寻找{game}……"
+en = "Looking for {game}..."
+
+[msg_n]
+zh-TW = "找不到{game}。請先用 Battle.net 安裝遊戲，再執行一次。"
+zh-CN = "找不到{game}。请先用 Battle.net 安装游戏，再运行一次。"
+en = "Couldn't find {game}. Install the game with Battle.net, then run this again."
+
+[msg_f]
+zh-TW = "找到遊戲：{0}"
+zh-CN = "找到游戏：{0}"
+en = "Found the game: {0}"
+
+[msg_l]
+zh-TW = "下載 {0}/{1}：{2}"
+zh-CN = "下载 {0}/{1}：{2}"
+en = "Downloading {0}/{1}: {2}"
+
+[msg_p]
+zh-TW = "{0:N1} / {1:N1} MB，每秒 {2:N1} MB"
+zh-CN = "{0:N1} / {1:N1} MB，每秒 {2:N1} MB"
+en = "{0:N1} / {1:N1} MB, {2:N1} MB/s"
+
+[msg_h]
+zh-TW = "{0} 和預期的檔案不同，為了安全沒有安裝任何字型。請到網站回報問題。"
+zh-CN = "{0} 和预期的文件不同，为了安全没有安装任何字体。请到网站反馈问题。"
+en = "{0} isn't the file it should be, so nothing was installed. Please report this on the website."
+
+[msg_u]
+zh-TW = "正在取出字型……"
+zh-CN = "正在取出字体……"
+en = "Unpacking the fonts..."
+
+[msg_m]
+zh-TW = "下載的檔案裡找不到 {0}。請到網站回報問題。"
+zh-CN = "下载的文件里找不到 {0}。请到网站反馈问题。"
+en = "Couldn't find {0} in the download. Please report this on the website."
+
+[msg_z]
+zh-TW = "這台電腦無法解開 .7z 檔。請先安裝 7-Zip（https://www.7-zip.org），再執行一次。"
+zh-CN = "这台电脑无法解开 .7z 文件。请先安装 7-Zip（https://www.7-zip.org），再运行一次。"
+en = "This PC can't open .7z files. Install 7-Zip (https://www.7-zip.org), then run this again."
+
+[msg_i]
+zh-TW = "已安裝到 {0}"
+zh-CN = "已安装到 {0}"
+en = "Installed in {0}"
+
+[msg_ok]
+zh-TW = "完成！請重新啟動遊戲。"
+zh-CN = "完成！请重新启动游戏。"
+en = "Done! Restart the game."
+
+[msg_e]
+zh-TW = "沒有完成：{0}"
+zh-CN = "没有完成：{0}"
+en = "Not done: {0}"
+
+[msg_r]
+zh-TW = "{0}：移除了 {1} 個字型檔，放回了 {2} 個原本的檔案。"
+zh-CN = "{0}：移除了 {1} 个字体文件，放回了 {2} 个原本的文件。"
+en = "{0}: removed {1} font files and put back {2} original files."
+
+[msg_x]
+zh-TW = "{0} 裡沒有這個網站安裝的字型。"
+zh-CN = "{0} 里没有这个网站安装的字体。"
+en = "No fonts from this site in {0}."
+
+# The credits page.
+
+[credits_lead]
+zh-TW = "這個網站只提供安裝指令：字型都從作者的官方來源下載，著作權屬於各自的作者。"
+zh-CN = "这个网站只提供安装命令：字体都从作者的官方来源下载，著作权属于各自的作者。"
+en = "This site only provides the install commands: every font is downloaded from its author's official source, and its copyright stays with its authors."
+
+[credits_site]
+zh-TW = "本站"
+zh-CN = "本站"
+en = "This site"
+
+[credits_site_text]
+zh-TW = "網站、安裝與移除指令由 Johann 約翰製作，原始碼以 GNU Affero General Public License 3.0 授權。歡迎到 GitHub 回報問題或提出建議。"
+zh-CN = "网站、安装与移除命令由 Johann 约翰制作，源代码以 GNU Affero General Public License 3.0 授权。欢迎到 GitHub 反馈问题或提出建议。"
+en = "Johann 約翰 made the site and the install and remove commands. The source code is licensed under the GNU Affero General Public License 3.0. Problems and suggestions are welcome on GitHub."
+
+[credits_fonts]
+zh-TW = "字型"
+zh-CN = "字体"
+en = "Fonts"
+
+[credits_fonts_text]
+zh-TW = "這些字型大多以 SIL Open Font License 1.1 授權，霞鶩新晰黑、霞鶩晰黑、霞鶩新緻宋和霞鶩緻宋以 IPA 字型授權 1.0 授權。想要原始字型檔，請到各字型的官方網站下載。"
+zh-CN = "这些字体大多以 SIL Open Font License 1.1 授权，霞鹜新晰黑、霞鹜晰黑、霞鹜新致宋和霞鹜致宋以 IPA 字体授权 1.0 授权。想要原始字体文件，请到各字体的官方网站下载。"
+en = "Most of these fonts are licensed under the SIL Open Font License 1.1; LXGW Neo XiHei, LXGW XiHei, LXGW Neo ZhiSong and LXGW ZhiSong under the IPA Font License 1.0. For the original font files, go to each font's official site."
+
+[credits_source]
+zh-TW = "官方網站"
+zh-CN = "官方网站"
+en = "Official site"
+
+[credits_site_fonts]
+zh-TW = "網站使用的字型"
+zh-CN = "网站使用的字体"
+en = "Fonts on this site"
+
+[credits_goodmountain]
+zh-TW = "英文標題使用 Hermann S Designs 的 Goodmountain，依它的授權原樣使用網頁字型檔。"
+zh-CN = "英文标题使用 Hermann S Designs 的 Goodmountain，依它的授权原样使用网页字体文件。"
+en = "English headings use Goodmountain by Hermann S Designs, its web font file unchanged, as its license allows."
+
+[credits_display]
+zh-TW = "中文標題使用源流明體（But Ko，SIL OFL 1.1）的子集，只含網站用到的字，並依授權改名。"
+zh-CN = "中文标题使用源流明体（But Ko，SIL OFL 1.1）的子集，只含网站用到的字，并依授权改名。"
+en = "Chinese headings use a subset of GenRyu Serif (But Ko, SIL OFL 1.1) with only the characters the site uses, renamed as its license asks."
+
+[credits_previews]
+zh-TW = "字型範例和預覽用的是各字型的子集，只含範例文字，依各自的授權改名，並保留原本的著作權與授權資訊。"
+zh-CN = "字体示例和预览用的是各字体的子集，只含示例文字，依各自的授权改名，并保留原本的著作权与授权信息。"
+en = "The samples and the preview use subsets of each font that hold only the sample text, renamed as each license asks, with their copyright and license notices kept."
+
+[credits_thanks]
+zh-TW = "致謝"
+zh-CN = "致谢"
+en = "Thanks"
+
+[credits_thanks_items]
+zh-TW = [
+  "每套字型的作者，以及 Adobe、Google、Fontworks、IPA 等釋出原始字型的單位。",
+  "<a href=\"https://github.com/nowar-fonts\">Nowar Typeface</a> 的 Cyano Hao：Nowar 字型包與 <a href=\"https://github.com/nowar-fonts/Warcraft-Font-Merger\">Warcraft Font Merger</a>。",
+  "<a href=\"https://github.com/Gethe/wow-ui-source\">Gethe/wow-ui-source</a>：遊戲介面原始碼，讓我們查到每個字型檔的用途。",
+  "<a href=\"https://github.com/fonttools/fonttools\">fontTools</a>：用來檢查字元與製作預覽字型。",
+]
+zh-CN = [
+  "每套字体的作者，以及 Adobe、Google、Fontworks、IPA 等释出原始字体的单位。",
+  "<a href=\"https://github.com/nowar-fonts\">Nowar Typeface</a> 的 Cyano Hao：Nowar 字体包与 <a href=\"https://github.com/nowar-fonts/Warcraft-Font-Merger\">Warcraft Font Merger</a>。",
+  "<a href=\"https://github.com/Gethe/wow-ui-source\">Gethe/wow-ui-source</a>：游戏界面源代码，让我们查到每个字体文件的用途。",
+  "<a href=\"https://github.com/fonttools/fonttools\">fontTools</a>：用来检查字符与制作预览字体。",
+]
+en = [
+  "The authors of every font, and Adobe, Google, Fontworks, IPA and the others who released the fonts they build on.",
+  "Cyano Hao of <a href=\"https://github.com/nowar-fonts\">Nowar Typeface</a>, for the Nowar packs and <a href=\"https://github.com/nowar-fonts/Warcraft-Font-Merger\">Warcraft Font Merger</a>.",
+  "<a href=\"https://github.com/Gethe/wow-ui-source\">Gethe/wow-ui-source</a>, the game's interface code, which shows what each font file is for.",
+  "<a href=\"https://github.com/fonttools/fonttools\">fontTools</a>, for checking characters and making the preview fonts.",
+]

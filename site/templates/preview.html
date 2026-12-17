@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+{% from "macros.html" import command %}
+{% block title %}{{ t.preview_title }} · {{ t.site_name }}{% endblock %}
+{% block main %}
+<section class="hero hero-small">
+  <h1 class="display">{{ t.preview_title }}</h1>
+  <p class="lead">{{ t.preview_lead }}</p>
+</section>
+
+<div class="builder">
+  <form class="panel controls" id="controls" autocomplete="off">
+    <label class="field">
+      <span class="field-label">{{ t.preview_lang }}</span>
+      <select id="game-lang">
+        {% for gl in ("zhTW", "zhCN", "enUS") %}
+        <option value="{{ gl }}"{% if gl == game_lang %} selected{% endif %}>{{ t['preview_lang_' ~ gl] }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" id="same" checked> {{ t.preview_same }}</label>
+    <div id="slots" class="slots"></div>
+    <p class="quiet">{{ t.preview_default_note }}</p>
+  </form>
+
+  <div class="scene" id="scene" aria-label="{{ t.preview_title }}">
+    <div class="world">
+      <div class="np np-enemy">
+        <span class="np-name" data-c="names" data-i="2"></span>
+        <span class="np-bar"><span></span></span>
+      </div>
+      <span class="dmg dmg-a" data-c="damage" data-i="0"></span>
+      <span class="dmg dmg-b" data-c="damage" data-i="1"></span>
+      <span class="dmg dmg-crit" data-c="damage" data-i="2"></span>
+      <div class="np np-friend">
+        <span class="np-name" data-c="names" data-i="0"></span>
+        <span class="np-guild" data-c="names" data-i="1"></span>
+      </div>
+    </div>
+    <div class="quest">
+      <p class="quest-title" data-c="title"></p>
+      <p class="quest-body" data-c="body"></p>
+      <p class="quest-heading" data-c="heading"></p>
+      <ul class="quest-objectives">
+        <li data-c="objectives" data-i="0"></li>
+        <li data-c="objectives" data-i="1"></li>
+      </ul>
+      <p class="quest-reward" data-c="reward"></p>
+      <div class="quest-buttons">
+        <span class="wow-btn" data-c="buttons" data-i="0"></span>
+        <span class="wow-btn" data-c="buttons" data-i="1"></span>
+      </div>
+    </div>
+    <div class="tooltip">
+      <p class="tt-name" data-c="tooltip" data-i="0"></p>
+      <p data-c="tooltip" data-i="1"></p>
+      <p class="tt-row"><span data-c="tooltip" data-i="2"></span><span data-c="tooltip" data-i="3"></span></p>
+      <p data-c="tooltip" data-i="4"></p>
+      <p data-c="tooltip" data-i="5"></p>
+      <p data-c="tooltip" data-i="6"></p>
+      <p class="tt-green" data-c="tooltip" data-i="7"></p>
+      <p data-c="tooltip" data-i="8"></p>
+      <p class="tt-sell" data-c="tooltip" data-i="9"></p>
+    </div>
+    <div class="chat" data-c="chat"></div>
+    <div class="actionbar">
+      <span class="slot s1"><span class="count" data-c="counts" data-i="0"></span></span>
+      <span class="slot s2"><span class="count" data-c="counts" data-i="1"></span></span>
+      <span class="slot s3"></span>
+      <span class="slot s4"></span>
+    </div>
+  </div>
+</div>
+<p class="quiet preview-note">{{ t.preview_note }}</p>
+
+<section class="panel" id="install">
+  <h2 class="display">{{ t.preview_command }}</h2>
+  {{ command("custom", "", t, flavors) }}
+  <p class="nothing quiet" hidden>{{ t.preview_nothing }}</p>
+</section>
+
+<template id="slot-row">
+  <fieldset class="slot-row">
+    <legend class="slot-label"></legend>
+    <p class="slot-files quiet"></p>
+    <div class="slot-controls">
+      <select class="slot-family"></select>
+      <select class="slot-weight"></select>
+    </div>
+  </fieldset>
+</template>
+{% endblock %}
+{% block data %}
+<script id="yo-data" type="application/json">{{ data | json | safe }}</script>
+<script id="yo-preview" type="application/json">{{ preview_text | json | safe }}</script>
+{% endblock %}
+{% block scripts %}<script src="{{ root }}static/js/preview.js?v={{ v }}"></script>{% endblock %}

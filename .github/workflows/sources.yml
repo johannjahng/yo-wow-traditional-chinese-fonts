@@ -1,0 +1,19 @@
+# Checks every week that the fonts' downloads haven't changed, since the commands refuse a changed
+# file. A failed run means tools/fonts.py has to record the new files.
+name: Sources
+
+on:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+      - run: uv run python tools/check_sources.py

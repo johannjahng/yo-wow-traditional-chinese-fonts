@@ -1,0 +1,21 @@
+# Runs the tests on Windows, where the commands run, builds the site and checks the Markdown.
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+      - run: uv sync --locked
+      - run: uv run pytest
+      - run: uv run python tools/build.py
+      - run: uvx rumdl@0.4.2 check .

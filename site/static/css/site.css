@@ -19,6 +19,11 @@
   font-display: swap;
 }
 @font-face {
+  font-family: "YoMono";
+  src: url("../fonts/mono.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
   font-family: "YoDisplay";
   src: url("../fonts/display.woff2") format("woff2");
   font-display: swap;
@@ -39,7 +44,7 @@
   --parchment: #ead9b4;
   --ink: #2b1a08;
   --display: "Goodmountain", "YoDisplay", "LiSu", "STLiti", "KaiTi", "DFKai-SB", serif;
-  --mono: "Cascadia Mono", Consolas, "Courier New", monospace;
+  --mono: "YoMono", "YoBodyEN", "Cascadia Mono", Consolas, monospace;
   color-scheme: dark;
 }
 
@@ -58,6 +63,8 @@ body {
     var(--bg);
   min-height: 100vh;
 }
+html:lang(zh-TW) { --mono: "YoMono", "YoBodyTW", "Microsoft JhengHei", monospace; }
+html:lang(zh-CN) { --mono: "YoMono", "YoBodyCN", "Microsoft YaHei", monospace; }
 :lang(zh-TW) body, body:lang(zh-TW) { font-family: "YoBodyTW", "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", "Heiti TC", sans-serif; }
 :lang(zh-CN) body, body:lang(zh-CN) { font-family: "YoBodyCN", "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Heiti SC", sans-serif; }
 

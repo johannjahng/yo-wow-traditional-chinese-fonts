@@ -45,6 +45,10 @@ DISPLAY_URL = (
     "%E7%8E%8B%E6%BC%A2%E5%AE%97%E4%B8%AD%E9%9A%B8%E6%9B%B8%E7%B9%81.ttf"
 )
 BODY_URL = "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf"
+MONO_URL = (
+    "https://raw.githubusercontent.com/githubnext/monaspace/v1.400/fonts/Web%20Fonts/Static%20Web%20Fonts/"
+    "Monaspace%20Krypton/MonaspaceKrypton-Regular.woff2"
+)
 TAR = pathlib.Path(r"C:\Windows\System32\tar.exe") if sys.platform == "win32" else pathlib.Path("bsdtar")
 
 
@@ -367,6 +371,20 @@ def main() -> None:
     (fonts_dir / "display.txt").write_text("".join(sorted(set(chars))) + "\n", encoding="utf-8")
     lacks = "".join(sorted(set(chars) - set(have)))
     print(f"display font: {len(have)} characters, lacks {lacks or '-'}")
+
+    # The monospace font for commands and code: Monaspace Krypton, with Latin letters, digits and
+    # punctuation. Chinese in the commands falls back to the page's body font, in the CSS.
+    src = fetch(MONO_URL, "MonaspaceKrypton-Regular.woff2")
+    mono = ascii_chars + "".join(map(chr, range(0xA0, 0x100))) + "".join(map(chr, range(0x2010, 0x2060))) + "←↑→↓"
+    make_preview(
+        src,
+        mono,
+        "mono",
+        f"Subset of {src.name} from {MONO_URL}, made by tools/fonts.py and renamed as its license asks.",
+        fonts_dir / "mono.woff2",
+        "YoMono",
+    )
+    print(f"mono font: {(fonts_dir / 'mono.woff2').stat().st_size // 1024} KiB")
 
     # The body font: jf open huninn, one subset per language with every character of its pages.
     # Characters it lacks fall back to the system's fonts.

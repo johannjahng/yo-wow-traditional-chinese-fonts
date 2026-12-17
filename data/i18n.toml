@@ -621,6 +621,11 @@ zh-TW = "英文標題使用 Hermann S Designs 的 Goodmountain，依它的授權
 zh-CN = "英文标题使用 Hermann S Designs 的 Goodmountain，依它的授权原样使用网页字体文件。"
 en = "English headings use Goodmountain by Hermann S Designs, its web font file unchanged, as its license allows."
 
+[credits_title_font]
+zh-TW = "網站名稱使用饅頭黑體（Mant0u，改自 Artakana 的 Dela Gothic One）的子集，它缺的簡體字用同樣源自 Dela Gothic 的标小智无界黑補上。兩者都是 SIL OFL 1.1，子集只含網站名稱的字，並依授權改名。"
+zh-CN = "网站名称使用馒头黑体（Mant0u，改自 Artakana 的 Dela Gothic One）的子集，它缺的简体字用同样源自 Dela Gothic 的标小智无界黑补上。两者都是 SIL OFL 1.1，子集只含网站名称的字，并依授权改名。"
+en = "The site's name uses a subset of MantouSans (Mant0u, from Dela Gothic One by Artakana), with the Simplified characters it lacks from Unbounded Sans, also built from Dela Gothic. Both are SIL OFL 1.1; the subsets hold only the name's characters and are renamed as the licenses ask."
+
 [credits_display]
 zh-TW = "中文標題使用源流明體（But Ko，SIL OFL 1.1）的子集，只含網站用到的字，並依授權改名。"
 zh-CN = "中文标题使用源流明体（But Ko，SIL OFL 1.1）的子集，只含网站用到的字，并依授权改名。"

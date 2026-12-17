@@ -17,7 +17,7 @@
 <a class="skip" href="#main">{{ t.toc }}</a>
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="brand display" href="{{ root }}{{ folder }}/">{{ t.site_name }}</a>
+    <a class="brand display site-title" href="{{ root }}{{ folder }}/">{{ t.site_name }}</a>
     <nav class="mainnav" aria-label="{{ t.toc }}">
       {% for key, label in (("index", t.nav_fonts), ("preview", t.nav_preview), ("faq", t.nav_faq), ("credits", t.nav_credits)) %}
       <a class="display{% if key == page %} current{% endif %}" href="{{ root }}{{ folder }}/{{ pages[key] }}"{% if key == page %} aria-current="page"{% endif %}>{{ label }}</a>

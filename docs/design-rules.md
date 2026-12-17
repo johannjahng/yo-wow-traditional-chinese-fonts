@@ -26,8 +26,8 @@
 - The site's name is Yo 魔獸世界字型 in Traditional Chinese, Yo 魔兽世界字体 in
   Simplified Chinese and Yo WoW Fonts in English.
 - It looks like classic World of Warcraft: dark framed panels, gold headings,
-  parchment and red buttons, drawn in CSS without the game's art. English
-  headings use Goodmountain.
+  parchment and red buttons, drawn in CSS without the game's art. The site's
+  name uses MantouSans (饅頭黑體), and English headings use Goodmountain.
 - The font list has a table of contents that follows the reader down the page.
 - A font with both Medium and Regular offers both, Medium first; a font with
   only one weight offers that one.

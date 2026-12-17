@@ -1,6 +1,6 @@
 # Yo WoW Fonts
 
-Yo WoW Fonts (Yo 魔獸字型) is a website with PowerShell one-liners that replace
+Yo WoW Fonts (Yo 魔獸世界字型) is a website with PowerShell one-liners that replace
 World of Warcraft's fonts with Chinese fonts, for Retail, Classic and
 World of Warcraft: Forever. It is for players who want a different font in the
 game, Traditional Chinese players first. The site is in Traditional Chinese,

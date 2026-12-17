@@ -21,7 +21,10 @@
 ## Site
 
 - The site is in Traditional Chinese, Simplified Chinese and English, listed in
-  that order.
+  that order. In Chinese it calls Traditional Chinese 傳統中文, or 傳中 for
+  short (传统中文 and 传中 on the Simplified Chinese pages).
+- The site's name is Yo 魔獸世界字型 in Traditional Chinese, Yo 魔兽世界字体 in
+  Simplified Chinese and Yo WoW Fonts in English.
 - It looks like classic World of Warcraft: dark framed panels, gold headings,
   parchment and red buttons, drawn in CSS without the game's art. English
   headings use Goodmountain.

@@ -3,13 +3,13 @@
 # by the script.
 
 [lang_name]
-zh-TW = "繁體中文"
+zh-TW = "傳統中文"
 zh-CN = "简体中文"
 en = "English"
 
 [site_name]
-zh-TW = "Yo 魔獸字型"
-zh-CN = "Yo 魔兽字体"
+zh-TW = "Yo 魔獸世界字型"
+zh-CN = "Yo 魔兽世界字体"
 en = "Yo WoW Fonts"
 
 [site_tagline]
@@ -263,8 +263,8 @@ zh-CN = "替换的游戏语言"
 en = "Game languages it replaces"
 
 [cov_tc]
-zh-TW = "繁中"
-zh-CN = "繁中"
+zh-TW = "傳中"
+zh-CN = "传中"
 en = "Trad. Chinese"
 
 [cov_sc]
@@ -308,8 +308,8 @@ zh-CN = "以 IPA 字体授权发布。"
 en = "Released under the IPA Font License."
 
 [sample_tc]
-zh-TW = "繁中"
-zh-CN = "繁中"
+zh-TW = "傳中"
+zh-CN = "传中"
 en = "Traditional Chinese"
 
 [sample_sc]
@@ -348,8 +348,8 @@ zh-CN = "游戏语言"
 en = "Game language"
 
 [preview_lang_zhTW]
-zh-TW = "繁體中文"
-zh-CN = "繁体中文"
+zh-TW = "傳統中文"
+zh-CN = "传统中文"
 en = "Traditional Chinese"
 
 [preview_lang_zhCN]

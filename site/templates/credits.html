@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}{{ t.credits_title }} · {{ t.site_name }}{% endblock %}
+{% block main %}
+<section class="hero hero-small">
+  <h1 class="display">{{ t.credits_title }}</h1>
+  <p class="lead">{{ t.credits_lead }}</p>
+</section>
+
+<section class="panel prose" id="site">
+  <h2 class="display">{{ t.credits_site }}</h2>
+  <p>{{ t.credits_site_text }}</p>
+  <p><a href="{{ repo }}">{{ repo }}</a> · <a href="{{ repo }}/blob/main/LICENSE">GNU AGPL-3.0</a> · <a href="{{ repo }}/issues">{{ t.issues }}</a></p>
+</section>
+
+<section class="panel prose" id="fonts">
+  <h2 class="display">{{ t.credits_fonts }}</h2>
+  <p>{{ t.credits_fonts_text }}</p>
+  <div class="table-wrap">
+  <table class="credits-table">
+    <thead><tr><th>{{ t.nav_fonts }}</th><th>{{ t.author_label }}</th><th>{{ t.license_label }}</th><th>{{ t.credits_source }}</th></tr></thead>
+    <tbody>
+    {% for fam in families %}
+    <tr>
+      <td><span class="display">{{ fam.name[lang] }}</span>{% if fam.name[lang] != fam.name.en %}<br><span class="quiet" lang="en">{{ fam.name.en }}</span>{% endif %}</td>
+      <td>{{ fam.author[lang] }}</td>
+      <td><a href="{{ fam.license_url }}">{{ "IPA Font License 1.0" if fam.license == "IPA" else "SIL OFL 1.1" }}</a></td>
+      <td><a href="{{ fam.source }}">{{ fam.source.split('//')[1].rstrip('/') }}</a>{% for s in fam.sources %}<br><a href="{{ s }}">{{ s.split('//')[1] }}</a>{% endfor %}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="panel prose" id="site-fonts">
+  <h2 class="display">{{ t.credits_site_fonts }}</h2>
+  <ul>
+    <li>{{ t.credits_goodmountain }} <a href="https://github.com/Hermann-S-Designs/Goodmountain">github.com/Hermann-S-Designs/Goodmountain</a> · <a href="{{ root }}static/fonts/Goodmountain-LICENSE.md">{{ t.license_label }}</a></li>
+    <li>{{ t.credits_display }}</li>
+    <li>{{ t.credits_previews }}</li>
+  </ul>
+</section>
+
+<section class="panel prose" id="thanks">
+  <h2 class="display">{{ t.credits_thanks }}</h2>
+  <ul>
+    {% for item in t.credits_thanks_items %}<li>{{ item | safe }}</li>{% endfor %}
+  </ul>
+  <p class="quiet">{{ t.footer_trademark }}</p>
+</section>
+{% endblock %}

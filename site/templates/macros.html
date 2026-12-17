@@ -1,0 +1,26 @@
+{% macro command(kind, text, t, flavors, family="", weight="", size="") %}
+<div class="cmd" data-kind="{{ kind }}"{% if family %} data-family="{{ family }}" data-weight="{{ weight }}"{% endif %}>
+  <div class="cmd-bar">
+    <span class="cmd-label">{{ t.game_version }}</span>
+    <div class="tabs" role="tablist" aria-label="{{ t.game_version }}">
+      {% for f in flavors %}
+      <button type="button" role="tab" class="tab" data-flavor="{{ f }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ t['flavor_' ~ f] }}</button>
+      {% endfor %}
+    </div>
+  </div>
+  <pre class="cmd-text" tabindex="0"><code>{{ text }}</code></pre>
+  <div class="cmd-actions">
+    <button type="button" class="btn copy">{{ t["copy"] }}</button>
+    <button type="button" class="btn btn-quiet download" title="{{ t.download_cmd_title }}">{{ t.download_cmd }}</button>
+    {% if size %}<span class="cmd-size">{{ t.download_size.format(size) }}</span>{% endif %}
+  </div>
+</div>
+{% endmacro %}
+
+{% macro toc_list(items) %}
+<ol>
+  {% for item in items %}
+  <li><a href="#{{ item.id }}">{{ item.name }}</a>{% if item.children %}{{ toc_list(item.children) }}{% endif %}</li>
+  {% endfor %}
+</ol>
+{% endmacro %}

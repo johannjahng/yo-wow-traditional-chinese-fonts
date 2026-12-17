@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+{% from "macros.html" import command, toc_list %}
+{% block layout_class %} with-toc{% endblock %}
+{% block toc %}
+<aside class="toc" id="toc">
+  <nav aria-label="{{ t.toc }}">
+    <p class="toc-title display">{{ t.toc }}</p>
+    <ol>
+      <li><a href="#howto">{{ t.howto }}</a></li>
+      <li><a href="#uninstall">{{ t.uninstall }}</a></li>
+      {% for group, cards in groups %}
+      <li><a href="#group-{{ group }}">{{ t['group_' ~ group] }}</a>
+        <ol>
+          {% for c in cards %}<li><a href="#{{ c.family.id }}">{{ c.name }}</a></li>{% endfor %}
+        </ol>
+      </li>
+      {% endfor %}
+    </ol>
+  </nav>
+</aside>
+{% endblock %}
+{% block main %}
+<section class="hero">
+  <h1 class="display">{{ t.site_name }}</h1>
+  <p class="tagline display">{{ t.site_tagline }}</p>
+  <p class="lead">{{ t.hero_lead }}</p>
+</section>
+
+<section class="panel" id="howto">
+  <h2 class="display">{{ t.howto }}</h2>
+  <ol class="steps">
+    {% for step in t.howto_steps %}<li>{{ step }}</li>{% endfor %}
+  </ol>
+  <p>{{ t.howto_cmd }}</p>
+  <p class="quiet">{{ t.howto_safe }}</p>
+  <p class="quiet">{{ t.flavor_note_classic }}</p>
+</section>
+
+<section class="panel" id="uninstall">
+  <h2 class="display">{{ t.uninstall }}</h2>
+  <p>{{ t.uninstall_lead }}</p>
+  {{ command("uninstall", uninstall.retail, t, flavors) }}
+</section>
+
+{% for group, cards in groups %}
+<section class="group" id="group-{{ group }}">
+  <h2 class="display group-title">{{ t['group_' ~ group] }}</h2>
+  {% if group == "nowar" %}<p class="group-note">{{ t.group_nowar_note }}</p>{% endif %}
+  {% for c in cards %}
+  {% set fam = c.family %}
+  <article class="font-card panel" id="{{ fam.id }}" data-family="{{ fam.id }}">
+    <header class="font-head">
+      <h3 class="display">{{ c.name }}</h3>
+      {% if c.en != c.name %}<p class="font-en" lang="en">{{ c.en }}</p>{% endif %}
+    </header>
+    <dl class="meta">
+      <div><dt>{{ t.author_label }}</dt><dd>{{ fam.author[lang] }}</dd></div>
+      <div><dt>{{ t.license_label }}</dt><dd><a href="{{ fam.license_url }}">{{ fam.license }}</a></dd></div>
+      <div><dt>{{ t.version_label }}</dt><dd>{{ fam.version }}</dd></div>
+      <div class="meta-source"><dt class="sr">{{ t.source_link }}</dt><dd><a href="{{ fam.source }}">{{ t.source_link }}</a>{% for s in fam.sources %} · <a href="{{ s }}">{{ s.split('/')[-1] }}</a>{% endfor %}</dd></div>
+    </dl>
+    {% if c.weights | length > 1 %}
+    <div class="weights" role="group" aria-label="{{ t.weight }}">
+      <span class="weights-label">{{ t.weight }}</span>
+      {% for w in c.weights %}
+      <button type="button" class="chip" data-weight="{{ w.name }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ t['weight_' ~ w.name] }}</button>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="weights"><span class="weights-label">{{ t.weight }}</span><span class="chip static">{{ t['weight_' ~ c.weights[0].name] }}</span></p>
+    {% endif %}
+    {% set w0 = c.weights[0] %}
+    <div class="samples">
+      <p class="sample" data-target="blei00d"><span class="sample-label">{{ t.sample_tc }}</span><span class="sample-text" lang="zh-TW">{{ card_samples.zhTW }}</span></p>
+      <p class="sample" data-target="ARKai_T"><span class="sample-label">{{ t.sample_sc }}</span><span class="sample-text" lang="zh-CN">{{ card_samples.zhCN }}</span></p>
+      <p class="sample" data-target="FRIZQT__"><span class="sample-label">{{ t.sample_en }}</span><span class="sample-text" lang="en">{{ card_samples.enUS }}</span></p>
+      <p class="sample" data-target="FRIZQT__"><span class="sample-label">{{ t.sample_digits }}</span><span class="sample-text" lang="en">{{ card_samples.digits }}</span></p>
+    </div>
+    <p class="covers"><span class="covers-label">{{ t.covers }}</span>
+      {% for g in ("tc", "sc", "latin", "cyr", "ko") %}
+      <span class="cov {{ 'yes' if g in w0.groups else 'no' }}" data-group="{{ g }}">{{ t['cov_' ~ g] }}</span>
+      {% endfor %}
+      {% if w0.groups | length < 5 %}<span class="quiet">{{ t.cov_kept }}</span>{% endif %}
+    </p>
+    {% for note in c.notes %}<p class="note">{{ note }}</p>{% endfor %}
+    {{ command("install", w0.command, t, flavors, fam.id, w0.name, w0.size) }}
+    <p class="card-foot"><a class="to-preview" href="preview/#all={{ fam.id }}:{{ w0.name }}">{{ t.open_in_preview }} →</a></p>
+  </article>
+  {% endfor %}
+</section>
+{% endfor %}
+{% endblock %}
+{% block data %}<script id="yo-data" type="application/json">{{ data | json | safe }}</script>{% endblock %}

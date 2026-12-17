@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ titles["zh-TW"] }} · {{ titles["zh-CN"] }} · {{ titles["en"] }}</title>
+<link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="static/css/site.css">
+{% for code, dir in langs.items() %}
+<link rel="alternate" hreflang="{{ code }}" href="{{ dir }}/">
+{% endfor %}
+<script>
+(function () {
+  var langs = navigator.languages || [navigator.language || ""];
+  var dir = "en";
+  for (var i = 0; i < langs.length; i++) {
+    var l = String(langs[i]).toLowerCase();
+    if (/^zh-(cn|sg|hans)/.test(l)) { dir = "zh-cn"; break; }
+    if (/^zh/.test(l)) { dir = "zh-tw"; break; }
+    if (/^en/.test(l)) { dir = "en"; break; }
+  }
+  try { dir = localStorage.getItem("yo-lang") || dir; } catch (e) {}
+  location.replace(dir + "/" + location.hash);
+})();
+</script>
+</head>
+<body class="page-root">
+<main class="root-choice">
+  {% for code, dir in langs.items() %}
+  <p><a class="display" href="{{ dir }}/" lang="{{ code }}">{{ titles[code] }} · {{ names[code] }}</a></p>
+  {% endfor %}
+</main>
+</body>
+</html>

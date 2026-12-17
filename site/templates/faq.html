@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% from "macros.html" import toc_list %}
+{% block title %}{{ t.faq_title }} · {{ t.site_name }}{% endblock %}
+{% block layout_class %} with-toc{% endblock %}
+{% block toc %}
+<aside class="toc" id="toc">
+  <nav aria-label="{{ t.toc }}">
+    <p class="toc-title display">{{ t.toc }}</p>
+    {{ toc_list(faq_toc) }}
+  </nav>
+</aside>
+{% endblock %}
+{% block main %}
+<section class="hero hero-small">
+  <h1 class="display">{{ t.faq_title }}</h1>
+</section>
+<article class="panel prose faq">
+{{ faq_html | safe }}
+</article>
+{% endblock %}

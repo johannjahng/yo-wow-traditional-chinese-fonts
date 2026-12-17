@@ -5,6 +5,9 @@ Run it after changing data/fonts.toml or data/samples.toml:
 
     uv run --group fonts python tools/fonts.py
 
+With --skip-previews it leaves the preview fonts as they are, for a change that touches only the
+coverage figures or the site's headings.
+
 It writes data/downloads.json (each download's SHA-256 and size), data/resolved.json (the file
 that replaces each game font file, per family and weight, and how much of each client's characters
 it covers), data/previews.json and the preview fonts in site/static/preview/. Downloads are kept in
@@ -61,10 +64,10 @@ HANGUL = {c for c in codes("euc_kr", range(0xB0, 0xC9), list(range(0xA1, 0xFF)))
 ASCII = set(range(0x20, 0x7F))
 LATIN1 = set(range(0xC0, 0x100)) - {0xD7, 0xF7}
 CYRILLIC = set(range(0x410, 0x450)) | {0x401, 0x451}
+KANA = set(range(0x3041, 0x3097)) | set(range(0x30A1, 0x30FB)) | {0x30FC}
 PUNCT = {ord(c) for c in "，。、：；！？「」（）《》…"}
 
 
-KANA = set(range(0x3041, 0x3097)) | set(range(0x30A1, 0x30FB)) | {0x30FC}
 def share(have: set[int], need: set[int]) -> float:
     return round(len(have & need) / len(need), 4)
 
@@ -79,10 +82,10 @@ def metrics(cmap: set[int]) -> dict[str, float]:
         "ascii": share(cmap, ASCII),
         "latin1": share(cmap, LATIN1),
         "cyrillic": share(cmap, CYRILLIC),
+        "kana": share(cmap, KANA),
         "punct": share(cmap, PUNCT),
     }
 
-        "kana": share(cmap, KANA),
 
 def covers(group: str, m: dict[str, float]) -> bool:
     if m["ascii"] < 0.99:
@@ -270,9 +273,11 @@ def main() -> None:
 
     lang_chars = {lang: texts(samples, lang) for lang in ("zhTW", "zhCN", "enUS")}
     ascii_chars = "".join(map(chr, sorted(ASCII)))
+    skip_previews = "--skip-previews" in sys.argv[1:]
     PREVIEW_DIR.mkdir(parents=True, exist_ok=True)
-    for old in PREVIEW_DIR.glob("*.woff2"):
-        old.unlink()
+    if not skip_previews:
+        for old in PREVIEW_DIR.glob("*.woff2"):
+            old.unlink()
 
     resolved: dict = {}
     previews: dict = {}
@@ -307,7 +312,7 @@ def main() -> None:
             # language the preview draws with it.
             need: dict[tuple[str, str], set[str]] = {}
             for target, lang in preview_targets().items():
-                if target in targets:
+                if target in targets and not skip_previews:
                     need.setdefault(tuple(targets[target]), set()).add(lang)
             for (url, member), langs in need.items():
                 chars = (
@@ -330,9 +335,10 @@ def main() -> None:
     )
     dump("downloads.json", downloads)
     dump("resolved.json", resolved)
-    dump("previews.json", previews)
-    size = sum(p.stat().st_size for p in PREVIEW_DIR.glob("*.woff2"))
-    print(f"{len(made)} preview fonts, {size // 1024} KiB")
+    if not skip_previews:
+        dump("previews.json", previews)
+        size = sum(p.stat().st_size for p in PREVIEW_DIR.glob("*.woff2"))
+        print(f"{len(made)} preview fonts, {size // 1024} KiB")
 
     # The display font for the site's Chinese headings: GenRyu Serif, with the characters the
     # pages put in elements of the class "display".

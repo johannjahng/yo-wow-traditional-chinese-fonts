@@ -33,7 +33,9 @@ To look at the site, serve `_site/` and open it in a browser, for example with
 
 `tools/fonts.py` downloads about 1 GB of fonts into `.cache/` the first time.
 Run it after changing `data/fonts.toml` or `data/samples.toml`, or when the
-build says the heading font lacks a character, and commit what it writes.
+build says the heading font lacks a character, and commit what it writes. With
+`--skip-previews` it leaves the preview fonts as they are, which is enough when
+only the site's text or the coverage figures change.
 
 ## Testing Instructions
 

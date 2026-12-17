@@ -1,0 +1,6358 @@
+{
+ "noto-sans-cjk": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/SC/NotoSansSC-Medium.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/SC/NotoSansSC-Medium.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/SC/NotoSansSC-Medium.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Medium.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Medium.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Medium.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Medium.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 0.8967,
+     "big5": 0.5437,
+     "gb_1": 0.6498,
+     "gb": 0.5647,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/SC/NotoSansSC-Regular.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/SC/NotoSansSC-Regular.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/SC/NotoSansSC-Regular.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Regular.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Regular.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Regular.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Regular.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 0.8967,
+     "big5": 0.5437,
+     "gb_1": 0.6498,
+     "gb": 0.5647,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "genyo-gothic": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "genki-gothic": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "genseki-gothic": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "taipei-sans": {
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "bKAI00M": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "bHEI00M": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "bHEI01B": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "ARKai_T": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "ARKai_C": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "ARHei": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "skurri": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ],
+    "ARIALN": [
+     "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  }
+ },
+ "sarasa-ui": {
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "2002": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "2002B": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "skurri": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z",
+     "SarasaUiTC-Regular.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "lxgw-neo-xihei": {
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "ARHei": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  }
+ },
+ "lxgw-xihei": {
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "ARHei": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  }
+ },
+ "xihei-partner": {
+  "Regular": {
+   "targets": {
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/lxgw/XiHeiPartner/d57e84bbb8aea78b60d5c3e88e010e6c91ae8583/TTF/XiHeiPartner-Regular.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/lxgw/XiHeiPartner/d57e84bbb8aea78b60d5c3e88e010e6c91ae8583/TTF/XiHeiPartner-Regular.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/lxgw/XiHeiPartner/d57e84bbb8aea78b60d5c3e88e010e6c91ae8583/TTF/XiHeiPartner-Regular.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 0.0,
+     "big5": 0.0,
+     "gb_1": 0.0,
+     "gb": 0.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 0.0,
+     "punct": 0.0714
+    },
+    "sc": {
+     "big5_1": 0.0,
+     "big5": 0.0,
+     "gb_1": 0.0,
+     "gb": 0.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 0.0,
+     "punct": 0.0714
+    },
+    "ko": {
+     "big5_1": 0.0,
+     "big5": 0.0,
+     "gb_1": 0.0,
+     "gb": 0.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 0.0,
+     "punct": 0.0714
+    },
+    "latin": {
+     "big5_1": 0.0,
+     "big5": 0.0,
+     "gb_1": 0.0,
+     "gb": 0.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 0.0,
+     "punct": 0.0714
+    },
+    "cyr": {
+     "big5_1": 0.0,
+     "big5": 0.0,
+     "gb_1": 0.0,
+     "gb": 0.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 0.0,
+     "punct": 0.0714
+    }
+   },
+   "missing": [
+    "blei00d",
+    "bKAI00M",
+    "arheiuhk_bd",
+    "bHEI00M",
+    "bHEI01B",
+    "ARKai_T",
+    "ARKai_C",
+    "ARHei",
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext",
+    "FRIZQT___CYR",
+    "MORPHEUS_CYR",
+    "SKURRI_CYR",
+    "ARIALN"
+   ]
+  }
+ },
+ "gensen-rounded": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "genyo-min": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "genki-min": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "genwan-min": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "genryu-min": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "2002": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "2002B": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "K_Damage": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "lxgw-neo-zhisong": {
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "ARHei": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  }
+ },
+ "lxgw-zhisong": {
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "ARHei": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  }
+ },
+ "lxgw-wenkai": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf",
+     ""
+    ],
+    "ARHei": [
+     "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf",
+     ""
+    ],
+    "ARHei": [
+     "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  }
+ },
+ "lxgw-zhenkai": {
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "ARHei": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  }
+ },
+ "lxgw-bright": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightGB/LXGWBrightGB-Medium.ttf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightGB/LXGWBrightGB-Medium.ttf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightGB/LXGWBrightGB-Medium.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightGB/LXGWBrightGB-Regular.ttf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightGB/LXGWBrightGB-Regular.ttf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightGB/LXGWBrightGB-Regular.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  }
+ },
+ "klee-one-tc": {
+  "SemiBold": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "ARHei": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 0.9844,
+     "big5": 0.5919,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 0.9844,
+     "big5": 0.5919,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 0.9844,
+     "big5": 0.5919,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 0.9844,
+     "big5": 0.5919,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 0.9844,
+     "big5": 0.5919,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  }
+ },
+ "iansui": {
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ],
+    "skurri": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip",
+     "Iansui-Regular.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 0.9913,
+     "big5": 0.6265,
+     "gb_1": 0.7249,
+     "gb": 0.6604,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 0.9913,
+     "big5": 0.6265,
+     "gb_1": 0.7249,
+     "gb": 0.6604,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 0.9913,
+     "big5": 0.6265,
+     "gb_1": 0.7249,
+     "gb": 0.6604,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 0.9913,
+     "big5": 0.6265,
+     "gb_1": 0.7249,
+     "gb": 0.6604,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 0.9913,
+     "big5": 0.6265,
+     "gb_1": 0.7249,
+     "gb": 0.6604,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "ARKai_T",
+    "ARKai_C",
+    "ARHei",
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  }
+ },
+ "lxgw-marker-gothic": {
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "2002": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "2002B": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "skurri": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
+     "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 0.6644,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 0.6644,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 0.6644,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 0.6644,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 0.6644,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "nowar-sans": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "nowar-rounded": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "nowar-serif": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 0.0,
+     "big5": 0.0,
+     "gb_1": 0.0,
+     "gb": 0.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 0.0714
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 0.0,
+     "big5": 0.0,
+     "gb_1": 0.0,
+     "gb": 0.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 0.0714
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "nowar-neo-sans": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "nowar-cnc": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 0.0,
+     "big5": 0.0,
+     "gb_1": 0.0,
+     "gb": 0.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 0.0714
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 0.0,
+     "big5": 0.0,
+     "gb_1": 0.0,
+     "gb": 0.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 0.0714
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "nowar-din": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "nowar-din-cursive": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/blei00d.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/bKAI00M.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/arheiuhk_bd.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/bHEI00M.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/bHEI01B.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/ARKai_T.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/ARKai_C.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/ARHei.ttf"
+    ],
+    "2002": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/2002.ttf"
+    ],
+    "2002B": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/2002B.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/K_Damage.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/K_Pagetext.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/FRIZQT__.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/MORPHEUS.ttf"
+    ],
+    "skurri": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/skurri.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/FRIZQT___CYR.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/MORPHEUS_CYR.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/SKURRI_CYR.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z",
+     "Fonts/ARIALN.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ }
+}

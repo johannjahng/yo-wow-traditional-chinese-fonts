@@ -1,0 +1,62 @@
+# Sample text for the font list and the preview, per client language. The preview fonts on the
+# site hold only these characters, so run tools/fonts.py again after changing any of them.
+
+[card]
+zhTW = "勇敢的冒險者，請把這封信送到山腳下的鐵匠舖。"
+zhCN = "勇敢的冒险者，请把这封信送到山脚下的铁匠铺。"
+enUS = "Brave adventurer, take this letter to the smith below the hill."
+digits = "0123456789  12,345  98.6%  12:34"
+
+[zhTW]
+title = "遺失的鐵匠鎚"
+heading = "任務目標"
+body = "「我的鎚子昨晚被狗頭人偷走了！沒有它，我什麼也打不出來。冒險者，你能到西邊的礦坑把它找回來嗎？」"
+objectives = ["找回鐵匠鎚：0/1", "擊敗狗頭人礦工：3/8"]
+reward = "獎勵：12 金 34 銀 56 銅"
+buttons = ["接受", "放棄"]
+chat = [
+  ["guild", "[公會] [艾琳]：今晚八點出團，記得帶藥水！"],
+  ["trade", "[交易] [洛克]：收購鐵礦石，一組 25 銀，私訊報價。"],
+  ["party", "[隊伍] [米拉]：我先開怪，補師注意我的血量。"],
+  ["loot", "你獲得了物品：[符文布]x5。"],
+]
+tooltip = ["迅捷之靴", "拾取後綁定", "腳", "布甲", "142 點護甲", "+15 敏捷", "+12 耐力", "裝備：移動速度提高 8%。", "需要等級 60", "售價：1 金 20 銀"]
+damage = ["12,345", "6,789", "致命一擊！"]
+names = ["艾琳", "<北風之誓>", "狗頭人礦工"]
+counts = ["20", "5"]
+
+[zhCN]
+title = "遗失的铁匠锤"
+heading = "任务目标"
+body = "“我的锤子昨晚被狗头人偷走了！没有它，我什么也打不出来。冒险者，你能到西边的矿坑把它找回来吗？”"
+objectives = ["找回铁匠锤：0/1", "击败狗头人矿工：3/8"]
+reward = "奖励：12 金 34 银 56 铜"
+buttons = ["接受", "放弃"]
+chat = [
+  ["guild", "[公会] [艾琳]：今晚八点出团，记得带药水！"],
+  ["trade", "[交易] [洛克]：收购铁矿石，一组 25 银，私聊报价。"],
+  ["party", "[队伍] [米拉]：我先开怪，奶妈注意我的血量。"],
+  ["loot", "你获得了物品：[符文布]x5。"],
+]
+tooltip = ["迅捷之靴", "拾取后绑定", "脚", "布甲", "142 点护甲", "+15 敏捷", "+12 耐力", "装备：移动速度提高 8%。", "需要等级 60", "售价：1 金 20 银"]
+damage = ["12,345", "6,789", "暴击！"]
+names = ["艾琳", "<北风之誓>", "狗头人矿工"]
+counts = ["20", "5"]
+
+[enUS]
+title = "The Missing Hammer"
+heading = "Quest Objectives"
+body = "\"Kobolds stole my hammer last night! Without it I can't forge a thing. Adventurer, will you get it back from the mine to the west?\""
+objectives = ["Hammer recovered: 0/1", "Kobold Miner slain: 3/8"]
+reward = "Reward: 12g 34s 56c"
+buttons = ["Accept", "Decline"]
+chat = [
+  ["guild", "[Guild] [Elin]: Raid at eight tonight, bring potions!"],
+  ["trade", "[Trade] [Rok]: Buying iron ore, 25s a stack. Whisper me."],
+  ["party", "[Party] [Mira]: I'll pull. Healer, watch my health."],
+  ["loot", "You receive loot: [Runecloth]x5."],
+]
+tooltip = ["Boots of Swiftness", "Binds when picked up", "Feet", "Cloth", "142 Armor", "+15 Agility", "+12 Stamina", "Equip: Increases movement speed by 8%.", "Requires Level 60", "Sell Price: 1g 20s"]
+damage = ["12,345", "6,789", "Critical!"]
+names = ["Elin", "<Oath of the North Wind>", "Kobold Miner"]
+counts = ["20", "5"]

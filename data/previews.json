@@ -1,0 +1,613 @@
+{
+ "noto-sans-cjk": {
+  "Medium": {
+   "blei00d": "noto-sans-cjk-medium-000.woff2",
+   "FRIZQT__": "noto-sans-cjk-medium-000.woff2",
+   "bKAI00M": "noto-sans-cjk-medium-000.woff2",
+   "arheiuhk_bd": "noto-sans-cjk-medium-000.woff2",
+   "bHEI00M": "noto-sans-cjk-medium-000.woff2",
+   "ARIALN": "noto-sans-cjk-medium-000.woff2",
+   "MORPHEUS": "noto-sans-cjk-medium-000.woff2",
+   "ARKai_T": "noto-sans-cjk-medium-001.woff2",
+   "ARHei": "noto-sans-cjk-medium-001.woff2",
+   "ARKai_C": "noto-sans-cjk-medium-001.woff2"
+  },
+  "Regular": {
+   "blei00d": "noto-sans-cjk-regular-002.woff2",
+   "FRIZQT__": "noto-sans-cjk-regular-002.woff2",
+   "bKAI00M": "noto-sans-cjk-regular-002.woff2",
+   "arheiuhk_bd": "noto-sans-cjk-regular-002.woff2",
+   "bHEI00M": "noto-sans-cjk-regular-002.woff2",
+   "ARIALN": "noto-sans-cjk-regular-002.woff2",
+   "MORPHEUS": "noto-sans-cjk-regular-002.woff2",
+   "ARKai_T": "noto-sans-cjk-regular-003.woff2",
+   "ARHei": "noto-sans-cjk-regular-003.woff2",
+   "ARKai_C": "noto-sans-cjk-regular-003.woff2"
+  }
+ },
+ "genyo-gothic": {
+  "Medium": {
+   "blei00d": "genyo-gothic-medium-004.woff2",
+   "ARKai_T": "genyo-gothic-medium-004.woff2",
+   "FRIZQT__": "genyo-gothic-medium-004.woff2",
+   "bKAI00M": "genyo-gothic-medium-004.woff2",
+   "arheiuhk_bd": "genyo-gothic-medium-004.woff2",
+   "bHEI00M": "genyo-gothic-medium-004.woff2",
+   "ARHei": "genyo-gothic-medium-004.woff2",
+   "ARKai_C": "genyo-gothic-medium-004.woff2",
+   "ARIALN": "genyo-gothic-medium-004.woff2",
+   "MORPHEUS": "genyo-gothic-medium-004.woff2"
+  },
+  "Regular": {
+   "blei00d": "genyo-gothic-regular-005.woff2",
+   "ARKai_T": "genyo-gothic-regular-005.woff2",
+   "FRIZQT__": "genyo-gothic-regular-005.woff2",
+   "bKAI00M": "genyo-gothic-regular-005.woff2",
+   "arheiuhk_bd": "genyo-gothic-regular-005.woff2",
+   "bHEI00M": "genyo-gothic-regular-005.woff2",
+   "ARHei": "genyo-gothic-regular-005.woff2",
+   "ARKai_C": "genyo-gothic-regular-005.woff2",
+   "ARIALN": "genyo-gothic-regular-005.woff2",
+   "MORPHEUS": "genyo-gothic-regular-005.woff2"
+  }
+ },
+ "genki-gothic": {
+  "Medium": {
+   "blei00d": "genki-gothic-medium-006.woff2",
+   "ARKai_T": "genki-gothic-medium-006.woff2",
+   "FRIZQT__": "genki-gothic-medium-006.woff2",
+   "bKAI00M": "genki-gothic-medium-006.woff2",
+   "arheiuhk_bd": "genki-gothic-medium-006.woff2",
+   "bHEI00M": "genki-gothic-medium-006.woff2",
+   "ARHei": "genki-gothic-medium-006.woff2",
+   "ARKai_C": "genki-gothic-medium-006.woff2",
+   "ARIALN": "genki-gothic-medium-006.woff2",
+   "MORPHEUS": "genki-gothic-medium-006.woff2"
+  },
+  "Regular": {
+   "blei00d": "genki-gothic-regular-007.woff2",
+   "ARKai_T": "genki-gothic-regular-007.woff2",
+   "FRIZQT__": "genki-gothic-regular-007.woff2",
+   "bKAI00M": "genki-gothic-regular-007.woff2",
+   "arheiuhk_bd": "genki-gothic-regular-007.woff2",
+   "bHEI00M": "genki-gothic-regular-007.woff2",
+   "ARHei": "genki-gothic-regular-007.woff2",
+   "ARKai_C": "genki-gothic-regular-007.woff2",
+   "ARIALN": "genki-gothic-regular-007.woff2",
+   "MORPHEUS": "genki-gothic-regular-007.woff2"
+  }
+ },
+ "genseki-gothic": {
+  "Medium": {
+   "blei00d": "genseki-gothic-medium-008.woff2",
+   "ARKai_T": "genseki-gothic-medium-008.woff2",
+   "FRIZQT__": "genseki-gothic-medium-008.woff2",
+   "bKAI00M": "genseki-gothic-medium-008.woff2",
+   "arheiuhk_bd": "genseki-gothic-medium-008.woff2",
+   "bHEI00M": "genseki-gothic-medium-008.woff2",
+   "ARHei": "genseki-gothic-medium-008.woff2",
+   "ARKai_C": "genseki-gothic-medium-008.woff2",
+   "ARIALN": "genseki-gothic-medium-008.woff2",
+   "MORPHEUS": "genseki-gothic-medium-008.woff2"
+  },
+  "Regular": {
+   "blei00d": "genseki-gothic-regular-009.woff2",
+   "ARKai_T": "genseki-gothic-regular-009.woff2",
+   "FRIZQT__": "genseki-gothic-regular-009.woff2",
+   "bKAI00M": "genseki-gothic-regular-009.woff2",
+   "arheiuhk_bd": "genseki-gothic-regular-009.woff2",
+   "bHEI00M": "genseki-gothic-regular-009.woff2",
+   "ARHei": "genseki-gothic-regular-009.woff2",
+   "ARKai_C": "genseki-gothic-regular-009.woff2",
+   "ARIALN": "genseki-gothic-regular-009.woff2",
+   "MORPHEUS": "genseki-gothic-regular-009.woff2"
+  }
+ },
+ "taipei-sans": {
+  "Regular": {
+   "blei00d": "taipei-sans-regular-010.woff2",
+   "ARKai_T": "taipei-sans-regular-010.woff2",
+   "FRIZQT__": "taipei-sans-regular-010.woff2",
+   "bKAI00M": "taipei-sans-regular-010.woff2",
+   "arheiuhk_bd": "taipei-sans-regular-010.woff2",
+   "bHEI00M": "taipei-sans-regular-010.woff2",
+   "ARHei": "taipei-sans-regular-010.woff2",
+   "ARKai_C": "taipei-sans-regular-010.woff2",
+   "ARIALN": "taipei-sans-regular-010.woff2",
+   "MORPHEUS": "taipei-sans-regular-010.woff2"
+  }
+ },
+ "sarasa-ui": {
+  "Regular": {
+   "blei00d": "sarasa-ui-regular-011.woff2",
+   "ARKai_T": "sarasa-ui-regular-011.woff2",
+   "FRIZQT__": "sarasa-ui-regular-011.woff2",
+   "bKAI00M": "sarasa-ui-regular-011.woff2",
+   "arheiuhk_bd": "sarasa-ui-regular-011.woff2",
+   "bHEI00M": "sarasa-ui-regular-011.woff2",
+   "ARHei": "sarasa-ui-regular-011.woff2",
+   "ARKai_C": "sarasa-ui-regular-011.woff2",
+   "ARIALN": "sarasa-ui-regular-011.woff2",
+   "MORPHEUS": "sarasa-ui-regular-011.woff2"
+  }
+ },
+ "lxgw-neo-xihei": {
+  "Regular": {
+   "blei00d": "lxgw-neo-xihei-regular-012.woff2",
+   "ARKai_T": "lxgw-neo-xihei-regular-012.woff2",
+   "FRIZQT__": "lxgw-neo-xihei-regular-012.woff2",
+   "bKAI00M": "lxgw-neo-xihei-regular-012.woff2",
+   "arheiuhk_bd": "lxgw-neo-xihei-regular-012.woff2",
+   "bHEI00M": "lxgw-neo-xihei-regular-012.woff2",
+   "ARHei": "lxgw-neo-xihei-regular-012.woff2",
+   "ARKai_C": "lxgw-neo-xihei-regular-012.woff2",
+   "ARIALN": "lxgw-neo-xihei-regular-012.woff2",
+   "MORPHEUS": "lxgw-neo-xihei-regular-012.woff2"
+  }
+ },
+ "lxgw-xihei": {
+  "Regular": {
+   "blei00d": "lxgw-xihei-regular-013.woff2",
+   "ARKai_T": "lxgw-xihei-regular-013.woff2",
+   "FRIZQT__": "lxgw-xihei-regular-013.woff2",
+   "bKAI00M": "lxgw-xihei-regular-013.woff2",
+   "arheiuhk_bd": "lxgw-xihei-regular-013.woff2",
+   "bHEI00M": "lxgw-xihei-regular-013.woff2",
+   "ARHei": "lxgw-xihei-regular-013.woff2",
+   "ARKai_C": "lxgw-xihei-regular-013.woff2",
+   "ARIALN": "lxgw-xihei-regular-013.woff2",
+   "MORPHEUS": "lxgw-xihei-regular-013.woff2"
+  }
+ },
+ "xihei-partner": {
+  "Regular": {
+   "FRIZQT__": "xihei-partner-regular-014.woff2",
+   "MORPHEUS": "xihei-partner-regular-014.woff2"
+  }
+ },
+ "gensen-rounded": {
+  "Medium": {
+   "blei00d": "gensen-rounded-medium-015.woff2",
+   "ARKai_T": "gensen-rounded-medium-015.woff2",
+   "FRIZQT__": "gensen-rounded-medium-015.woff2",
+   "bKAI00M": "gensen-rounded-medium-015.woff2",
+   "arheiuhk_bd": "gensen-rounded-medium-015.woff2",
+   "bHEI00M": "gensen-rounded-medium-015.woff2",
+   "ARHei": "gensen-rounded-medium-015.woff2",
+   "ARKai_C": "gensen-rounded-medium-015.woff2",
+   "ARIALN": "gensen-rounded-medium-015.woff2",
+   "MORPHEUS": "gensen-rounded-medium-015.woff2"
+  },
+  "Regular": {
+   "blei00d": "gensen-rounded-regular-016.woff2",
+   "ARKai_T": "gensen-rounded-regular-016.woff2",
+   "FRIZQT__": "gensen-rounded-regular-016.woff2",
+   "bKAI00M": "gensen-rounded-regular-016.woff2",
+   "arheiuhk_bd": "gensen-rounded-regular-016.woff2",
+   "bHEI00M": "gensen-rounded-regular-016.woff2",
+   "ARHei": "gensen-rounded-regular-016.woff2",
+   "ARKai_C": "gensen-rounded-regular-016.woff2",
+   "ARIALN": "gensen-rounded-regular-016.woff2",
+   "MORPHEUS": "gensen-rounded-regular-016.woff2"
+  }
+ },
+ "genyo-min": {
+  "Medium": {
+   "blei00d": "genyo-min-medium-017.woff2",
+   "ARKai_T": "genyo-min-medium-017.woff2",
+   "FRIZQT__": "genyo-min-medium-017.woff2",
+   "bKAI00M": "genyo-min-medium-017.woff2",
+   "arheiuhk_bd": "genyo-min-medium-017.woff2",
+   "bHEI00M": "genyo-min-medium-017.woff2",
+   "ARHei": "genyo-min-medium-017.woff2",
+   "ARKai_C": "genyo-min-medium-017.woff2",
+   "ARIALN": "genyo-min-medium-017.woff2",
+   "MORPHEUS": "genyo-min-medium-017.woff2"
+  },
+  "Regular": {
+   "blei00d": "genyo-min-regular-018.woff2",
+   "ARKai_T": "genyo-min-regular-018.woff2",
+   "FRIZQT__": "genyo-min-regular-018.woff2",
+   "bKAI00M": "genyo-min-regular-018.woff2",
+   "arheiuhk_bd": "genyo-min-regular-018.woff2",
+   "bHEI00M": "genyo-min-regular-018.woff2",
+   "ARHei": "genyo-min-regular-018.woff2",
+   "ARKai_C": "genyo-min-regular-018.woff2",
+   "ARIALN": "genyo-min-regular-018.woff2",
+   "MORPHEUS": "genyo-min-regular-018.woff2"
+  }
+ },
+ "genki-min": {
+  "Medium": {
+   "blei00d": "genki-min-medium-019.woff2",
+   "ARKai_T": "genki-min-medium-019.woff2",
+   "FRIZQT__": "genki-min-medium-019.woff2",
+   "bKAI00M": "genki-min-medium-019.woff2",
+   "arheiuhk_bd": "genki-min-medium-019.woff2",
+   "bHEI00M": "genki-min-medium-019.woff2",
+   "ARHei": "genki-min-medium-019.woff2",
+   "ARKai_C": "genki-min-medium-019.woff2",
+   "ARIALN": "genki-min-medium-019.woff2",
+   "MORPHEUS": "genki-min-medium-019.woff2"
+  },
+  "Regular": {
+   "blei00d": "genki-min-regular-020.woff2",
+   "ARKai_T": "genki-min-regular-020.woff2",
+   "FRIZQT__": "genki-min-regular-020.woff2",
+   "bKAI00M": "genki-min-regular-020.woff2",
+   "arheiuhk_bd": "genki-min-regular-020.woff2",
+   "bHEI00M": "genki-min-regular-020.woff2",
+   "ARHei": "genki-min-regular-020.woff2",
+   "ARKai_C": "genki-min-regular-020.woff2",
+   "ARIALN": "genki-min-regular-020.woff2",
+   "MORPHEUS": "genki-min-regular-020.woff2"
+  }
+ },
+ "genwan-min": {
+  "Medium": {
+   "blei00d": "genwan-min-medium-021.woff2",
+   "ARKai_T": "genwan-min-medium-021.woff2",
+   "FRIZQT__": "genwan-min-medium-021.woff2",
+   "bKAI00M": "genwan-min-medium-021.woff2",
+   "arheiuhk_bd": "genwan-min-medium-021.woff2",
+   "bHEI00M": "genwan-min-medium-021.woff2",
+   "ARHei": "genwan-min-medium-021.woff2",
+   "ARKai_C": "genwan-min-medium-021.woff2",
+   "ARIALN": "genwan-min-medium-021.woff2",
+   "MORPHEUS": "genwan-min-medium-021.woff2"
+  },
+  "Regular": {
+   "blei00d": "genwan-min-regular-022.woff2",
+   "ARKai_T": "genwan-min-regular-022.woff2",
+   "FRIZQT__": "genwan-min-regular-022.woff2",
+   "bKAI00M": "genwan-min-regular-022.woff2",
+   "arheiuhk_bd": "genwan-min-regular-022.woff2",
+   "bHEI00M": "genwan-min-regular-022.woff2",
+   "ARHei": "genwan-min-regular-022.woff2",
+   "ARKai_C": "genwan-min-regular-022.woff2",
+   "ARIALN": "genwan-min-regular-022.woff2",
+   "MORPHEUS": "genwan-min-regular-022.woff2"
+  }
+ },
+ "genryu-min": {
+  "Medium": {
+   "blei00d": "genryu-min-medium-023.woff2",
+   "ARKai_T": "genryu-min-medium-023.woff2",
+   "FRIZQT__": "genryu-min-medium-023.woff2",
+   "bKAI00M": "genryu-min-medium-023.woff2",
+   "arheiuhk_bd": "genryu-min-medium-023.woff2",
+   "bHEI00M": "genryu-min-medium-023.woff2",
+   "ARHei": "genryu-min-medium-023.woff2",
+   "ARKai_C": "genryu-min-medium-023.woff2",
+   "ARIALN": "genryu-min-medium-023.woff2",
+   "MORPHEUS": "genryu-min-medium-023.woff2"
+  },
+  "Regular": {
+   "blei00d": "genryu-min-regular-024.woff2",
+   "ARKai_T": "genryu-min-regular-024.woff2",
+   "FRIZQT__": "genryu-min-regular-024.woff2",
+   "bKAI00M": "genryu-min-regular-024.woff2",
+   "arheiuhk_bd": "genryu-min-regular-024.woff2",
+   "bHEI00M": "genryu-min-regular-024.woff2",
+   "ARHei": "genryu-min-regular-024.woff2",
+   "ARKai_C": "genryu-min-regular-024.woff2",
+   "ARIALN": "genryu-min-regular-024.woff2",
+   "MORPHEUS": "genryu-min-regular-024.woff2"
+  }
+ },
+ "lxgw-neo-zhisong": {
+  "Regular": {
+   "blei00d": "lxgw-neo-zhisong-regular-025.woff2",
+   "ARKai_T": "lxgw-neo-zhisong-regular-025.woff2",
+   "FRIZQT__": "lxgw-neo-zhisong-regular-025.woff2",
+   "bKAI00M": "lxgw-neo-zhisong-regular-025.woff2",
+   "arheiuhk_bd": "lxgw-neo-zhisong-regular-025.woff2",
+   "bHEI00M": "lxgw-neo-zhisong-regular-025.woff2",
+   "ARHei": "lxgw-neo-zhisong-regular-025.woff2",
+   "ARKai_C": "lxgw-neo-zhisong-regular-025.woff2",
+   "ARIALN": "lxgw-neo-zhisong-regular-025.woff2",
+   "MORPHEUS": "lxgw-neo-zhisong-regular-025.woff2"
+  }
+ },
+ "lxgw-zhisong": {
+  "Regular": {
+   "blei00d": "lxgw-zhisong-regular-026.woff2",
+   "ARKai_T": "lxgw-zhisong-regular-026.woff2",
+   "FRIZQT__": "lxgw-zhisong-regular-026.woff2",
+   "bKAI00M": "lxgw-zhisong-regular-026.woff2",
+   "arheiuhk_bd": "lxgw-zhisong-regular-026.woff2",
+   "bHEI00M": "lxgw-zhisong-regular-026.woff2",
+   "ARHei": "lxgw-zhisong-regular-026.woff2",
+   "ARKai_C": "lxgw-zhisong-regular-026.woff2",
+   "ARIALN": "lxgw-zhisong-regular-026.woff2",
+   "MORPHEUS": "lxgw-zhisong-regular-026.woff2"
+  }
+ },
+ "lxgw-wenkai": {
+  "Medium": {
+   "blei00d": "lxgw-wenkai-medium-027.woff2",
+   "FRIZQT__": "lxgw-wenkai-medium-027.woff2",
+   "bKAI00M": "lxgw-wenkai-medium-027.woff2",
+   "arheiuhk_bd": "lxgw-wenkai-medium-027.woff2",
+   "bHEI00M": "lxgw-wenkai-medium-027.woff2",
+   "ARIALN": "lxgw-wenkai-medium-027.woff2",
+   "MORPHEUS": "lxgw-wenkai-medium-027.woff2",
+   "ARKai_T": "lxgw-wenkai-medium-028.woff2",
+   "ARHei": "lxgw-wenkai-medium-028.woff2",
+   "ARKai_C": "lxgw-wenkai-medium-028.woff2"
+  },
+  "Regular": {
+   "blei00d": "lxgw-wenkai-regular-029.woff2",
+   "FRIZQT__": "lxgw-wenkai-regular-029.woff2",
+   "bKAI00M": "lxgw-wenkai-regular-029.woff2",
+   "arheiuhk_bd": "lxgw-wenkai-regular-029.woff2",
+   "bHEI00M": "lxgw-wenkai-regular-029.woff2",
+   "ARIALN": "lxgw-wenkai-regular-029.woff2",
+   "MORPHEUS": "lxgw-wenkai-regular-029.woff2",
+   "ARKai_T": "lxgw-wenkai-regular-030.woff2",
+   "ARHei": "lxgw-wenkai-regular-030.woff2",
+   "ARKai_C": "lxgw-wenkai-regular-030.woff2"
+  }
+ },
+ "lxgw-zhenkai": {
+  "Regular": {
+   "blei00d": "lxgw-zhenkai-regular-031.woff2",
+   "ARKai_T": "lxgw-zhenkai-regular-031.woff2",
+   "FRIZQT__": "lxgw-zhenkai-regular-031.woff2",
+   "bKAI00M": "lxgw-zhenkai-regular-031.woff2",
+   "arheiuhk_bd": "lxgw-zhenkai-regular-031.woff2",
+   "bHEI00M": "lxgw-zhenkai-regular-031.woff2",
+   "ARHei": "lxgw-zhenkai-regular-031.woff2",
+   "ARKai_C": "lxgw-zhenkai-regular-031.woff2",
+   "ARIALN": "lxgw-zhenkai-regular-031.woff2",
+   "MORPHEUS": "lxgw-zhenkai-regular-031.woff2"
+  }
+ },
+ "lxgw-bright": {
+  "Medium": {
+   "blei00d": "lxgw-bright-medium-032.woff2",
+   "FRIZQT__": "lxgw-bright-medium-032.woff2",
+   "bKAI00M": "lxgw-bright-medium-032.woff2",
+   "arheiuhk_bd": "lxgw-bright-medium-032.woff2",
+   "bHEI00M": "lxgw-bright-medium-032.woff2",
+   "ARIALN": "lxgw-bright-medium-032.woff2",
+   "MORPHEUS": "lxgw-bright-medium-032.woff2",
+   "ARKai_T": "lxgw-bright-medium-033.woff2",
+   "ARHei": "lxgw-bright-medium-033.woff2",
+   "ARKai_C": "lxgw-bright-medium-033.woff2"
+  },
+  "Regular": {
+   "blei00d": "lxgw-bright-regular-034.woff2",
+   "FRIZQT__": "lxgw-bright-regular-034.woff2",
+   "bKAI00M": "lxgw-bright-regular-034.woff2",
+   "arheiuhk_bd": "lxgw-bright-regular-034.woff2",
+   "bHEI00M": "lxgw-bright-regular-034.woff2",
+   "ARIALN": "lxgw-bright-regular-034.woff2",
+   "MORPHEUS": "lxgw-bright-regular-034.woff2",
+   "ARKai_T": "lxgw-bright-regular-035.woff2",
+   "ARHei": "lxgw-bright-regular-035.woff2",
+   "ARKai_C": "lxgw-bright-regular-035.woff2"
+  }
+ },
+ "klee-one-tc": {
+  "SemiBold": {
+   "blei00d": "klee-one-tc-semibold-036.woff2",
+   "ARKai_T": "klee-one-tc-semibold-036.woff2",
+   "FRIZQT__": "klee-one-tc-semibold-036.woff2",
+   "bKAI00M": "klee-one-tc-semibold-036.woff2",
+   "arheiuhk_bd": "klee-one-tc-semibold-036.woff2",
+   "bHEI00M": "klee-one-tc-semibold-036.woff2",
+   "ARHei": "klee-one-tc-semibold-036.woff2",
+   "ARKai_C": "klee-one-tc-semibold-036.woff2",
+   "ARIALN": "klee-one-tc-semibold-036.woff2",
+   "MORPHEUS": "klee-one-tc-semibold-036.woff2"
+  }
+ },
+ "iansui": {
+  "Regular": {
+   "blei00d": "iansui-regular-037.woff2",
+   "FRIZQT__": "iansui-regular-037.woff2",
+   "bKAI00M": "iansui-regular-037.woff2",
+   "arheiuhk_bd": "iansui-regular-037.woff2",
+   "bHEI00M": "iansui-regular-037.woff2",
+   "ARIALN": "iansui-regular-037.woff2",
+   "MORPHEUS": "iansui-regular-037.woff2"
+  }
+ },
+ "lxgw-marker-gothic": {
+  "Regular": {
+   "blei00d": "lxgw-marker-gothic-regular-038.woff2",
+   "ARKai_T": "lxgw-marker-gothic-regular-038.woff2",
+   "FRIZQT__": "lxgw-marker-gothic-regular-038.woff2",
+   "bKAI00M": "lxgw-marker-gothic-regular-038.woff2",
+   "arheiuhk_bd": "lxgw-marker-gothic-regular-038.woff2",
+   "bHEI00M": "lxgw-marker-gothic-regular-038.woff2",
+   "ARHei": "lxgw-marker-gothic-regular-038.woff2",
+   "ARKai_C": "lxgw-marker-gothic-regular-038.woff2",
+   "ARIALN": "lxgw-marker-gothic-regular-038.woff2",
+   "MORPHEUS": "lxgw-marker-gothic-regular-038.woff2"
+  }
+ },
+ "nowar-sans": {
+  "Medium": {
+   "blei00d": "nowar-sans-medium-039.woff2",
+   "ARKai_T": "nowar-sans-medium-040.woff2",
+   "FRIZQT__": "nowar-sans-medium-041.woff2",
+   "bKAI00M": "nowar-sans-medium-042.woff2",
+   "arheiuhk_bd": "nowar-sans-medium-043.woff2",
+   "bHEI00M": "nowar-sans-medium-044.woff2",
+   "ARHei": "nowar-sans-medium-045.woff2",
+   "ARKai_C": "nowar-sans-medium-046.woff2",
+   "ARIALN": "nowar-sans-medium-047.woff2",
+   "MORPHEUS": "nowar-sans-medium-048.woff2"
+  },
+  "Regular": {
+   "blei00d": "nowar-sans-regular-049.woff2",
+   "ARKai_T": "nowar-sans-regular-050.woff2",
+   "FRIZQT__": "nowar-sans-regular-051.woff2",
+   "bKAI00M": "nowar-sans-regular-052.woff2",
+   "arheiuhk_bd": "nowar-sans-regular-053.woff2",
+   "bHEI00M": "nowar-sans-regular-054.woff2",
+   "ARHei": "nowar-sans-regular-055.woff2",
+   "ARKai_C": "nowar-sans-regular-056.woff2",
+   "ARIALN": "nowar-sans-regular-057.woff2",
+   "MORPHEUS": "nowar-sans-regular-058.woff2"
+  }
+ },
+ "nowar-rounded": {
+  "Medium": {
+   "blei00d": "nowar-rounded-medium-059.woff2",
+   "ARKai_T": "nowar-rounded-medium-060.woff2",
+   "FRIZQT__": "nowar-rounded-medium-061.woff2",
+   "bKAI00M": "nowar-rounded-medium-062.woff2",
+   "arheiuhk_bd": "nowar-rounded-medium-063.woff2",
+   "bHEI00M": "nowar-rounded-medium-064.woff2",
+   "ARHei": "nowar-rounded-medium-065.woff2",
+   "ARKai_C": "nowar-rounded-medium-066.woff2",
+   "ARIALN": "nowar-rounded-medium-067.woff2",
+   "MORPHEUS": "nowar-rounded-medium-068.woff2"
+  },
+  "Regular": {
+   "blei00d": "nowar-rounded-regular-069.woff2",
+   "ARKai_T": "nowar-rounded-regular-070.woff2",
+   "FRIZQT__": "nowar-rounded-regular-071.woff2",
+   "bKAI00M": "nowar-rounded-regular-072.woff2",
+   "arheiuhk_bd": "nowar-rounded-regular-073.woff2",
+   "bHEI00M": "nowar-rounded-regular-074.woff2",
+   "ARHei": "nowar-rounded-regular-075.woff2",
+   "ARKai_C": "nowar-rounded-regular-076.woff2",
+   "ARIALN": "nowar-rounded-regular-077.woff2",
+   "MORPHEUS": "nowar-rounded-regular-078.woff2"
+  }
+ },
+ "nowar-serif": {
+  "Medium": {
+   "blei00d": "nowar-serif-medium-079.woff2",
+   "ARKai_T": "nowar-serif-medium-080.woff2",
+   "FRIZQT__": "nowar-serif-medium-081.woff2",
+   "bKAI00M": "nowar-serif-medium-082.woff2",
+   "arheiuhk_bd": "nowar-serif-medium-083.woff2",
+   "bHEI00M": "nowar-serif-medium-084.woff2",
+   "ARHei": "nowar-serif-medium-085.woff2",
+   "ARKai_C": "nowar-serif-medium-086.woff2",
+   "ARIALN": "nowar-serif-medium-087.woff2",
+   "MORPHEUS": "nowar-serif-medium-088.woff2"
+  },
+  "Regular": {
+   "blei00d": "nowar-serif-regular-089.woff2",
+   "ARKai_T": "nowar-serif-regular-090.woff2",
+   "FRIZQT__": "nowar-serif-regular-091.woff2",
+   "bKAI00M": "nowar-serif-regular-092.woff2",
+   "arheiuhk_bd": "nowar-serif-regular-093.woff2",
+   "bHEI00M": "nowar-serif-regular-094.woff2",
+   "ARHei": "nowar-serif-regular-095.woff2",
+   "ARKai_C": "nowar-serif-regular-096.woff2",
+   "ARIALN": "nowar-serif-regular-097.woff2",
+   "MORPHEUS": "nowar-serif-regular-098.woff2"
+  }
+ },
+ "nowar-neo-sans": {
+  "Medium": {
+   "blei00d": "nowar-neo-sans-medium-099.woff2",
+   "ARKai_T": "nowar-neo-sans-medium-100.woff2",
+   "FRIZQT__": "nowar-neo-sans-medium-101.woff2",
+   "bKAI00M": "nowar-neo-sans-medium-102.woff2",
+   "arheiuhk_bd": "nowar-neo-sans-medium-103.woff2",
+   "bHEI00M": "nowar-neo-sans-medium-104.woff2",
+   "ARHei": "nowar-neo-sans-medium-105.woff2",
+   "ARKai_C": "nowar-neo-sans-medium-106.woff2",
+   "ARIALN": "nowar-neo-sans-medium-107.woff2",
+   "MORPHEUS": "nowar-neo-sans-medium-108.woff2"
+  },
+  "Regular": {
+   "blei00d": "nowar-neo-sans-regular-109.woff2",
+   "ARKai_T": "nowar-neo-sans-regular-110.woff2",
+   "FRIZQT__": "nowar-neo-sans-regular-111.woff2",
+   "bKAI00M": "nowar-neo-sans-regular-112.woff2",
+   "arheiuhk_bd": "nowar-neo-sans-regular-113.woff2",
+   "bHEI00M": "nowar-neo-sans-regular-114.woff2",
+   "ARHei": "nowar-neo-sans-regular-115.woff2",
+   "ARKai_C": "nowar-neo-sans-regular-116.woff2",
+   "ARIALN": "nowar-neo-sans-regular-117.woff2",
+   "MORPHEUS": "nowar-neo-sans-regular-118.woff2"
+  }
+ },
+ "nowar-cnc": {
+  "Medium": {
+   "blei00d": "nowar-cnc-medium-119.woff2",
+   "ARKai_T": "nowar-cnc-medium-120.woff2",
+   "FRIZQT__": "nowar-cnc-medium-121.woff2",
+   "bKAI00M": "nowar-cnc-medium-122.woff2",
+   "arheiuhk_bd": "nowar-cnc-medium-123.woff2",
+   "bHEI00M": "nowar-cnc-medium-124.woff2",
+   "ARHei": "nowar-cnc-medium-125.woff2",
+   "ARKai_C": "nowar-cnc-medium-126.woff2",
+   "ARIALN": "nowar-cnc-medium-127.woff2",
+   "MORPHEUS": "nowar-cnc-medium-128.woff2"
+  },
+  "Regular": {
+   "blei00d": "nowar-cnc-regular-129.woff2",
+   "ARKai_T": "nowar-cnc-regular-130.woff2",
+   "FRIZQT__": "nowar-cnc-regular-131.woff2",
+   "bKAI00M": "nowar-cnc-regular-132.woff2",
+   "arheiuhk_bd": "nowar-cnc-regular-133.woff2",
+   "bHEI00M": "nowar-cnc-regular-134.woff2",
+   "ARHei": "nowar-cnc-regular-135.woff2",
+   "ARKai_C": "nowar-cnc-regular-136.woff2",
+   "ARIALN": "nowar-cnc-regular-137.woff2",
+   "MORPHEUS": "nowar-cnc-regular-138.woff2"
+  }
+ },
+ "nowar-din": {
+  "Medium": {
+   "blei00d": "nowar-din-medium-139.woff2",
+   "ARKai_T": "nowar-din-medium-140.woff2",
+   "FRIZQT__": "nowar-din-medium-141.woff2",
+   "bKAI00M": "nowar-din-medium-142.woff2",
+   "arheiuhk_bd": "nowar-din-medium-143.woff2",
+   "bHEI00M": "nowar-din-medium-144.woff2",
+   "ARHei": "nowar-din-medium-145.woff2",
+   "ARKai_C": "nowar-din-medium-146.woff2",
+   "ARIALN": "nowar-din-medium-147.woff2",
+   "MORPHEUS": "nowar-din-medium-148.woff2"
+  },
+  "Regular": {
+   "blei00d": "nowar-din-regular-149.woff2",
+   "ARKai_T": "nowar-din-regular-150.woff2",
+   "FRIZQT__": "nowar-din-regular-151.woff2",
+   "bKAI00M": "nowar-din-regular-152.woff2",
+   "arheiuhk_bd": "nowar-din-regular-153.woff2",
+   "bHEI00M": "nowar-din-regular-154.woff2",
+   "ARHei": "nowar-din-regular-155.woff2",
+   "ARKai_C": "nowar-din-regular-156.woff2",
+   "ARIALN": "nowar-din-regular-157.woff2",
+   "MORPHEUS": "nowar-din-regular-158.woff2"
+  }
+ },
+ "nowar-din-cursive": {
+  "Medium": {
+   "blei00d": "nowar-din-cursive-medium-159.woff2",
+   "ARKai_T": "nowar-din-cursive-medium-160.woff2",
+   "FRIZQT__": "nowar-din-cursive-medium-161.woff2",
+   "bKAI00M": "nowar-din-cursive-medium-162.woff2",
+   "arheiuhk_bd": "nowar-din-cursive-medium-163.woff2",
+   "bHEI00M": "nowar-din-cursive-medium-164.woff2",
+   "ARHei": "nowar-din-cursive-medium-165.woff2",
+   "ARKai_C": "nowar-din-cursive-medium-166.woff2",
+   "ARIALN": "nowar-din-cursive-medium-167.woff2",
+   "MORPHEUS": "nowar-din-cursive-medium-168.woff2"
+  },
+  "Regular": {
+   "blei00d": "nowar-din-cursive-regular-169.woff2",
+   "ARKai_T": "nowar-din-cursive-regular-170.woff2",
+   "FRIZQT__": "nowar-din-cursive-regular-171.woff2",
+   "bKAI00M": "nowar-din-cursive-regular-172.woff2",
+   "arheiuhk_bd": "nowar-din-cursive-regular-173.woff2",
+   "bHEI00M": "nowar-din-cursive-regular-174.woff2",
+   "ARHei": "nowar-din-cursive-regular-175.woff2",
+   "ARKai_C": "nowar-din-cursive-regular-176.woff2",
+   "ARIALN": "nowar-din-cursive-regular-177.woff2",
+   "MORPHEUS": "nowar-din-cursive-regular-178.woff2"
+  }
+ }
+}

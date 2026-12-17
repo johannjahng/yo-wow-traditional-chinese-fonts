@@ -77,6 +77,8 @@ def test_powershell_parses_every_command(tmp_path: pathlib.Path) -> None:
         [POWERSHELL, "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(checker), *files],
         capture_output=True,
         text=True,
+        encoding="utf-8",
+        errors="replace",
     )
     assert result.returncode == 0, result.stdout + result.stderr
 
@@ -114,17 +116,17 @@ def game(tmp_path: pathlib.Path):
 
 
 def run(command: str, program_data: pathlib.Path, tmp_path: pathlib.Path) -> str:
+    # Output in UTF-8 whatever the machine's code page, since the paths in the messages aren't ASCII.
     script = tmp_path / "command.ps1"
-    script.write_text(command, encoding="utf-8-sig")
+    script.write_text("[Console]::OutputEncoding = [Text.Encoding]::UTF8; " + command, encoding="utf-8-sig")
     env = os.environ | {"ProgramData": str(program_data)}
     result = subprocess.run(
         [POWERSHELL, "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(script)],
         capture_output=True,
-        text=True,
         env=env,
         timeout=300,
     )
-    return result.stdout + result.stderr
+    return (result.stdout + result.stderr).decode("utf-8", "replace")
 
 
 @needs_windows

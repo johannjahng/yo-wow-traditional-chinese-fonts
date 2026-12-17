@@ -135,6 +135,8 @@ def card(fam: Family, catalog: Catalog, lang: str, t: dict[str, Any]) -> dict[st
                 "size": size_text(sum(d.size for d in downloads)),
                 "previews": w.previews,
                 "groups": [g for g in wow.GROUPS if any(x in w.targets for x in wow.GROUPS[g])],
+                # Japanese has no client of its own: the Chinese files just need kana for Japanese chat.
+                "kana": w.coverage.get("tc", {}).get("kana", 0) >= 0.99,
                 "command": engine.install(wow.FLAVORS["retail"], script_texts(t, "retail"), downloads, rows),
             }
         )

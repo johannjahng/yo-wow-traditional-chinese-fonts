@@ -32,6 +32,8 @@
 - A font with both Medium and Regular offers both, Medium first; a font with
   only one weight offers that one.
 - On the Chinese pages, a font with a Chinese name shows that name.
+- Each font lists the languages it supports: 傳中, 簡中, 日文, 韓文, 英文等
+  and 俄文, with Japanese and Korean on their own.
 - Every font links to its official source, where its original files can be
   downloaded.
 - The site links to the GitHub repository and its issues, and names the author,

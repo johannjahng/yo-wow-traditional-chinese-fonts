@@ -11,7 +11,7 @@ coverage figures or the site's headings.
 It writes data/downloads.json (each download's SHA-256 and size), data/resolved.json (the file
 that replaces each game font file, per family and weight, and how much of each client's characters
 it covers), data/previews.json and the preview fonts in site/static/preview/, and the site's own
-heading and title fonts in site/static/fonts/. Downloads are kept in
+heading and body fonts in site/static/fonts/. Downloads are kept in
 .cache/ so a second run only fetches what changed.
 """
 
@@ -39,9 +39,11 @@ from yo_wow_fonts import wow  # noqa: E402
 
 CACHE = ROOT / ".cache"
 PREVIEW_DIR = ROOT / "site" / "static" / "preview"
-DISPLAY_URL = "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf"
-TITLE_URL = "https://raw.githubusercontent.com/mant0u0/MantouSans/v1.013/Font/MantouSans-Regular.ttf"
-TITLE_SC_URL = "https://raw.githubusercontent.com/maoken-fonts/unbounded-sans/v1.100/fonts/UnboundedSans-Regular.ttf"
+DISPLAY_URL = (
+    "https://raw.githubusercontent.com/wordshub/free-font/8de624069342f03a78e83e81636126e37c9c7ac9/assets/font/"
+    "%E4%B8%AD%E6%96%87/%E7%8E%8B%E6%B1%89%E5%AE%97%E5%AD%97%E4%BD%93%E7%B3%BB%E5%88%97/"
+    "%E7%8E%8B%E6%BC%A2%E5%AE%97%E4%B8%AD%E9%9A%B8%E6%9B%B8%E7%B9%81.ttf"
+)
 BODY_URL = "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf"
 TAR = pathlib.Path(r"C:\Windows\System32\tar.exe") if sys.platform == "win32" else pathlib.Path("bsdtar")
 
@@ -344,49 +346,27 @@ def main() -> None:
         size = sum(p.stat().st_size for p in PREVIEW_DIR.glob("*.woff2"))
         print(f"{len(made)} preview fonts, {size // 1024} KiB")
 
-    # The display font for the site's Chinese headings: GenRyu Serif, with the characters the
-    # pages put in elements of the class "display".
+    # The display font for the site's headings and name: 王漢宗中隸書繁, with the characters the
+    # pages put in elements of the class "display". English letters and digits come first from
+    # Goodmountain, and Simplified characters it lacks from the system's clerical script, in the CSS.
     from yo_wow_fonts import site
 
     chars = site.build(CACHE / "site") + ascii_chars
-    src = paths[DISPLAY_URL]
     fonts_dir = ROOT / "site" / "static" / "fonts"
+    src = fetch(DISPLAY_URL, "WangHanZongZhongLiShuFan.ttf")
+    cmap = font_cmap(src)
+    have = "".join(c for c in sorted(set(chars)) if ord(c) in cmap)
     make_preview(
         src,
-        chars,
+        have,
         "display",
-        f"Subset of GenRyuMin2TW-M from {DISPLAY_URL}, renamed as its license asks.",
+        f"Subset of {src.name} from {DISPLAY_URL}, made by tools/fonts.py and renamed. GNU GPL 2 or later.",
         fonts_dir / "display.woff2",
         "YoDisplay",
     )
     (fonts_dir / "display.txt").write_text("".join(sorted(set(chars))) + "\n", encoding="utf-8")
-    print(f"display font: {len(set(chars))} characters, {(fonts_dir / 'display.woff2').stat().st_size // 1024} KiB")
-
-    # The title fonts for the site's name: MantouSans, with the name's characters in every language,
-    # and Unbounded Sans, built from the same Dela Gothic, for the Simplified ones MantouSans lacks.
-    names = set("".join(tomllib.loads((ROOT / "data" / "i18n.toml").read_text(encoding="utf-8"))["site_name"].values()))
-    src = fetch(TITLE_URL, "MantouSans-Regular.ttf")
-    have = "".join(sorted(names & {chr(c) for c in font_cmap(src)}))
-    sc_src = fetch(TITLE_SC_URL, "UnboundedSans-Regular.ttf")
-    sc_have = "".join(sorted((names - set(have)) & {chr(c) for c in font_cmap(sc_src)}))
-    make_preview(
-        sc_src,
-        sc_have,
-        "title-sc",
-        f"Subset of UnboundedSans-Regular from {TITLE_SC_URL}, renamed as its license asks.",
-        fonts_dir / "title-sc.woff2",
-        "YoTitleSC",
-    )
-    make_preview(
-        src,
-        have,
-        "title",
-        f"Subset of MantouSans-Regular from {TITLE_URL}, renamed as its license asks.",
-        fonts_dir / "title.woff2",
-        "YoTitle",
-    )
-    (fonts_dir / "title.txt").write_text(have + sc_have + "\n", encoding="utf-8")
-    print(f"title fonts: {len(have)} + {len(sc_have)} characters")
+    lacks = "".join(sorted(set(chars) - set(have)))
+    print(f"display font: {len(have)} characters, lacks {lacks or '-'}")
 
     # The body font: jf open huninn, one subset per language with every character of its pages.
     # Characters it lacks fall back to the system's fonts.

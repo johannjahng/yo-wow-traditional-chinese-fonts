@@ -19,16 +19,6 @@
   font-display: swap;
 }
 @font-face {
-  font-family: "YoTitle";
-  src: url("../fonts/title.woff2") format("woff2");
-  font-display: swap;
-}
-@font-face {
-  font-family: "YoTitleSC";
-  src: url("../fonts/title-sc.woff2") format("woff2");
-  font-display: swap;
-}
-@font-face {
   font-family: "YoDisplay";
   src: url("../fonts/display.woff2") format("woff2");
   font-display: swap;
@@ -48,7 +38,7 @@
   --green: #1eff00;
   --parchment: #ead9b4;
   --ink: #2b1a08;
-  --display: "Goodmountain", "YoDisplay", "Noto Serif TC", "Songti TC", serif;
+  --display: "Goodmountain", "YoDisplay", "LiSu", "STLiti", "KaiTi", "DFKai-SB", serif;
   --mono: "Cascadia Mono", Consolas, "Courier New", monospace;
   color-scheme: dark;
 }
@@ -79,7 +69,7 @@ a:hover { color: #b8ecff; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .quiet { color: var(--muted); }
 .display { font-family: var(--display); font-weight: normal; letter-spacing: .01em; }
-.site-title { font-family: "Goodmountain", "YoTitle", "YoTitleSC", var(--display); letter-spacing: .02em; }
+.site-title { letter-spacing: .02em; }
 
 /* Top bar: a dark frame with a gold rim, like the game's window headers. */
 .topbar {

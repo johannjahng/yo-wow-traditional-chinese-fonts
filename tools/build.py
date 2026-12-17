@@ -2,7 +2,7 @@
 
     uv run python tools/build.py
 
-It fails if the display or title font lacks a character the pages need; run tools/fonts.py then.
+It fails if the display, title or body fonts lack a character the pages need; run tools/fonts.py then.
 """
 
 import pathlib
@@ -20,8 +20,12 @@ def main() -> None:
     title = set((fonts / "title.txt").read_text(encoding="utf-8"))
     names = {c for lang in site.LANGS for c in site.strings(lang)["site_name"]}
     missing = sorted((set(chars) - have) | (names - title - have) - {" ", "\n"})
+    for folder, text in site.body_text(ROOT / "_site").items():
+        missing += sorted(set(text) - set((fonts / f"body-{folder}.txt").read_text(encoding="utf-8")))
     if missing:
-        sys.exit(f"the display font lacks {''.join(missing)!r}: run uv run --group fonts python tools/fonts.py")
+        sys.exit(
+            f"the site's fonts lack {''.join(missing)!r}: run uv run --group fonts python tools/fonts.py --skip-previews"
+        )
     print(f"built {ROOT / '_site'}")
 
 

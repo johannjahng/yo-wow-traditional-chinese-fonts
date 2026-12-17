@@ -4,6 +4,21 @@
   font-display: swap;
 }
 @font-face {
+  font-family: "YoBodyTW";
+  src: url("../fonts/body-zh-tw.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "YoBodyCN";
+  src: url("../fonts/body-zh-cn.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "YoBodyEN";
+  src: url("../fonts/body-en.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
   font-family: "YoTitle";
   src: url("../fonts/title.woff2") format("woff2");
   font-display: swap;
@@ -45,7 +60,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 body {
   margin: 0;
   color: var(--text);
-  font: 16px/1.7 system-ui, "Segoe UI", sans-serif;
+  font: 16px/1.7 "YoBodyEN", system-ui, "Segoe UI", sans-serif;
   background:
     radial-gradient(ellipse at 50% -10%, rgba(255, 190, 80, .10), transparent 60%),
     radial-gradient(ellipse at 50% 120%, rgba(60, 90, 140, .12), transparent 60%),
@@ -53,8 +68,8 @@ body {
     var(--bg);
   min-height: 100vh;
 }
-:lang(zh-TW) body, body:lang(zh-TW) { font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", "Heiti TC", sans-serif; }
-:lang(zh-CN) body, body:lang(zh-CN) { font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Heiti SC", sans-serif; }
+:lang(zh-TW) body, body:lang(zh-TW) { font-family: "YoBodyTW", "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", "Heiti TC", sans-serif; }
+:lang(zh-CN) body, body:lang(zh-CN) { font-family: "YoBodyCN", "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Heiti SC", sans-serif; }
 
 a { color: var(--link); text-underline-offset: 3px; }
 a:hover { color: #b8ecff; }
@@ -64,7 +79,7 @@ a:hover { color: #b8ecff; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .quiet { color: var(--muted); }
 .display { font-family: var(--display); font-weight: normal; letter-spacing: .01em; }
-.site-title { font-family: "YoTitle", "YoTitleSC", var(--display); letter-spacing: .02em; }
+.site-title { font-family: "Goodmountain", "YoTitle", "YoTitleSC", var(--display); letter-spacing: .02em; }
 
 /* Top bar: a dark frame with a gold rim, like the game's window headers. */
 .topbar {

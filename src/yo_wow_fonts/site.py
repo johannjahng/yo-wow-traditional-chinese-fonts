@@ -158,6 +158,14 @@ def faq(lang: str) -> tuple[str, list[dict[str, Any]]]:
     return re.sub(r"<h([23]) ", r'<h\1 class="display" ', html), md.toc_tokens
 
 
+def body_text(out: pathlib.Path) -> dict[str, str]:
+    """Every character on each language's built pages, which its body font must hold."""
+    return {
+        folder: "".join(sorted(set("".join(p.read_text(encoding="utf-8") for p in (out / folder).rglob("*.html")))))
+        for folder in LANGS.values()
+    }
+
+
 def render(env: jinja2.Environment, out: pathlib.Path, name: str, **context: Any) -> str:
     html = env.get_template(f"{name}.html").render(**context)
     out.parent.mkdir(parents=True, exist_ok=True)

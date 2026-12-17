@@ -50,7 +50,7 @@
 
 | 游戏语言 | 字体文件 |
 | --- | --- |
-| 繁体中文 | `blei00d`（界面）、`bKAI00M`（任务正文、伤害数字）、`arheiuhk_bd` 与 `bHEI01B`（聊天）、`bHEI00M`（鼠标提示） |
+| 传统中文 | `blei00d`（界面）、`bKAI00M`（任务正文、伤害数字）、`arheiuhk_bd` 与 `bHEI01B`（聊天）、`bHEI00M`（鼠标提示） |
 | 简体中文 | `ARKai_T`（界面、任务）、`ARHei`（聊天、鼠标提示）、`ARKai_C`（伤害数字） |
 | 韩文 | `2002`、`2002B`、`K_Damage`、`K_Pagetext` |
 | 英文等 | `FRIZQT__`、`ARIALN`、`MORPHEUS`、`skurri` |

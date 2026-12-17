@@ -1,0 +1,277 @@
+{
+ "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf": {
+  "name": "NotoSansTC-Medium.otf",
+  "size": 5695744,
+  "sha256": "BF206DCA0975779BAC71CB49A037A364156CA98A0C431B1B7D6B29FB8952AC7E"
+ },
+ "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/SC/NotoSansSC-Medium.otf": {
+  "name": "NotoSansSC-Medium.otf",
+  "size": 8345436,
+  "sha256": "7633F5A016D4DD95E685A69633D818AABC4644C4B08E26BD35B1B30C45ED5DDA"
+ },
+ "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Medium.otf": {
+  "name": "NotoSansKR-Medium.otf",
+  "size": 4669816,
+  "sha256": "B46988EF13E8BAC08F3933AF686EAF770972994F9B6D335BE0184D60169B5431"
+ },
+ "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf": {
+  "name": "NotoSansTC-Regular.otf",
+  "size": 5683368,
+  "sha256": "5BAB0CB3C1CF89DDE07C4A95A4054B195AFBCFE784D69D75C340780712237537"
+ },
+ "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/SC/NotoSansSC-Regular.otf": {
+  "name": "NotoSansSC-Regular.otf",
+  "size": 8331336,
+  "sha256": "FAA6C9DF652116DDE789D351359F3D7E5D2285A2B2A1F04A2D7244DF706D5EA9"
+ },
+ "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Regular.otf": {
+  "name": "NotoSansKR-Regular.otf",
+  "size": 4644748,
+  "sha256": "69975A0AC8472717870AEFEAB0A4D52739308D90856B9955313B2AD5E0148D68"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf": {
+  "name": "GenYoGothic2TW-M.otf",
+  "size": 10726468,
+  "sha256": "7F0B3856B79BB254C0DEABAD6FAC9AE8FE00C8BEF3C2330EC74EFA142473C21A"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf": {
+  "name": "GenYoGothic2TW-R.otf",
+  "size": 10753852,
+  "sha256": "425F22FE1E7CF51D6AFB5A6A0608F6C6E45B69A71CA3A1F73F13FEDC5253F3C3"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf": {
+  "name": "GenKiGothic2TW-M.otf",
+  "size": 9439604,
+  "sha256": "5D11B55B90E8804576DAF5F0BF661C4FFD51FA7FA3242E8AB39AA4B5AADBA3C4"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf": {
+  "name": "GenKiGothic2TW-R.otf",
+  "size": 9566612,
+  "sha256": "FCA194A68E81C620479CB621E577F5DDFF3BB7445D621F00C2317DCEBF08B0DF"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf": {
+  "name": "GenSekiGothic2TW-M.otf",
+  "size": 15697376,
+  "sha256": "9DBC9A2A76157246C9FDE9B8FCFE37E5A31021D9DB430D28A558DFFFD67CE605"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf": {
+  "name": "GenSekiGothic2TW-R.otf",
+  "size": 16501448,
+  "sha256": "BB3CCCB9594A5A9C759A92BBBF147EB87826B8317D07D20F48EE7EBDCEC684FA"
+ },
+ "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download": {
+  "name": "TaipeiSansTCBeta-Regular.ttf",
+  "size": 20659344,
+  "sha256": "8CC967E1E428C552701C461E8169E6AE76C7A23694EA1A6A786D6746ADEC53C4"
+ },
+ "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z": {
+  "name": "SarasaUiTC-TTF-1.0.44.7z",
+  "size": 64078544,
+  "sha256": "FA8E42929B9F024725DAFCA4926A19DDFE49B70E47DC6AE707930AE2F0F01E63"
+ },
+ "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf": {
+  "name": "LXGWNeoXiHei.ttf",
+  "size": 7475784,
+  "sha256": "2E938517D1BB2D23C452829BAC6C2830A4577D9EEBBAD22445C5C4191EB4308F"
+ },
+ "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf": {
+  "name": "LXGWXiHeiMN.ttf",
+  "size": 6341476,
+  "sha256": "182F3F16691268334B6688539E1908F3CF171AE0DDDD8879083357059A751F18"
+ },
+ "https://raw.githubusercontent.com/lxgw/XiHeiPartner/d57e84bbb8aea78b60d5c3e88e010e6c91ae8583/TTF/XiHeiPartner-Regular.ttf": {
+  "name": "XiHeiPartner-Regular.ttf",
+  "size": 93192,
+  "sha256": "829663CC08F84BFB98BAC57E55C431094E5DBACBEC8EDE41560DAA53769D1606"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf": {
+  "name": "GenSenRounded2TW-M.otf",
+  "size": 15988348,
+  "sha256": "B8286A42C534D31CA136C377AB3A3ADD7CF63058C67DE8FEC78E784AB26EC077"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf": {
+  "name": "GenSenRounded2TW-R.otf",
+  "size": 16177104,
+  "sha256": "092285878F1D9441C790E5D6A98E806BD508602AD0A8A55511B6FB0A71A25FED"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf": {
+  "name": "GenYoMin2TW-M.otf",
+  "size": 16268208,
+  "sha256": "1BBC377181A25A00B7D17886F6F906E79FAAB22A81054501CB6BA80284CDBE5A"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf": {
+  "name": "GenYoMin2TW-R.otf",
+  "size": 16221020,
+  "sha256": "D5FB9F21C533263E727268FADB3155CD7255468D48D666AED1B886A80B4B8C92"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf": {
+  "name": "GenKiMin2TW-M.otf",
+  "size": 13436360,
+  "sha256": "296092765AEA0A242A106C0EBB9CF97FEFF56FB27327C56533EB88438C053044"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf": {
+  "name": "GenKiMin2TW-R.otf",
+  "size": 13429640,
+  "sha256": "F5A8157A99B4403A0D5D3E1D36B0154C7E80B4F12BAF728866323CACB968CBAB"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf": {
+  "name": "GenWanMin2TW-M.otf",
+  "size": 22710256,
+  "sha256": "828B83E22E825030204183422701AE42AFE24C93B1B131717E7678BD86B57768"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf": {
+  "name": "GenWanMin2TW-R.otf",
+  "size": 22772928,
+  "sha256": "4C1CEA221F35CCFD7C27E295238012D3B48E57D149B92B4EB7D71AEB25D798CF"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf": {
+  "name": "GenRyuMin2TW-M.otf",
+  "size": 16404408,
+  "sha256": "0B973E3B84B973EC280C9545CC3E70DF3AF771019A0911B071001FD0D3F054AA"
+ },
+ "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf": {
+  "name": "GenRyuMin2TW-R.otf",
+  "size": 16449288,
+  "sha256": "D244C6115431B2A18B5DFB0066E08381F56E6A33532915A0F517DD3F7063B646"
+ },
+ "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf": {
+  "name": "LXGWNeoZhiSong.ttf",
+  "size": 10483620,
+  "sha256": "FD5856F9E43513AB1ED6E50ABD057B37B50F15FAAE1FF292C028049F168CB44F"
+ },
+ "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf": {
+  "name": "LXGWZhiSongMN.ttf",
+  "size": 8791958,
+  "sha256": "573E753A0FB9A0F8D19578472E3F64C4C1834A0F22ED531A44F066C064CB19E8"
+ },
+ "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf": {
+  "name": "LXGWWenKaiTC-Medium.ttf",
+  "size": 15122300,
+  "sha256": "649EFD8516F42D36EACC05480D5DBD2713FB28FBD2BBEE8EA76FC40875045C49"
+ },
+ "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf": {
+  "name": "LXGWWenKai-Medium.ttf",
+  "size": 25800076,
+  "sha256": "F4B8A34D1F838FE411540CB7C97B1C384AC9738A876C4104500BC42508B2312A"
+ },
+ "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf": {
+  "name": "LXGWWenKaiTC-Regular.ttf",
+  "size": 15341148,
+  "sha256": "6662480A3F95B4A90C80B189C679617A48ADCE3A505118A6AF63CE5A482B83FA"
+ },
+ "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf": {
+  "name": "LXGWWenKai-Regular.ttf",
+  "size": 25928940,
+  "sha256": "2D73EEA94AD808999D90C0000C239A84A33B09D4BC6AB6C5B8BBF1EDA8A7FC8B"
+ },
+ "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf": {
+  "name": "LXGWZhenKaiSlabGB-Regular.ttf",
+  "size": 17457748,
+  "sha256": "0080F74D986F5F232BAD9815C947FA68916EDCF17C3FFBAF6A2F72021312034C"
+ },
+ "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf": {
+  "name": "LXGWBrightTC-Medium.ttf",
+  "size": 14815672,
+  "sha256": "CC2CAE710E9DE062854257E0EF8F1929EDBFAC6E4C86EC7AEF71D17FF1B2EFB7"
+ },
+ "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightGB/LXGWBrightGB-Medium.ttf": {
+  "name": "LXGWBrightGB-Medium.ttf",
+  "size": 13834108,
+  "sha256": "2F1EE9F67034EAEA232FA09F82A24DAC54102143D293BD7AB7AF53174BCA5810"
+ },
+ "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf": {
+  "name": "LXGWBrightTC-Regular.ttf",
+  "size": 15032844,
+  "sha256": "1DAACAD1E82F60026AFCF65FB5B5327CF29024B8D115A576BC78C1308A28417D"
+ },
+ "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightGB/LXGWBrightGB-Regular.ttf": {
+  "name": "LXGWBrightGB-Regular.ttf",
+  "size": 13859080,
+  "sha256": "F0F4AE82CD3DC61390FE9A8FB59692392632B91523F742BD486A9D0DE1C13E5B"
+ },
+ "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf": {
+  "name": "KleeOne-SemiBold-TC.ttf",
+  "size": 11117876,
+  "sha256": "3F29FFE264271BF57D19D037F5C6FB9D1C5F7DA68C7CF8BD67968CBDF22F9BC3"
+ },
+ "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip": {
+  "name": "iansui.zip",
+  "size": 4803795,
+  "sha256": "28D58AEF9B7A21C137945A4FD14138D6284A8573C0C1B123F6E5B708423348A6"
+ },
+ "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip": {
+  "name": "LxgwMarkerGothic-v1.015.zip",
+  "size": 3993120,
+  "sha256": "AB6721590A65E593082CF8641926F93511ACAFD9A9F46D5859DA046CE4FA32D0"
+ },
+ "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z": {
+  "name": "NowarSans-Bliz-500-1.0.1.7z",
+  "size": 8947224,
+  "sha256": "75150A6832A2414147E1F3EA5534879B32A60726737F5A933C4650E4D5005C49"
+ },
+ "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z": {
+  "name": "NowarSans-Bliz-400-1.0.1.7z",
+  "size": 9018232,
+  "sha256": "0FFA1BB257B2A8FD8B2237C0C6DEB4C0DE000FE63C93F5091128D1BCF187C20F"
+ },
+ "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z": {
+  "name": "NowarRounded-Bliz-500-0.3.0.7z",
+  "size": 9594650,
+  "sha256": "0A125B985AB36C5FBA1890EC2367A614E0D6746C961C2244944FAFCFABEDBCD0"
+ },
+ "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z": {
+  "name": "NowarRounded-Bliz-400-0.3.0.7z",
+  "size": 9447632,
+  "sha256": "B58DD94CCAE16AD1CA1354E5C722C063151490E294A3503668FAE8279AC389A0"
+ },
+ "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z": {
+  "name": "NowarSerif-TW-500-0.1.0.7z",
+  "size": 15590171,
+  "sha256": "12EB62FD4E13E8EE45A6793A74DCD367F3FBE8E109C4CFC87557F77741DC0FDD"
+ },
+ "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z": {
+  "name": "NowarSerif-TW-400-0.1.0.7z",
+  "size": 15194619,
+  "sha256": "8A173C154450E0887F4FB67C27A2C8A74167E259A6D70EE910632BB586339B16"
+ },
+ "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z": {
+  "name": "NowarNeoSans-Bliz-500-0.8.0.7z",
+  "size": 8263444,
+  "sha256": "1E98ABED347E4306E25852E51511A9259709915A11F236A34C8CD468A1989E56"
+ },
+ "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z": {
+  "name": "NowarNeoSans-Bliz-400-0.8.0.7z",
+  "size": 8118829,
+  "sha256": "73A4AB7C423FFF4DBDD673D7636F7388FD9708F168BD8BF61903E552D1F47F03"
+ },
+ "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z": {
+  "name": "NowarCnC-TW-500-0.2.1.7z",
+  "size": 14760214,
+  "sha256": "90791802FB1A52DD746EC1410D9B49CA9B0B642C1AC225EF765709E72534C9A1"
+ },
+ "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z": {
+  "name": "NowarCnC-TW-400-0.2.1.7z",
+  "size": 14500516,
+  "sha256": "10D127FBE1D378B7A7B09C3EC2E1E1E2A6425B2122063DCC35F65856C31AC956"
+ },
+ "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z": {
+  "name": "NowarDIN-Bliz-500-1.000.7z",
+  "size": 8756571,
+  "sha256": "D49BDB790CD68A4E592E89CB2573BDA1A41BF61B54820B807004A837FA561211"
+ },
+ "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z": {
+  "name": "NowarDIN-Bliz-400-1.000.7z",
+  "size": 8642403,
+  "sha256": "B8B74996C24F2B30CB1226FFD6CCF53EE7CA8A82E63E5DB2168D8A2C4630CDFF"
+ },
+ "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z": {
+  "name": "NowarDINCursive-Bliz-500-1.000.7z",
+  "size": 8777538,
+  "sha256": "B599868CBAEDF2940738C23DBE3627A53A4FBF90C2E6835D63B873A3E55FC84F"
+ },
+ "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z": {
+  "name": "NowarDINCursive-Bliz-400-1.000.7z",
+  "size": 8672523,
+  "sha256": "193536001FCC5517B00F8ACDB918D8B6D7123A23634F4797B4ABCCB411124A03"
+ }
+}

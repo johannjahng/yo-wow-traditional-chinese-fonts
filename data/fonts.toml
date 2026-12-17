@@ -1,0 +1,516 @@
+# The fonts the site offers, in the order it lists them.
+#
+# Each family has its names and authors in English (en), Traditional Chinese (zh-TW) and Simplified
+# Chinese (zh-CN), its source page, its license, and one or more weights, Medium before Regular.
+# Each weight lists the font files to download. A file is either the font itself or, with
+# `member`, a file inside a .zip or .7z. `for` names the groups of game font files it may replace:
+#
+#   tc     the Traditional Chinese client's files (blei00d, bKAI00M, arheiuhk_bd, bHEI00M, bHEI01B)
+#   sc     the Simplified Chinese client's files (ARHei, ARKai_C, ARKai_T)
+#   ko     the Korean client's files (2002, 2002B, K_Damage, K_Pagetext)
+#   latin  the files of the English and other Latin-script clients (FRIZQT__, MORPHEUS, skurri)
+#   cyr    the Russian client's files (FRIZQT___CYR, MORPHEUS_CYR, SKURRI_CYR), and ARIALN, the
+#          chat font both the Latin-script and the Russian clients use
+#
+# tools/fonts.py checks each file's characters and keeps a group only if the file covers it. A
+# Nowar pack (`pack = true`) already holds a file for each game font name, made for that use; its
+# `member` has {name} where the game file's name goes.
+
+[[family]]
+id = "noto-sans-cjk"
+group = "sans"
+name = { en = "Noto Sans CJK", zh-TW = "Noto Sans CJK", zh-CN = "Noto Sans CJK" }
+author = { en = "Google and Adobe", zh-TW = "Google、Adobe", zh-CN = "Google、Adobe" }
+source = "https://github.com/notofonts/noto-cjk"
+license = "OFL-1.1"
+license_url = "https://github.com/notofonts/noto-cjk/blob/main/Sans/LICENSE"
+version = "2.004"
+
+[[family.weight]]
+name = "Medium"
+files = [
+  { url = "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Medium.otf", for = ["tc", "latin", "cyr"] },
+  { url = "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/SC/NotoSansSC-Medium.otf", for = ["sc"] },
+  { url = "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Medium.otf", for = ["ko"] },
+]
+
+[[family.weight]]
+name = "Regular"
+files = [
+  { url = "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf", for = ["tc", "latin", "cyr"] },
+  { url = "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/SC/NotoSansSC-Regular.otf", for = ["sc"] },
+  { url = "https://raw.githubusercontent.com/notofonts/noto-cjk/Sans2.004/Sans/SubsetOTF/KR/NotoSansKR-Regular.otf", for = ["ko"] },
+]
+
+[[family]]
+id = "genyo-gothic"
+group = "sans"
+name = { en = "GenYo Gothic", zh-TW = "源樣黑體", zh-CN = "源样黑体" }
+author = { en = "But Ko (ButTaiwan)", zh-TW = "But Ko（字嗨）", zh-CN = "But Ko（字嗨）" }
+source = "https://github.com/ButTaiwan/genyog-font"
+license = "OFL-1.1"
+license_url = "https://github.com/ButTaiwan/genyog-font/blob/master/SIL_Open_Font_License_1.1.txt"
+version = "2.100"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-R.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "genki-gothic"
+group = "sans"
+name = { en = "Genki Gothic", zh-TW = "源起黑體", zh-CN = "源起黑体" }
+author = { en = "But Ko (ButTaiwan)", zh-TW = "But Ko（字嗨）", zh-CN = "But Ko（字嗨）" }
+source = "https://github.com/ButTaiwan/genyog-font"
+license = "OFL-1.1"
+license_url = "https://github.com/ButTaiwan/genyog-font/blob/master/SIL_Open_Font_License_1.1.txt"
+version = "2.100"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-M.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenKiGothic2TW-R.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "genseki-gothic"
+group = "sans"
+name = { en = "GenSeki Gothic", zh-TW = "源石黑體", zh-CN = "源石黑体" }
+author = { en = "But Ko (ButTaiwan)", zh-TW = "But Ko（字嗨）", zh-CN = "But Ko（字嗨）" }
+source = "https://github.com/ButTaiwan/genseki-font"
+license = "OFL-1.1"
+license_url = "https://github.com/ButTaiwan/genseki-font/blob/master/SIL_Open_Font_License_1.1.txt"
+version = "2.100"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-M.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genseki-font/v2.100/otf/TW/GenSekiGothic2TW-R.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "taipei-sans"
+group = "sans"
+name = { en = "Taipei Sans TC", zh-TW = "台北黑體", zh-CN = "台北黑体" }
+author = { en = "JT Foundry", zh-TW = "翰字鑄造 JT Foundry", zh-CN = "翰字铸造 JT Foundry" }
+source = "https://sites.google.com/view/jtfoundry/zh-tw/downloads"
+license = "OFL-1.1"
+license_url = "https://openfontlicense.org/open-font-license-official-text/"
+version = "Beta"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download", name = "TaipeiSansTCBeta-Regular.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "sarasa-ui"
+group = "sans"
+name = { en = "Sarasa UI TC", zh-TW = "更紗黑體 UI TC", zh-CN = "更纱黑体 UI TC" }
+author = { en = "Belleve Invis", zh-TW = "Belleve Invis", zh-CN = "Belleve Invis" }
+source = "https://github.com/be5invis/Sarasa-Gothic"
+license = "OFL-1.1"
+license_url = "https://github.com/be5invis/Sarasa-Gothic/blob/main/LICENSE"
+version = "1.0.44"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaUiTC-TTF-1.0.44.7z", member = "SarasaUiTC-Regular.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "lxgw-neo-xihei"
+group = "sans"
+name = { en = "LXGW Neo XiHei", zh-TW = "霞鶩新晰黑", zh-CN = "霞鹜新晰黑" }
+author = { en = "LXGW", zh-TW = "落霞孤鶩 LXGW", zh-CN = "落霞孤鹜 LXGW" }
+source = "https://github.com/lxgw/LxgwNeoXiHei"
+license = "IPA"
+license_url = "https://github.com/lxgw/LxgwNeoXiHei/blob/main/LICENSE.md"
+version = "1.309"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v1.309/LXGWNeoXiHei.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "lxgw-xihei"
+group = "sans"
+name = { en = "LXGW XiHei", zh-TW = "霞鶩晰黑", zh-CN = "霞鹜晰黑" }
+author = { en = "LXGW", zh-TW = "落霞孤鶩 LXGW", zh-CN = "落霞孤鹜 LXGW" }
+source = "https://github.com/lxgw/LxgwXiHei"
+license = "IPA"
+license_url = "https://github.com/lxgw/LxgwXiHei/blob/main/LICENSE.md"
+version = "1.003"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/lxgw/LxgwXiHei/releases/download/v1.003/LXGWXiHeiMN.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "xihei-partner"
+group = "sans"
+name = { en = "XiHei Partner", zh-TW = "晰黑伴侶", zh-CN = "晰黑伴侣" }
+author = { en = "LXGW", zh-TW = "落霞孤鶩 LXGW", zh-CN = "落霞孤鹜 LXGW" }
+source = "https://github.com/lxgw/XiHeiPartner"
+license = "OFL-1.1"
+license_url = "https://github.com/lxgw/XiHeiPartner/blob/main/OFL.txt"
+version = "2.027"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://raw.githubusercontent.com/lxgw/XiHeiPartner/d57e84bbb8aea78b60d5c3e88e010e6c91ae8583/TTF/XiHeiPartner-Regular.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "gensen-rounded"
+group = "rounded"
+name = { en = "GenSen Rounded", zh-TW = "源泉圓體", zh-CN = "源泉圆体" }
+author = { en = "But Ko (ButTaiwan)", zh-TW = "But Ko（字嗨）", zh-CN = "But Ko（字嗨）" }
+source = "https://github.com/ButTaiwan/gensen-font"
+license = "OFL-1.1"
+license_url = "https://github.com/ButTaiwan/gensen-font/blob/master/SIL_Open_Font_License_1.1.txt"
+version = "2.100"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-R.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "genyo-min"
+group = "serif"
+name = { en = "GenYo Serif", zh-TW = "源樣明體", zh-CN = "源样明体" }
+author = { en = "But Ko (ButTaiwan)", zh-TW = "But Ko（字嗨）", zh-CN = "But Ko（字嗨）" }
+source = "https://github.com/ButTaiwan/genyo-font"
+license = "OFL-1.1"
+license_url = "https://github.com/ButTaiwan/genyo-font/blob/master/SIL_Open_Font_License_1.1.txt"
+version = "2.100"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-M.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenYoMin2TW-R.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "genki-min"
+group = "serif"
+name = { en = "Genki Serif", zh-TW = "源起明體", zh-CN = "源起明体" }
+author = { en = "But Ko (ButTaiwan)", zh-TW = "But Ko（字嗨）", zh-CN = "But Ko（字嗨）" }
+source = "https://github.com/ButTaiwan/genyo-font"
+license = "OFL-1.1"
+license_url = "https://github.com/ButTaiwan/genyo-font/blob/master/SIL_Open_Font_License_1.1.txt"
+version = "2.100"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-M.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genyo-font/v2.100/otf/TW/GenKiMin2TW-R.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "genwan-min"
+group = "serif"
+name = { en = "GenWan Serif", zh-TW = "源雲明體", zh-CN = "源云明体" }
+author = { en = "But Ko (ButTaiwan)", zh-TW = "But Ko（字嗨）", zh-CN = "But Ko（字嗨）" }
+source = "https://github.com/ButTaiwan/genwan-font"
+license = "OFL-1.1"
+license_url = "https://github.com/ButTaiwan/genwan-font/blob/master/SIL_Open_Font_License_1.1.txt"
+version = "2.100"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-R.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "genryu-min"
+group = "serif"
+name = { en = "GenRyu Serif", zh-TW = "源流明體", zh-CN = "源流明体" }
+author = { en = "But Ko (ButTaiwan)", zh-TW = "But Ko（字嗨）", zh-CN = "But Ko（字嗨）" }
+source = "https://github.com/ButTaiwan/genryu-font"
+license = "OFL-1.1"
+license_url = "https://github.com/ButTaiwan/genryu-font/blob/master/SIL_Open_Font_License_1.1.txt"
+version = "2.100"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-M.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://raw.githubusercontent.com/ButTaiwan/genryu-font/v2.100/otf/TW/GenRyuMin2TW-R.otf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "lxgw-neo-zhisong"
+group = "serif"
+name = { en = "LXGW Neo ZhiSong", zh-TW = "霞鶩新緻宋", zh-CN = "霞鹜新致宋" }
+author = { en = "LXGW", zh-TW = "落霞孤鶩 LXGW", zh-CN = "落霞孤鹜 LXGW" }
+source = "https://github.com/lxgw/LxgwNeoZhiSong"
+license = "IPA"
+license_url = "https://github.com/lxgw/LxgwNeoZhiSong/blob/main/LICENSE.md"
+version = "1.071"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "lxgw-zhisong"
+group = "serif"
+name = { en = "LXGW ZhiSong", zh-TW = "霞鶩緻宋", zh-CN = "霞鹜致宋" }
+author = { en = "LXGW", zh-TW = "落霞孤鶩 LXGW", zh-CN = "落霞孤鹜 LXGW" }
+source = "https://github.com/lxgw/LxgwZhiSong"
+license = "IPA"
+license_url = "https://github.com/lxgw/LxgwZhiSong/blob/main/LICENSE.md"
+version = "1.003"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/lxgw/LxgwZhiSong/releases/download/v1.003/LXGWZhiSongMN.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "lxgw-wenkai"
+group = "kai"
+name = { en = "LXGW WenKai", zh-TW = "霞鶩文楷", zh-CN = "霞鹜文楷" }
+author = { en = "LXGW", zh-TW = "落霞孤鶩 LXGW", zh-CN = "落霞孤鹜 LXGW" }
+source = "https://github.com/lxgw/LxgwWenKai"
+sources = ["https://github.com/lxgw/LxgwWenkaiTC"]
+license = "OFL-1.1"
+license_url = "https://github.com/lxgw/LxgwWenKai/blob/main/OFL.txt"
+version = "1.530"
+
+[[family.weight]]
+name = "Medium"
+files = [
+  { url = "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf", for = ["tc", "ko", "latin", "cyr"] },
+  { url = "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf", for = ["sc"] },
+]
+
+[[family.weight]]
+name = "Regular"
+files = [
+  { url = "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Regular.ttf", for = ["tc", "ko", "latin", "cyr"] },
+  { url = "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Regular.ttf", for = ["sc"] },
+]
+
+[[family]]
+id = "lxgw-zhenkai"
+group = "kai"
+name = { en = "LXGW ZhenKai", zh-TW = "霞鶩臻楷", zh-CN = "霞鹜臻楷" }
+author = { en = "LXGW", zh-TW = "落霞孤鶩 LXGW", zh-CN = "落霞孤鹜 LXGW" }
+source = "https://github.com/lxgw/LxgwZhenKai"
+license = "OFL-1.1"
+license_url = "https://github.com/lxgw/LxgwZhenKai/blob/main/OFL.txt"
+version = "0.828"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/lxgw/LxgwZhenKai/releases/download/v0.828/LXGWZhenKaiSlabGB-Regular.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "lxgw-bright"
+group = "kai"
+name = { en = "LXGW Bright", zh-TW = "LXGW Bright", zh-CN = "LXGW Bright" }
+author = { en = "LXGW", zh-TW = "落霞孤鶩 LXGW", zh-CN = "落霞孤鹜 LXGW" }
+source = "https://github.com/lxgw/LxgwBright"
+license = "OFL-1.1"
+license_url = "https://github.com/lxgw/LxgwBright/blob/main/OFL.txt"
+version = "26.10.22"
+
+[[family.weight]]
+name = "Medium"
+files = [
+  { url = "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Medium.ttf", for = ["tc", "ko", "latin", "cyr"] },
+  { url = "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightGB/LXGWBrightGB-Medium.ttf", for = ["sc"] },
+]
+
+[[family.weight]]
+name = "Regular"
+files = [
+  { url = "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightTC/LXGWBrightTC-Regular.ttf", for = ["tc", "ko", "latin", "cyr"] },
+  { url = "https://raw.githubusercontent.com/lxgw/LxgwBright/26.10.22/LXGWBrightGB/LXGWBrightGB-Regular.ttf", for = ["sc"] },
+]
+
+[[family]]
+id = "klee-one-tc"
+group = "kai"
+name = { en = "Klee One TC", zh-TW = "Klee One 繁體中文版", zh-CN = "Klee One 繁体中文版" }
+author = { en = "Dorawei, from Klee One by Fontworks", zh-TW = "Dorawei，改自 Fontworks 的 Klee One", zh-CN = "Dorawei，改自 Fontworks 的 Klee One" }
+source = "https://dorawei.xyz/klee-one-tc/"
+license = "OFL-1.1"
+license_url = "https://github.com/fontworks-fonts/Klee/blob/master/OFL.txt"
+version = "1.00"
+
+[[family.weight]]
+name = "SemiBold"
+files = [{ url = "https://raw.githubusercontent.com/dorawei/klee-tc/9a5fab6f2b1e4ead72ae9637c8e5b9783bc15d56/KleeOne-SemiBold-TC.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "iansui"
+group = "kai"
+name = { en = "Iansui", zh-TW = "芫荽", zh-CN = "芫荽" }
+author = { en = "But Ko (ButTaiwan)", zh-TW = "But Ko（字嗨）", zh-CN = "But Ko（字嗨）" }
+source = "https://github.com/ButTaiwan/iansui"
+license = "OFL-1.1"
+license_url = "https://github.com/ButTaiwan/iansui/blob/main/OFL.txt"
+version = "1.020"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/ButTaiwan/iansui/releases/download/v1.020/iansui.zip", member = "Iansui-Regular.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "lxgw-marker-gothic"
+group = "kai"
+name = { en = "LXGW Marker Gothic", zh-TW = "霞鶩漫黑", zh-CN = "霞鹜漫黑" }
+author = { en = "LXGW", zh-TW = "落霞孤鶩 LXGW", zh-CN = "落霞孤鹜 LXGW" }
+source = "https://github.com/lxgw/LxgwMarkerGothic"
+license = "OFL-1.1"
+license_url = "https://github.com/lxgw/LxgwMarkerGothic/blob/main/OFL.txt"
+version = "1.015"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip", member = "LxgwMarkerGothic-v1.015/fonts/ttf/LXGWMarkerGothic-Regular.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "nowar-sans"
+group = "nowar"
+name = { en = "Nowar Sans", zh-TW = "有愛黑體", zh-CN = "有爱黑体" }
+author = { en = "Cyano Hao (Nowar Typeface)", zh-TW = "Cyano Hao（有愛字型）", zh-CN = "Cyano Hao（有爱字体）" }
+source = "https://github.com/nowar-fonts/Nowar-Sans"
+license = "OFL-1.1"
+license_url = "https://github.com/nowar-fonts/Nowar-Sans/blob/master/LICENSE.txt"
+version = "1.0.1"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-500-1.0.1.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-Sans/releases/download/v1.0.1/NowarSans-Bliz-400-1.0.1.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family]]
+id = "nowar-rounded"
+group = "nowar"
+name = { en = "Nowar Rounded", zh-TW = "有愛圓體", zh-CN = "有爱圆体" }
+author = { en = "Cyano Hao (Nowar Typeface)", zh-TW = "Cyano Hao（有愛字型）", zh-CN = "Cyano Hao（有爱字体）" }
+source = "https://github.com/nowar-fonts/Nowar-Rounded"
+license = "OFL-1.1"
+license_url = "https://github.com/nowar-fonts/Nowar-Rounded/blob/master/LICENSE.txt"
+version = "0.3.0"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-500-0.3.0.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-Rounded/releases/download/v0.3.0/NowarRounded-Bliz-400-0.3.0.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family]]
+id = "nowar-serif"
+group = "nowar"
+name = { en = "Nowar Serif", zh-TW = "有愛明體", zh-CN = "有爱宋体" }
+author = { en = "Cyano Hao (Nowar Typeface)", zh-TW = "Cyano Hao（有愛字型）", zh-CN = "Cyano Hao（有爱字体）" }
+source = "https://github.com/nowar-fonts/Nowar-Serif"
+license = "OFL-1.1"
+license_url = "https://github.com/nowar-fonts/Nowar-Serif/blob/master/LICENSE.txt"
+version = "0.1.0"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-500-0.1.0.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-Serif/releases/download/v0.1.0/NowarSerif-TW-400-0.1.0.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family]]
+id = "nowar-neo-sans"
+group = "nowar"
+name = { en = "Nowar Neo Sans", zh-TW = "有愛新黑", zh-CN = "有爱新黑" }
+author = { en = "Cyano Hao (Nowar Typeface)", zh-TW = "Cyano Hao（有愛字型）", zh-CN = "Cyano Hao（有爱字体）" }
+source = "https://github.com/nowar-fonts/Nowar-Neo-Sans"
+license = "OFL-1.1"
+license_url = "https://github.com/nowar-fonts/Nowar-Neo-Sans/blob/master/LICENSE.txt"
+version = "0.8.0"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-500-0.8.0.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-Neo-Sans/releases/download/v0.8.0/NowarNeoSans-Bliz-400-0.8.0.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family]]
+id = "nowar-cnc"
+group = "nowar"
+name = { en = "Nowar C² (Clear & Crisp)", zh-TW = "有愛銳方", zh-CN = "有爱锐方" }
+author = { en = "Cyano Hao (Nowar Typeface)", zh-TW = "Cyano Hao（有愛字型）", zh-CN = "Cyano Hao（有爱字体）" }
+source = "https://github.com/nowar-fonts/Nowar-CnC"
+license = "OFL-1.1"
+license_url = "https://github.com/nowar-fonts/Nowar-CnC/blob/master/LICENSE.txt"
+version = "0.2.1"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-500-0.2.1.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-CnC/releases/download/v0.2.1/NowarCnC-TW-400-0.2.1.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family]]
+id = "nowar-din"
+group = "nowar"
+name = { en = "Nowar DIN", zh-TW = "有愛獨逸", zh-CN = "有爱独逸" }
+author = { en = "Cyano Hao (Nowar Typeface)", zh-TW = "Cyano Hao（有愛字型）", zh-CN = "Cyano Hao（有爱字体）" }
+source = "https://github.com/nowar-fonts/Nowar-DIN"
+license = "OFL-1.1"
+license_url = "https://github.com/nowar-fonts/Nowar-DIN/blob/master/LICENSE.txt"
+version = "1.000"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-500-1.000.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDIN-Bliz-400-1.000.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family]]
+id = "nowar-din-cursive"
+group = "nowar"
+name = { en = "Nowar DIN Cursive", zh-TW = "有愛獨逸手寫體", zh-CN = "有爱独逸手写体" }
+author = { en = "Cyano Hao (Nowar Typeface)", zh-TW = "Cyano Hao（有愛字型）", zh-CN = "Cyano Hao（有爱字体）" }
+source = "https://github.com/nowar-fonts/Nowar-DIN"
+license = "OFL-1.1"
+license_url = "https://github.com/nowar-fonts/Nowar-DIN/blob/master/LICENSE.txt"
+version = "1.000"
+
+[[family.weight]]
+name = "Medium"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-500-1.000.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z", member = "Fonts/{name}.ttf", pack = true }]

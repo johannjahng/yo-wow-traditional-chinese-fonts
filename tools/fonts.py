@@ -64,6 +64,7 @@ CYRILLIC = set(range(0x410, 0x450)) | {0x401, 0x451}
 PUNCT = {ord(c) for c in "，。、：；！？「」（）《》…"}
 
 
+KANA = set(range(0x3041, 0x3097)) | set(range(0x30A1, 0x30FB)) | {0x30FC}
 def share(have: set[int], need: set[int]) -> float:
     return round(len(have & need) / len(need), 4)
 
@@ -81,6 +82,7 @@ def metrics(cmap: set[int]) -> dict[str, float]:
         "punct": share(cmap, PUNCT),
     }
 
+        "kana": share(cmap, KANA),
 
 def covers(group: str, m: dict[str, float]) -> bool:
     if m["ascii"] < 0.99:

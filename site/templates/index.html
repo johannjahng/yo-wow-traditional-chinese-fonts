@@ -77,8 +77,9 @@
       <p class="sample" data-target="FRIZQT__"><span class="sample-label">{{ t.sample_digits }}</span><span class="sample-text" lang="en">{{ card_samples.digits }}</span></p>
     </div>
     <p class="covers"><span class="covers-label">{{ t.covers }}</span>
-      {% for g in ("tc", "sc", "latin", "cyr", "ko") %}
-      <span class="cov {{ 'yes' if g in w0.groups else 'no' }}" data-group="{{ g }}">{{ t['cov_' ~ g] }}</span>
+      {% for g in ("tc", "sc", "ja", "ko", "latin", "cyr") %}
+      {% set has = w0.kana if g == "ja" else g in w0.groups %}
+      <span class="cov {{ 'yes' if has else 'no' }}" data-group="{{ g }}" title="{{ t.cov_ja_title if g == 'ja' else t.cov_client_title }}">{{ t['cov_' ~ g] }}</span>
       {% endfor %}
       {% if w0.groups | length < 5 %}<span class="quiet">{{ t.cov_kept }}</span>{% endif %}
     </p>

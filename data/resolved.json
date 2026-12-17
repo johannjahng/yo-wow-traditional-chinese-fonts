@@ -89,6 +89,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -100,6 +101,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -111,6 +113,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -122,6 +125,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -133,6 +137,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -227,6 +232,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -238,6 +244,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -249,6 +256,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -260,6 +268,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -271,6 +280,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -367,6 +377,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -378,6 +389,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -389,6 +401,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -400,6 +413,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -411,6 +425,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -505,6 +520,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -516,6 +532,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -527,6 +544,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -538,6 +556,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -549,6 +568,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -645,6 +665,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -656,6 +677,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -667,6 +689,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -678,6 +701,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -689,6 +713,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -783,6 +808,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -794,6 +820,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -805,6 +832,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -816,6 +844,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -827,6 +856,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -923,6 +953,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -934,6 +965,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -945,6 +977,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -956,6 +989,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -967,6 +1001,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -1061,6 +1096,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -1072,6 +1108,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -1083,6 +1120,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -1094,6 +1132,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -1105,6 +1144,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -1185,6 +1225,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -1196,6 +1237,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -1207,6 +1249,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -1218,6 +1261,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -1229,6 +1273,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -1330,6 +1375,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -1341,6 +1387,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -1352,6 +1399,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -1363,6 +1411,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -1374,6 +1423,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -1454,6 +1504,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -1465,6 +1516,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -1476,6 +1528,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -1487,6 +1540,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -1498,6 +1552,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -1583,6 +1638,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -1594,6 +1650,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -1605,6 +1662,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -1616,6 +1674,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -1627,6 +1686,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -1664,6 +1724,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 0.0,
+     "kana": 0.0,
      "punct": 0.0714
     },
     "sc": {
@@ -1675,6 +1736,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 0.0,
+     "kana": 0.0,
      "punct": 0.0714
     },
     "ko": {
@@ -1686,6 +1748,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 0.0,
+     "kana": 0.0,
      "punct": 0.0714
     },
     "latin": {
@@ -1697,6 +1760,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 0.0,
+     "kana": 0.0,
      "punct": 0.0714
     },
     "cyr": {
@@ -1708,6 +1772,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 0.0,
+     "kana": 0.0,
      "punct": 0.0714
     }
    },
@@ -1821,6 +1886,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -1832,6 +1898,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -1843,6 +1910,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -1854,6 +1922,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -1865,6 +1934,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -1959,6 +2029,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -1970,6 +2041,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -1981,6 +2053,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -1992,6 +2065,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -2003,6 +2077,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -2099,6 +2174,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -2110,6 +2186,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -2121,6 +2198,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -2132,6 +2210,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -2143,6 +2222,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -2237,6 +2317,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -2248,6 +2329,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -2259,6 +2341,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -2270,6 +2353,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -2281,6 +2365,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -2377,6 +2462,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -2388,6 +2474,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -2399,6 +2486,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -2410,6 +2498,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -2421,6 +2510,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -2515,6 +2605,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -2526,6 +2617,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -2537,6 +2629,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -2548,6 +2641,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -2559,6 +2653,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -2655,6 +2750,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -2666,6 +2762,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -2677,6 +2774,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -2688,6 +2786,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -2699,6 +2798,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -2793,6 +2893,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -2804,6 +2905,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -2815,6 +2917,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -2826,6 +2929,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -2837,6 +2941,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -2933,6 +3038,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -2944,6 +3050,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -2955,6 +3062,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -2966,6 +3074,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -2977,6 +3086,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -3071,6 +3181,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -3082,6 +3193,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -3093,6 +3205,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -3104,6 +3217,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -3115,6 +3229,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -3195,6 +3310,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -3206,6 +3322,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -3217,6 +3334,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -3228,6 +3346,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -3239,6 +3358,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -3324,6 +3444,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -3335,6 +3456,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -3346,6 +3468,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -3357,6 +3480,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -3368,6 +3492,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -3453,6 +3578,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -3464,6 +3590,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -3475,6 +3602,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -3486,6 +3614,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -3497,6 +3626,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -3580,6 +3710,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -3591,6 +3722,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -3602,6 +3734,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -3613,6 +3746,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -3624,6 +3758,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -3709,6 +3844,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -3720,6 +3856,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -3731,6 +3868,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -3742,6 +3880,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -3753,6 +3892,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -3838,6 +3978,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -3849,6 +3990,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -3860,6 +4002,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -3871,6 +4014,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -3882,6 +4026,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -3965,6 +4110,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -3976,6 +4122,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -3987,6 +4134,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -3998,6 +4146,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -4009,6 +4158,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -4094,6 +4244,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -4105,6 +4256,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -4116,6 +4268,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -4127,6 +4280,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -4138,6 +4292,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -4211,6 +4366,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -4222,6 +4378,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -4233,6 +4390,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -4244,6 +4402,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -4255,6 +4414,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -4359,6 +4519,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -4370,6 +4531,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -4381,6 +4543,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -4392,6 +4555,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -4403,6 +4567,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -4499,6 +4664,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -4510,6 +4676,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -4521,6 +4688,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -4532,6 +4700,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -4543,6 +4712,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -4637,6 +4807,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -4648,6 +4819,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -4659,6 +4831,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -4670,6 +4843,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -4681,6 +4855,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -4777,6 +4952,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -4788,6 +4964,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -4799,6 +4976,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -4810,6 +4988,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -4821,6 +5000,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -4915,6 +5095,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -4926,6 +5107,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -4937,6 +5119,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -4948,6 +5131,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -4959,6 +5143,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -5055,6 +5240,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -5066,6 +5252,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -5077,6 +5264,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -5088,6 +5276,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 0.0,
      "punct": 0.0714
     },
     "cyr": {
@@ -5099,6 +5288,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -5193,6 +5383,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -5204,6 +5395,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -5215,6 +5407,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -5226,6 +5419,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 0.0,
      "punct": 0.0714
     },
     "cyr": {
@@ -5237,6 +5431,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -5333,6 +5528,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -5344,6 +5540,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -5355,6 +5552,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -5366,6 +5564,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -5377,6 +5576,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -5471,6 +5671,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -5482,6 +5683,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -5493,6 +5695,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -5504,6 +5707,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -5515,6 +5719,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -5611,6 +5816,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -5622,6 +5828,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -5633,6 +5840,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -5644,6 +5852,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 0.0,
      "punct": 0.0714
     },
     "cyr": {
@@ -5655,6 +5864,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -5749,6 +5959,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -5760,6 +5971,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -5771,6 +5983,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -5782,6 +5995,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 0.0,
      "punct": 0.0714
     },
     "cyr": {
@@ -5793,6 +6007,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -5889,6 +6104,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -5900,6 +6116,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -5911,6 +6128,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -5922,6 +6140,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -5933,6 +6152,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -6027,6 +6247,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -6038,6 +6259,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -6049,6 +6271,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -6060,6 +6283,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -6071,6 +6295,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -6167,6 +6392,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -6178,6 +6404,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -6189,6 +6416,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -6200,6 +6428,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -6211,6 +6440,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },
@@ -6305,6 +6535,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "sc": {
@@ -6316,6 +6547,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "ko": {
@@ -6327,6 +6559,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "latin": {
@@ -6338,6 +6571,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     },
     "cyr": {
@@ -6349,6 +6583,7 @@
      "ascii": 1.0,
      "latin1": 1.0,
      "cyrillic": 1.0,
+     "kana": 1.0,
      "punct": 1.0
     }
    },

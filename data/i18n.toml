@@ -258,9 +258,9 @@ zh-CN = "下载 {0}"
 en = "Downloads {0}"
 
 [covers]
-zh-TW = "替換的遊戲語言"
-zh-CN = "替换的游戏语言"
-en = "Game languages it replaces"
+zh-TW = "支援的語言"
+zh-CN = "支持的语言"
+en = "Languages"
 
 [cov_tc]
 zh-TW = "傳中"
@@ -271,6 +271,21 @@ en = "Trad. Chinese"
 zh-TW = "簡中"
 zh-CN = "简中"
 en = "Simp. Chinese"
+
+[cov_ja]
+zh-TW = "日文"
+zh-CN = "日文"
+en = "Japanese"
+
+[cov_ja_title]
+zh-TW = "字型有日文假名，聊天裡的日文能正常顯示。魔獸世界沒有日文版，所以沒有要替換的日文字型檔。"
+zh-CN = "字体有日文假名，聊天里的日文能正常显示。魔兽世界没有日文版，所以没有要替换的日文字体文件。"
+en = "The font has Japanese kana, so Japanese in chat shows. World of Warcraft has no Japanese client, so there are no Japanese font files to replace."
+
+[cov_client_title]
+zh-TW = "替換這個語言版本遊戲的字型檔"
+zh-CN = "替换这个语言版本游戏的字体文件"
+en = "Replaces this client language's font files"
 
 [cov_ko]
 zh-TW = "韓文"
@@ -288,9 +303,9 @@ zh-CN = "俄文"
 en = "Russian"
 
 [cov_kept]
-zh-TW = "沒打勾的語言保留遊戲預設字型。"
-zh-CN = "没打勾的语言保留游戏默认字体。"
-en = "Languages without a tick keep the game's own fonts."
+zh-TW = "沒打勾的遊戲語言保留遊戲預設字型。"
+zh-CN = "没打勾的游戏语言保留游戏默认字体。"
+en = "Game languages without a tick keep the game's own fonts."
 
 [rare_missing]
 zh-TW = "缺少部分罕用字：常用字齊全，但 Big5 只涵蓋 {0}，少見的字在遊戲裡會顯示成方框。"

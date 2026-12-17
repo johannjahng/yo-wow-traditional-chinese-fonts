@@ -24,6 +24,7 @@ commands it hands out are PowerShell. How the fonts are picked and added is in
 | Run the tests                                | `uv run pytest`                             |
 | Build the site into `_site/`                 | `uv run python tools/build.py`              |
 | Download the fonts, make the preview fonts   | `uv run --group fonts python tools/fonts.py` |
+| Draw the link preview image                  | `uv run --group fonts python tools/og.py`    |
 | Check the downloads are unchanged            | `uv run python tools/check_sources.py`      |
 | Format Python                                | `uv format`                                 |
 | Format and lint Markdown                     | `uvx rumdl@0.4.2 fmt .`, `uvx rumdl@0.4.2 check .` |

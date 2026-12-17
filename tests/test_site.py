@@ -61,3 +61,12 @@ def test_the_uninstall_command_is_on_every_font_page(built) -> None:
     out, _ = built
     for folder in site.LANGS.values():
         assert 'data-kind="uninstall"' in (out / folder / "index.html").read_text(encoding="utf-8")
+
+
+def test_every_page_has_a_link_preview(built) -> None:
+    out, _ = built
+    assert (site.SITE / "static" / "og.jpg").exists()
+    for page in pages(out):
+        html = page.read_text(encoding="utf-8")
+        assert f'<meta property="og:image" content="{site.SITE_URL}static/og.jpg">' in html, page
+        assert '<meta name="twitter:card" content="summary_large_image">' in html, page

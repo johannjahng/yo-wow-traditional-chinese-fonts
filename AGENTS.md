@@ -38,7 +38,8 @@ mix, plus a FAQ and a licenses and credits page.
   `engine.py` does; `preview.js` runs the preview page), and the fonts.
 - `tools/fonts.py`: downloads every font, records its hash and coverage, and
   makes the preview and heading fonts. `tools/build.py`: builds the site into
-  `_site/`. `tools/check_sources.py`: checks the downloads are unchanged.
+  `_site/`. `tools/og.py`: draws `site/static/og.jpg`, the image link previews
+  show. `tools/check_sources.py`: checks the downloads are unchanged.
 - `tests/`: the tests. `.github/workflows/`: the checks, the Pages deployment
   and the weekly source check.
 

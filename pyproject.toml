@@ -8,7 +8,7 @@ dependencies = ["jinja2==3.1.6", "markdown==3.11.4"]
 
 [dependency-groups]
 dev = ["pytest==9.2.0"]
-fonts = ["fonttools==4.69.1", "brotli==1.2.1"]
+fonts = ["fonttools==4.69.1", "brotli==1.2.1", "pillow==13.0.0"]
 
 [build-system]
 requires = ["hatchling==1.33.0"]

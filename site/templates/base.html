@@ -4,7 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{{ t.site_name }}{% endblock %}</title>
-<meta name="description" content="{{ t.site_tagline }}">
+<meta name="description" content="{{ t.hero_lead }}">
+<link rel="canonical" href="{{ site_url }}{{ folder }}/{{ pages[page] }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ t.site_name }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ t.hero_lead }}">
+<meta property="og:url" content="{{ site_url }}{{ folder }}/{{ pages[page] }}">
+<meta property="og:image" content="{{ site_url }}static/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ t.og_alt }}">
+<meta property="og:locale" content="{{ og_locale }}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{ root }}static/favicon.svg" type="image/svg+xml">
 {% for code, dir in langs.items() %}
 <link rel="alternate" hreflang="{{ code }}" href="{{ root }}{{ dir }}/{{ pages[page] }}">

@@ -19,6 +19,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 SITE = ROOT / "site"
 DATA = ROOT / "data"
 REPO = "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts"
+SITE_URL = "https://johannjahng.github.io/yo-wow-traditional-chinese-fonts/"
+OG_LOCALE = {"zh-TW": "zh_TW", "zh-CN": "zh_CN", "en": "en_US"}
 LANGS = {"zh-TW": "zh-tw", "zh-CN": "zh-cn", "en": "en"}
 PAGES = {"index": "", "preview": "preview/", "faq": "faq/", "credits": "credits/"}
 GAME_LANG = {"zh-TW": "zhTW", "zh-CN": "zhCN", "en": "enUS"}
@@ -211,6 +213,8 @@ def build(out: pathlib.Path) -> str:
             "t": t,
             "langs": LANGS,
             "v": assets,
+            "site_url": SITE_URL,
+            "og_locale": OG_LOCALE[lang],
             "repo": REPO,
             "flavors": list(wow.FLAVORS),
             "data": js_data(lang, t, catalog),
@@ -241,6 +245,8 @@ def build(out: pathlib.Path) -> str:
         out / "index.html",
         "root",
         root="",
+        site_url=SITE_URL,
+        og=strings("zh-TW"),
         langs=LANGS,
         names={lang: strings(lang)["lang_name"] for lang in LANGS},
         titles={lang: strings(lang)["site_name"] for lang in LANGS},

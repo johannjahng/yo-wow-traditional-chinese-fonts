@@ -28,8 +28,9 @@
 - It looks like classic World of Warcraft: dark framed panels, gold headings,
   parchment and red buttons, drawn in CSS without the game's art. Headings and
   the site's name use Goodmountain for Latin letters and digits and
-  王漢宗中隸書繁 for Chinese. Body text uses jf open 粉圓, and commands and
-  code use Monaspace Krypton.
+  王漢宗中隸書繁 for Chinese. Body text uses 珍奶圓體 (jf open 粉圓 with the
+  characters it lacks from 資源圓體), and commands and code use Monaspace
+  Krypton.
 - The font list has a table of contents that follows the reader down the page.
 - A font with both Medium and Regular offers both, Medium first; a font with
   only one weight offers that one.

@@ -637,9 +637,9 @@ zh-CN = "原始字体文件"
 en = "Original font files"
 
 [credits_body]
-zh-TW = "內文使用本站製作的珍奶圓體：以 justfont 的 jf open 粉圓（SIL OFL 1.1，漢字改自 MOTOYA 以 Apache-2.0 授權的 Kosugi Maru）為基礎，用 Cyano Hao 的資源圓體（SIL OFL 1.1）補上缺少的字。網站用的是子集，每種語言只含它頁面上的字，並依授權改名。"
-zh-CN = "正文使用本站制作的珍奶圆体：以 justfont 的 jf open 粉圆（SIL OFL 1.1，汉字改自 MOTOYA 以 Apache-2.0 授权的 Kosugi Maru）为基础，用 Cyano Hao 的资源圆体（SIL OFL 1.1）补上缺少的字。网站用的是子集，每种语言只含它页面上的字，并依授权改名。"
-en = "Body text uses Boba Tea, made for this site: jf open huninn by justfont (SIL OFL 1.1, its Chinese characters from Kosugi Maru by MOTOYA under Apache-2.0) with the characters it lacks from Resource Han Rounded by Cyano Hao (SIL OFL 1.1). The site uses subsets, each holding only its language's characters, renamed as the licenses ask."
+zh-TW = "內文使用本站作者製作的珍奶圓體：以 justfont 的 jf open 粉圓（SIL OFL 1.1，漢字改自 MOTOYA 以 Apache-2.0 授權的 Kosugi Maru）為基礎，用 Cyano Hao 的資源圓體（SIL OFL 1.1）補上缺少的字。網站用的是子集，每種語言只含它頁面上的字，並依授權改名。"
+zh-CN = "正文使用本站作者制作的珍奶圆体：以 justfont 的 jf open 粉圆（SIL OFL 1.1，汉字改自 MOTOYA 以 Apache-2.0 授权的 Kosugi Maru）为基础，用 Cyano Hao 的资源圆体（SIL OFL 1.1）补上缺少的字。网站用的是子集，每种语言只含它页面上的字，并依授权改名。"
+en = "Body text uses Boba Tea, made by this site's author: jf open huninn by justfont (SIL OFL 1.1, its Chinese characters from Kosugi Maru by MOTOYA under Apache-2.0) with the characters it lacks from Resource Han Rounded by Cyano Hao (SIL OFL 1.1). The site uses subsets, each holding only its language's characters, renamed as the licenses ask."
 
 [credits_mono]
 zh-TW = "指令和程式碼使用 GitHub 的 Monaspace Krypton（SIL OFL 1.1）的子集，只含英文字母、數字和標點，並依授權改名；其中的中文使用內文字型。"

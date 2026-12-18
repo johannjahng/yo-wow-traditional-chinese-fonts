@@ -30,16 +30,14 @@ Which file each part of the game uses, per client language, comes from the
 game's interface code (Gethe/wow-ui-source) and decides the parts on the
 preview page: `SLOTS`, `SLOT_OF` and `PREVIEW_FILE` in `wow.py`.
 
-## 珍奶圓體, the Site's Own Font
+## 珍奶圓體, the Body Font
 
-珍奶圓體 (Boba Tea) is jf open 粉圓 with the characters it lacks
-(Simplified Chinese, rare Traditional Chinese and Korean) filled in from
-資源圓體 Medium. `tools/bobatea.py` builds it into `.cache/build/` with its
-`OFL.txt` and the Apache License its Kosugi Maru parts come under. It is
-published as a release of this repository, such as `boba-tea-v1.000`,
-which `data/fonts.toml` and the body font in `tools/fonts.py` download from. To
-update it, raise `VERSION` in the script, build it, publish a new release with
-the three files, and point both at the new release.
+珍奶圓體 (Boba Tea), the body font, is jf open 粉圓 with the characters it
+lacks filled in from 資源圓體. It has a repository of its own,
+[chinese-font-boba-tea](https://github.com/johannjahng/chinese-font-boba-tea),
+which builds it and publishes its releases. `data/fonts.toml` and the body font
+in `tools/fonts.py` download it from one of those releases: to update it, point
+both at the new release and run `tools/fonts.py`.
 
 ## Adding or Updating a Font
 

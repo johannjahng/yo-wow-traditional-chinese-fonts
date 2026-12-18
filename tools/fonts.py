@@ -46,7 +46,7 @@ DISPLAY_URL = (
 )
 BODY_URL = (
     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/"
-    "bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf"
+    "boba-tea-rounded-v1.000/BobaTeaRounded-Regular.ttf"
 )
 MONO_URL = (
     "https://raw.githubusercontent.com/githubnext/monaspace/v1.400/fonts/Web%20Fonts/Static%20Web%20Fonts/"
@@ -391,8 +391,8 @@ def main() -> None:
     print(f"mono font: {(fonts_dir / 'mono.woff2').stat().st_size // 1024} KiB")
 
     # The body font: 珍奶圓體 (jf open huninn filled in from Resource Han Rounded, made by
-    # tools/bubbletea.py), one subset per language with every character of its pages.
-    src = fetch(BODY_URL, "BubbleTeaRounded-Regular.ttf")
+    # tools/bobatea.py), one subset per language with every character of its pages.
+    src = fetch(BODY_URL, "BobaTeaRounded-Regular.ttf")
     body_has = {chr(c) for c in font_cmap(src)}
     for folder, text in site.body_text(CACHE / "site").items():
         make_preview(

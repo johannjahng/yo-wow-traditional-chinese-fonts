@@ -39,7 +39,7 @@ mix, plus a FAQ and a licenses and credits page.
 - `tools/fonts.py`: downloads every font, records its hash and coverage, and
   makes the preview and heading fonts. `tools/build.py`: builds the site into
   `_site/`. `tools/og.py`: draws `site/static/og.jpg`, the image link previews
-  show. `tools/bubbletea.py`: builds 珍奶圓體, the site's own font, for its
+  show. `tools/bobatea.py`: builds 珍奶圓體, the site's own font, for its
   GitHub release. `tools/check_sources.py`: checks the downloads are unchanged.
 - `tests/`: the tests. `.github/workflows/`: the checks, the Pages deployment
   and the weekly source check.

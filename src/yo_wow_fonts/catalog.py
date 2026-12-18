@@ -32,6 +32,7 @@ class Family:
     license: str
     license_url: str
     version: str
+    about: dict[str, str] = field(default_factory=dict)
     weights: list[Weight] = field(default_factory=list)
 
     def weight(self, name: str) -> Weight:
@@ -90,6 +91,7 @@ def load() -> Catalog:
             f["license"],
             f["license_url"],
             f["version"],
+            f.get("about", {}),
         )
         for w in sorted(f["weight"], key=lambda w: wow.WEIGHT_ORDER.index(w["name"])):
             r = resolved[f["id"]][w["name"]]

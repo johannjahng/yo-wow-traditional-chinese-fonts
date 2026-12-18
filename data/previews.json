@@ -620,5 +620,45 @@
    "ARIALN": "jf-open-huninn-regular-179.woff2",
    "MORPHEUS": "jf-open-huninn-regular-179.woff2"
   }
+ },
+ "resource-han-rounded": {
+  "Medium": {
+   "blei00d": "resource-han-rounded-medium-180.woff2",
+   "FRIZQT__": "resource-han-rounded-medium-180.woff2",
+   "bKAI00M": "resource-han-rounded-medium-180.woff2",
+   "arheiuhk_bd": "resource-han-rounded-medium-180.woff2",
+   "bHEI00M": "resource-han-rounded-medium-180.woff2",
+   "ARIALN": "resource-han-rounded-medium-180.woff2",
+   "MORPHEUS": "resource-han-rounded-medium-180.woff2",
+   "ARKai_T": "resource-han-rounded-medium-181.woff2",
+   "ARHei": "resource-han-rounded-medium-181.woff2",
+   "ARKai_C": "resource-han-rounded-medium-181.woff2"
+  },
+  "Regular": {
+   "blei00d": "resource-han-rounded-regular-182.woff2",
+   "FRIZQT__": "resource-han-rounded-regular-182.woff2",
+   "bKAI00M": "resource-han-rounded-regular-182.woff2",
+   "arheiuhk_bd": "resource-han-rounded-regular-182.woff2",
+   "bHEI00M": "resource-han-rounded-regular-182.woff2",
+   "ARIALN": "resource-han-rounded-regular-182.woff2",
+   "MORPHEUS": "resource-han-rounded-regular-182.woff2",
+   "ARKai_T": "resource-han-rounded-regular-183.woff2",
+   "ARHei": "resource-han-rounded-regular-183.woff2",
+   "ARKai_C": "resource-han-rounded-regular-183.woff2"
+  }
+ },
+ "bubble-tea-rounded": {
+  "Regular": {
+   "blei00d": "bubble-tea-rounded-regular-184.woff2",
+   "ARKai_T": "bubble-tea-rounded-regular-184.woff2",
+   "FRIZQT__": "bubble-tea-rounded-regular-184.woff2",
+   "bKAI00M": "bubble-tea-rounded-regular-184.woff2",
+   "arheiuhk_bd": "bubble-tea-rounded-regular-184.woff2",
+   "bHEI00M": "bubble-tea-rounded-regular-184.woff2",
+   "ARHei": "bubble-tea-rounded-regular-184.woff2",
+   "ARKai_C": "bubble-tea-rounded-regular-184.woff2",
+   "ARIALN": "bubble-tea-rounded-regular-184.woff2",
+   "MORPHEUS": "bubble-tea-rounded-regular-184.woff2"
+  }
  }
 }

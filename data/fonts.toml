@@ -529,3 +529,45 @@ version = "2.1"
 [[family.weight]]
 name = "Regular"
 files = [{ url = "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+
+[[family]]
+id = "resource-han-rounded"
+group = "rounded"
+name = { en = "Resource Han Rounded", zh-TW = "資源圓體", zh-CN = "资源圆体" }
+author = { en = "Cyano Hao, from Source Han Sans by Adobe", zh-TW = "Cyano Hao，改自 Adobe 的思源黑體", zh-CN = "Cyano Hao，改自 Adobe 的思源黑体" }
+source = "https://github.com/CyanoHao/Resource-Han-Rounded"
+license = "OFL-1.1"
+license_url = "https://github.com/CyanoHao/Resource-Han-Rounded/blob/master/OFL-License.txt"
+version = "0.990"
+
+[[family.weight]]
+name = "Medium"
+files = [
+  { url = "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z", member = "ResourceHanRoundedTW-Medium.ttf", for = ["tc", "latin", "cyr"] },
+  { url = "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-CN-0.990.7z", member = "ResourceHanRoundedCN-Medium.ttf", for = ["sc"] },
+  { url = "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-KR-0.990.7z", member = "ResourceHanRoundedKR-Medium.ttf", for = ["ko"] },
+]
+
+[[family.weight]]
+name = "Regular"
+files = [
+  { url = "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z", member = "ResourceHanRoundedTW-Regular.ttf", for = ["tc", "latin", "cyr"] },
+  { url = "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-CN-0.990.7z", member = "ResourceHanRoundedCN-Regular.ttf", for = ["sc"] },
+  { url = "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-KR-0.990.7z", member = "ResourceHanRoundedKR-Regular.ttf", for = ["ko"] },
+]
+
+[[family]]
+id = "bubble-tea-rounded"
+group = "rounded"
+name = { en = "Bubble Tea Rounded", zh-TW = "珍奶圓體", zh-CN = "珍奶圆体" }
+author = { en = "Johann, from jf open huninn by justfont and Resource Han Rounded by Cyano Hao", zh-TW = "Johann 約翰，合併 justfont 的 jf open 粉圓與 Cyano Hao 的資源圓體", zh-CN = "Johann 约翰，合并 justfont 的 jf open 粉圆与 Cyano Hao 的资源圆体" }
+about = { en = "Made for this site: jf open huninn (the pearls) with the characters it lacks, Simplified Chinese, rare Traditional Chinese and Korean, filled in from Resource Han Rounded Medium (the milk tea).", zh-TW = "本站製作：以 jf open 粉圓（珍珠）為基礎，用資源圓體 Medium（奶茶）補上粉圓缺少的簡體字、罕用繁體字和韓文。", zh-CN = "本站制作：以 jf open 粉圆（珍珠）为基础，用资源圆体 Medium（奶茶）补上粉圆缺少的简体字、罕用繁体字和韩文。" }
+source = "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/tag/bubble-tea-rounded-v1.000"
+sources = ["https://justfont.com/huninn/", "https://github.com/CyanoHao/Resource-Han-Rounded"]
+license = "OFL-1.1"
+license_url = "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/OFL.txt"
+version = "1.000"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]

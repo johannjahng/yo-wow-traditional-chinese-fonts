@@ -57,8 +57,9 @@
       <div><dt>{{ t.author_label }}</dt><dd>{{ fam.author[lang] }}</dd></div>
       <div><dt>{{ t.license_label }}</dt><dd><a href="{{ fam.license_url }}">{{ fam.license }}</a></dd></div>
       <div><dt>{{ t.version_label }}</dt><dd>{{ fam.version }}</dd></div>
-      <div class="meta-source"><dt class="sr">{{ t.source_link }}</dt><dd><a href="{{ fam.source }}">{{ t.source_link }}</a>{% for s in fam.sources %} · <a href="{{ s }}">{{ s.split('/')[-1] }}</a>{% endfor %}</dd></div>
+      <div class="meta-source"><dt class="sr">{{ t.source_link }}</dt><dd><a href="{{ fam.source }}">{{ t.source_link }}</a>{% for s in fam.sources %} · <a href="{{ s }}">{{ s.rstrip('/').split('/')[-1] }}</a>{% endfor %}</dd></div>
     </dl>
+    {% if fam.about %}<p class="about">{{ fam.about[lang] }}</p>{% endif %}
     {% if c.weights | length > 1 %}
     <div class="weights" role="group" aria-label="{{ t.weight }}">
       <span class="weights-label">{{ t.weight }}</span>

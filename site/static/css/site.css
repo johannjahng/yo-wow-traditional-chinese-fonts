@@ -250,6 +250,7 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
 .cov.yes { color: var(--green); border-color: rgba(30, 255, 0, .35); }
 .cov.yes::before { content: "✓ "; }
 .cov.no { color: var(--muted); border-color: #4a3c28; text-decoration: line-through; }
+.about { margin: -4px 0 12px; font-size: 15px; color: var(--text); }
 .note { color: #ffcf7a; font-size: 14px; margin: 4px 0; }
 .note::before { content: "⚠ "; }
 .card-foot { margin: 10px 0 0; font-size: 14px; }

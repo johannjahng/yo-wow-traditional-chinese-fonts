@@ -557,17 +557,17 @@ files = [
 ]
 
 [[family]]
-id = "boba-tea-rounded"
+id = "boba-tea"
 group = "rounded"
-name = { en = "Boba Tea Rounded", zh-TW = "珍奶圓體", zh-CN = "珍奶圆体" }
+name = { en = "Boba Tea", zh-TW = "珍奶圓體", zh-CN = "珍奶圆体" }
 author = { en = "Johann, from jf open huninn by justfont and Resource Han Rounded by Cyano Hao", zh-TW = "Johann 約翰，合併 justfont 的 jf open 粉圓與 Cyano Hao 的資源圓體", zh-CN = "Johann 约翰，合并 justfont 的 jf open 粉圆与 Cyano Hao 的资源圆体" }
 about = { en = "Made for this site: jf open huninn (the pearls) with the characters it lacks, Simplified Chinese, rare Traditional Chinese and Korean, filled in from Resource Han Rounded Medium (the milk tea).", zh-TW = "本站製作：以 jf open 粉圓（珍珠）為基礎，用資源圓體 Medium（奶茶）補上粉圓缺少的簡體字、罕用繁體字和韓文。", zh-CN = "本站制作：以 jf open 粉圆（珍珠）为基础，用资源圆体 Medium（奶茶）补上粉圆缺少的简体字、罕用繁体字和韩文。" }
-source = "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/tag/boba-tea-rounded-v1.000"
+source = "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/tag/boba-tea-v1.000"
 sources = ["https://justfont.com/huninn/", "https://github.com/CyanoHao/Resource-Han-Rounded"]
 license = "OFL-1.1"
-license_url = "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/boba-tea-rounded-v1.000/OFL.txt"
+license_url = "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/boba-tea-v1.000/OFL.txt"
 version = "1.000"
 
 [[family.weight]]
 name = "Regular"
-files = [{ url = "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/boba-tea-rounded-v1.000/BobaTeaRounded-Regular.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]
+files = [{ url = "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/boba-tea-v1.000/BobaTea-Regular.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]

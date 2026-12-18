@@ -294,9 +294,9 @@
   "size": 17981905,
   "sha256": "E609A97C76C7529484667D70199C6DB74460EBE66FCC9BB3A09E65032D62B8EC"
  },
- "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/boba-tea-rounded-v1.000/BobaTeaRounded-Regular.ttf": {
-  "name": "BobaTeaRounded-Regular.ttf",
-  "size": 14363824,
-  "sha256": "B3B99016184A13CC3B26037D15BA85274DCAFEA872EB5D62D794435FECB85DC0"
+ "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/boba-tea-v1.000/BobaTea-Regular.ttf": {
+  "name": "BobaTea-Regular.ttf",
+  "size": 14363764,
+  "sha256": "9BCD3BF6768F5E3720B57A0E328C02B7BA5E4F2829467B39DB51299B39B34A75"
  }
 }

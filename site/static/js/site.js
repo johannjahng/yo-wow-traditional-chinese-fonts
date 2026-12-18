@@ -131,11 +131,17 @@
     renderAll();
   }
 
+  // Show a short confirmation on a button. The button's own label is kept the first time, and a new
+  // flash restarts the timer, so quick clicks in a row never leave the confirmation behind.
   function flash(button, text) {
-    var old = button.textContent;
+    if (!button.dataset.label) button.dataset.label = button.textContent;
     button.textContent = text;
     button.classList.add("done");
-    setTimeout(function () { button.textContent = old; button.classList.remove("done"); }, 1600);
+    clearTimeout(button.yoFlash);
+    button.yoFlash = setTimeout(function () {
+      button.textContent = button.dataset.label;
+      button.classList.remove("done");
+    }, 1600);
   }
 
   function copy(text, button) {

@@ -278,5 +278,25 @@
   "name": "jf-openhuninn-2.1.ttf",
   "size": 4911464,
   "sha256": "9D5BF4932D31FE94C18CD8CFDDC98BC1B14CE10F4E354C682179DB290A99C825"
+ },
+ "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z": {
+  "name": "RHR-TW-0.990.7z",
+  "size": 26167775,
+  "sha256": "44CDEA2DAD5947B45F674A10E25D0A44845DD4D832531FB1B9774A691189BC36"
+ },
+ "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-CN-0.990.7z": {
+  "name": "RHR-CN-0.990.7z",
+  "size": 38463511,
+  "sha256": "E7005F7B4A7A0B8352D32C4A1358FF47564EB73BE7FDB2DB00D9F792755E9DC7"
+ },
+ "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-KR-0.990.7z": {
+  "name": "RHR-KR-0.990.7z",
+  "size": 17981905,
+  "sha256": "E609A97C76C7529484667D70199C6DB74460EBE66FCC9BB3A09E65032D62B8EC"
+ },
+ "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf": {
+  "name": "BubbleTeaRounded-Regular.ttf",
+  "size": 14363840,
+  "sha256": "DD1E82B7EFD5CFEE8385E788498EF7BCDB427D3FA30FDAF025C4698ECBE88CD2"
  }
 }

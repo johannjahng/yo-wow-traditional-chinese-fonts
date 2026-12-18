@@ -6714,5 +6714,438 @@
     "K_Pagetext"
    ]
   }
+ },
+ "resource-han-rounded": {
+  "Medium": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-CN-0.990.7z",
+     "ResourceHanRoundedCN-Medium.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-CN-0.990.7z",
+     "ResourceHanRoundedCN-Medium.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-CN-0.990.7z",
+     "ResourceHanRoundedCN-Medium.ttf"
+    ],
+    "2002": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-KR-0.990.7z",
+     "ResourceHanRoundedKR-Medium.ttf"
+    ],
+    "2002B": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-KR-0.990.7z",
+     "ResourceHanRoundedKR-Medium.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-KR-0.990.7z",
+     "ResourceHanRoundedKR-Medium.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-KR-0.990.7z",
+     "ResourceHanRoundedKR-Medium.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ],
+    "skurri": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Medium.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 0.8969,
+     "big5": 0.5438,
+     "gb_1": 0.6501,
+     "gb": 0.5648,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  },
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ],
+    "bKAI00M": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ],
+    "bHEI00M": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ],
+    "bHEI01B": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ],
+    "ARKai_T": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-CN-0.990.7z",
+     "ResourceHanRoundedCN-Regular.ttf"
+    ],
+    "ARKai_C": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-CN-0.990.7z",
+     "ResourceHanRoundedCN-Regular.ttf"
+    ],
+    "ARHei": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-CN-0.990.7z",
+     "ResourceHanRoundedCN-Regular.ttf"
+    ],
+    "2002": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-KR-0.990.7z",
+     "ResourceHanRoundedKR-Regular.ttf"
+    ],
+    "2002B": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-KR-0.990.7z",
+     "ResourceHanRoundedKR-Regular.ttf"
+    ],
+    "K_Damage": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-KR-0.990.7z",
+     "ResourceHanRoundedKR-Regular.ttf"
+    ],
+    "K_Pagetext": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-KR-0.990.7z",
+     "ResourceHanRoundedKR-Regular.ttf"
+    ],
+    "FRIZQT__": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ],
+    "MORPHEUS": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ],
+    "skurri": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ],
+    "ARIALN": [
+     "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-TW-0.990.7z",
+     "ResourceHanRoundedTW-Regular.ttf"
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 0.8969,
+     "big5": 0.5438,
+     "gb_1": 0.6501,
+     "gb": 0.5648,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 0.7433,
+     "gb": 0.7194,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
+ },
+ "bubble-tea-rounded": {
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "ARKai_T": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "ARKai_C": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "ARHei": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "2002": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "2002B": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "K_Damage": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "K_Pagetext": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/bubble-tea-rounded-v1.000/BubbleTeaRounded-Regular.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 1.0,
+     "big5": 1.0,
+     "gb_1": 1.0,
+     "gb": 1.0,
+     "hangul": 1.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": []
+  }
  }
 }

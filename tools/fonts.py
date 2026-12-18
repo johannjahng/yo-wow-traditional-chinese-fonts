@@ -44,6 +44,10 @@ DISPLAY_URL = (
     "%E4%B8%AD%E6%96%87/%E7%8E%8B%E6%B1%89%E5%AE%97%E5%AD%97%E4%BD%93%E7%B3%BB%E5%88%97/"
     "%E7%8E%8B%E6%BC%A2%E5%AE%97%E4%B8%AD%E9%9A%B8%E6%9B%B8%E7%B9%81.ttf"
 )
+HEADING_URL = (
+    "https://raw.githubusercontent.com/google/fonts/78305a4ac01b4cf6b1ebb78624c3d557c7219924/ofl/germaniaone/"
+    "GermaniaOne-Regular.ttf"
+)
 BODY_URL = "https://github.com/johannjahng/chinese-font-boba-tea/releases/download/v1.001/BobaTea-Regular.ttf"
 MONO_URL = (
     "https://raw.githubusercontent.com/githubnext/monaspace/v1.400/fonts/Web%20Fonts/Static%20Web%20Fonts/"
@@ -351,9 +355,10 @@ def main() -> None:
         size = sum(p.stat().st_size for p in PREVIEW_DIR.glob("*.woff2"))
         print(f"{len(made)} preview fonts, {size // 1024} KiB")
 
-    # The display font for the site's headings and name: 王漢宗中隸書繁, with the characters the
-    # pages put in elements of the class "display". English letters and digits come first from
-    # Goodmountain, and Simplified characters it lacks from the system's clerical script, in the CSS.
+    # The display font for the site's headings, name and tagline: 王漢宗中隸書繁, with the characters
+    # the pages put in elements of the class "display". English letters and digits come first from
+    # Germania One in headings and Goodmountain in the site's name, its tagline and the page links, and
+    # Simplified characters it lacks from the system's clerical script, in the CSS.
     from yo_wow_fonts import site
 
     chars = site.build(CACHE / "site") + ascii_chars
@@ -372,6 +377,19 @@ def main() -> None:
     (fonts_dir / "display.txt").write_text("".join(sorted(set(chars))) + "\n", encoding="utf-8")
     lacks = "".join(sorted(set(chars) - set(have)))
     print(f"display font: {len(have)} characters, lacks {lacks or '-'}")
+
+    # The heading font: Germania One, with the headings' Latin letters, digits and punctuation;
+    # Chinese in them falls back to the display font, in the CSS.
+    src = fetch(HEADING_URL, "GermaniaOne-Regular.ttf")
+    make_preview(
+        src,
+        chars,
+        "heading",
+        f"Subset of {src.name} from {HEADING_URL}, made by tools/fonts.py and renamed as its license asks.",
+        fonts_dir / "heading.woff2",
+        "YoHeading",
+    )
+    print(f"heading font: {(fonts_dir / 'heading.woff2').stat().st_size // 1024} KiB")
 
     # The monospace font for commands and code: Monaspace Krypton, with Latin letters, digits and
     # punctuation. Chinese in the commands falls back to the page's body font, in the CSS.

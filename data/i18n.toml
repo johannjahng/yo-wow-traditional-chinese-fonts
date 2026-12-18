@@ -622,14 +622,19 @@ zh-CN = "网站使用的字体"
 en = "Fonts on this site"
 
 [credits_goodmountain]
-zh-TW = "英文標題使用 Hermann S Designs 的 Goodmountain，依它的授權原樣使用網頁字型檔。"
-zh-CN = "英文标题使用 Hermann S Designs 的 Goodmountain，依它的授权原样使用网页字体文件。"
-en = "English headings use Goodmountain by Hermann S Designs, its web font file unchanged, as its license allows."
+zh-TW = "網站名稱、名稱下的說明和頁首連結的英文使用 Hermann S Designs 的 Goodmountain，依它的授權原樣使用網頁字型檔。"
+zh-CN = "网站名称、名称下的说明和页首链接的英文使用 Hermann S Designs 的 Goodmountain，依它的授权原样使用网页字体文件。"
+en = "The site's name, its tagline and the page links at the top use Goodmountain by Hermann S Designs for English letters, its web font file unchanged, as its license allows."
+
+[credits_heading]
+zh-TW = "標題的英文與數字使用 John Vargas Beltrán 的 Germania One（SIL OFL 1.1）；網站用的是只含標題文字的子集，並依授權改名。"
+zh-CN = "标题的英文与数字使用 John Vargas Beltrán 的 Germania One（SIL OFL 1.1）；网站用的是只含标题文字的子集，并依授权改名。"
+en = "Headings use Germania One by John Vargas Beltrán (SIL OFL 1.1) for English letters and digits; the site uses a subset holding only the headings' characters, renamed as its license asks."
 
 [credits_display]
-zh-TW = "標題和網站名稱的英文與數字使用 Goodmountain，中文使用王漢宗中隸書繁，它是王漢宗教授以 GNU GPL 2.0（或更新版本）授權的自由字型；網站用的是只含標題文字的子集，並保留原本的著作權與授權資訊。它沒有的簡體字由電腦裡的隸書字型顯示。"
-zh-CN = "标题和网站名称的英文与数字使用 Goodmountain，中文使用王汉宗中隶书繁，它是王汉宗教授以 GNU GPL 2.0（或更新版本）授权的自由字体；网站用的是只含标题文字的子集，并保留原本的著作权与授权信息。它没有的简体字由电脑里的隶书字体显示。"
-en = "Headings and the site's name use Goodmountain for English letters and digits, and 王漢宗中隸書繁 (HanWang Zhong LiShu, clerical script) for Chinese, a free font by Prof. Wang Hann-Tzong under the GNU GPL 2.0 or later. The site uses a subset holding only the headings' characters, with its copyright and license notices kept. Simplified characters it lacks come from the computer's own clerical script font."
+zh-TW = "標題、網站名稱、說明和頁首連結的中文使用王漢宗中隸書繁，它是王漢宗教授以 GNU GPL 2.0（或更新版本）授權的自由字型；網站用的是只含標題文字的子集，並保留原本的著作權與授權資訊。它沒有的簡體字由電腦裡的隸書字型顯示。"
+zh-CN = "标题、网站名称、说明和页首链接的中文使用王汉宗中隶书繁，它是王汉宗教授以 GNU GPL 2.0（或更新版本）授权的自由字体；网站用的是只含标题文字的子集，并保留原本的著作权与授权信息。它没有的简体字由电脑里的隶书字体显示。"
+en = "Headings, the site's name, its tagline and the page links at the top use 王漢宗中隸書繁 (HanWang Zhong LiShu, clerical script) for Chinese, a free font by Prof. Wang Hann-Tzong under the GNU GPL 2.0 or later. The site uses a subset holding only the headings' characters, with its copyright and license notices kept. Simplified characters it lacks come from the computer's own clerical script font."
 
 [credits_original]
 zh-TW = "原始字型檔"

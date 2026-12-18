@@ -44,10 +44,7 @@ DISPLAY_URL = (
     "%E4%B8%AD%E6%96%87/%E7%8E%8B%E6%B1%89%E5%AE%97%E5%AD%97%E4%BD%93%E7%B3%BB%E5%88%97/"
     "%E7%8E%8B%E6%BC%A2%E5%AE%97%E4%B8%AD%E9%9A%B8%E6%9B%B8%E7%B9%81.ttf"
 )
-BODY_URL = (
-    "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts/releases/download/"
-    "boba-tea-v1.000/BobaTea-Regular.ttf"
-)
+BODY_URL = "https://github.com/johannjahng/chinese-font-boba-tea/releases/download/v1.001/BobaTea-Regular.ttf"
 MONO_URL = (
     "https://raw.githubusercontent.com/githubnext/monaspace/v1.400/fonts/Web%20Fonts/Static%20Web%20Fonts/"
     "Monaspace%20Krypton/MonaspaceKrypton-Regular.woff2"
@@ -390,8 +387,8 @@ def main() -> None:
     )
     print(f"mono font: {(fonts_dir / 'mono.woff2').stat().st_size // 1024} KiB")
 
-    # The body font: 珍奶圓體 (jf open huninn filled in from Resource Han Rounded, made by
-    # tools/bobatea.py), one subset per language with every character of its pages.
+    # The body font: 珍奶圓體 (jf open huninn filled in from Resource Han Rounded, from its own
+    # repository, chinese-font-boba-tea), one subset per language with every character of its pages.
     src = fetch(BODY_URL, "BobaTea-Regular.ttf")
     body_has = {chr(c) for c in font_cmap(src)}
     for folder, text in site.body_text(CACHE / "site").items():

@@ -19,14 +19,14 @@ GOODMOUNTAIN_URL = (
 )
 # Font names shown in their own fonts, from the fonts the site lists.
 SAMPLES = [
+    ("珍奶圓體", BODY_URL),
     ("源泉圓體", "https://raw.githubusercontent.com/ButTaiwan/gensen-font/v2.100/otf/TW/GenSenRounded2TW-M.otf"),
     ("霞鶩文楷", "https://github.com/lxgw/LxgwWenkaiTC/releases/download/v1.530/LXGWWenKaiTC-Medium.ttf"),
     ("源雲明體", "https://raw.githubusercontent.com/ButTaiwan/genwan-font/v2.100/otf/TW/GenWanMin2TW-M.otf"),
     ("台北黑體", "https://drive.usercontent.google.com/download?id=1eGAsTN1HBpJAkeVM57_C7ccp7hbgSz3_&export=download"),
-    ("源樣黑體", "https://raw.githubusercontent.com/ButTaiwan/genyog-font/v2.100/otf/TW/GenYoGothic2TW-M.otf"),
 ]
 NAMES = {
-    SAMPLES[3][1]: "TaipeiSansTCBeta-Regular.ttf",
+    SAMPLES[4][1]: "TaipeiSansTCBeta-Regular.ttf",
     DISPLAY_URL: "WangHanZongZhongLiShuFan.ttf",
 }
 W, H = 1200, 630

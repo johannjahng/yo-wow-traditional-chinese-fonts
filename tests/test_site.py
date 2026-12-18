@@ -68,5 +68,5 @@ def test_every_page_has_a_link_preview(built) -> None:
     assert (site.SITE / "static" / "og.jpg").exists()
     for page in pages(out):
         html = page.read_text(encoding="utf-8")
-        assert f'<meta property="og:image" content="{site.SITE_URL}static/og.jpg">' in html, page
+        assert f'<meta property="og:image" content="{site.SITE_URL}static/og.jpg?v=' in html, page
         assert '<meta name="twitter:card" content="summary_large_image">' in html, page

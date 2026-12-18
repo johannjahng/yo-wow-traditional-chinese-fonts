@@ -18,9 +18,9 @@ zh-CN = "一行命令，换掉魔兽世界的游戏字体"
 en = "Swap World of Warcraft's fonts with one line of PowerShell"
 
 [og_alt]
-zh-TW = "Yo 魔獸世界字型：一行指令，換掉魔獸世界的遊戲字型。下方列出源泉圓體、霞鶩文楷、源雲明體、台北黑體和源樣黑體。"
-zh-CN = "Yo 魔兽世界字体：一行命令，换掉魔兽世界的游戏字体。下方列出源泉圆体、霞鹜文楷、源云明体、台北黑体和源样黑体。"
-en = "Yo WoW Fonts: swap World of Warcraft's fonts with one line of PowerShell. Below are the names of five of its fonts, each in its own font."
+zh-TW = "Yo 魔獸世界字型：一行指令，換掉魔獸世界的遊戲字型。下方列出珍奶圓體、源泉圓體、霞鶩文楷、源雲明體和台北黑體，各用它自己的字型顯示。"
+zh-CN = "Yo 魔兽世界字体：一行命令，换掉魔兽世界的游戏字体。下方列出珍奶圆体、源泉圆体、霞鹜文楷、源云明体和台北黑体，各用它自己的字体显示。"
+en = "Yo WoW Fonts: swap World of Warcraft's fonts with one line of PowerShell. Below are the names of five of its fonts, Bubble Tea Rounded first, each in its own font."
 
 [nav_fonts]
 zh-TW = "字型"

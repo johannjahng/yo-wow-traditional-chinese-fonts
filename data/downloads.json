@@ -273,5 +273,10 @@
   "name": "NowarDINCursive-Bliz-400-1.000.7z",
   "size": 8672523,
   "sha256": "193536001FCC5517B00F8ACDB918D8B6D7123A23634F4797B4ABCCB411124A03"
+ },
+ "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf": {
+  "name": "jf-openhuninn-2.1.ttf",
+  "size": 4911464,
+  "sha256": "9D5BF4932D31FE94C18CD8CFDDC98BC1B14CE10F4E354C682179DB290A99C825"
  }
 }

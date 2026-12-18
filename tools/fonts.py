@@ -74,7 +74,8 @@ HANGUL = {c for c in codes("euc_kr", range(0xB0, 0xC9), list(range(0xA1, 0xFF)))
 ASCII = set(range(0x20, 0x7F))
 LATIN1 = set(range(0xC0, 0x100)) - {0xD7, 0xF7}
 CYRILLIC = set(range(0x410, 0x450)) | {0x401, 0x451}
-KANA = set(range(0x3041, 0x3097)) | set(range(0x30A1, 0x30FB)) | {0x30FC}
+# Hiragana and katakana, without the rarely used small ka and ke (U+3095, U+3096).
+KANA = set(range(0x3041, 0x3095)) | set(range(0x30A1, 0x30FB)) | {0x30FC}
 PUNCT = {ord(c) for c in "，。、：；！？「」（）《》…"}
 
 

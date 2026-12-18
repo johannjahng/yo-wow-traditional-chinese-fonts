@@ -514,3 +514,18 @@ files = [{ url = "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.
 [[family.weight]]
 name = "Regular"
 files = [{ url = "https://github.com/nowar-fonts/Nowar-DIN/releases/download/v1.000/NowarDINCursive-Bliz-400-1.000.7z", member = "Fonts/{name}.ttf", pack = true }]
+
+[[family]]
+id = "jf-open-huninn"
+group = "rounded"
+name = { en = "jf open huninn", zh-TW = "jf open 粉圓", zh-CN = "jf open 粉圆" }
+author = { en = "justfont", zh-TW = "justfont", zh-CN = "justfont" }
+source = "https://justfont.com/huninn/"
+sources = ["https://github.com/justfont/open-huninn-font"]
+license = "OFL-1.1"
+license_url = "https://github.com/justfont/open-huninn-font/blob/master/LICENSE"
+version = "2.1"
+
+[[family.weight]]
+name = "Regular"
+files = [{ url = "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf", for = ["tc", "sc", "ko", "latin", "cyr"] }]

@@ -49,8 +49,9 @@ mix, plus a FAQ and a licenses and credits page.
   directories. Change it upstream and update the pinned version instead.
 - Do not edit the files `tools/fonts.py` writes: `data/downloads.json`,
   `data/resolved.json`, `data/previews.json`, `site/static/preview/` and
-  `site/static/fonts/display.*`, `site/static/fonts/body-*` and
-  `site/static/fonts/mono.woff2`. Change its inputs and run it again.
+  `site/static/fonts/display.*`, `site/static/fonts/body-*`,
+  `site/static/fonts/heading.woff2` and `site/static/fonts/mono.woff2`. Change
+  its inputs and run it again.
 - Keep `site/static/fonts/Goodmountain-Regular.woff2` exactly as published, with
   its license next to it: the license forbids changing the file.
 

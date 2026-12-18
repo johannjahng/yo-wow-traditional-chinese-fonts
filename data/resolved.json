@@ -6589,5 +6589,130 @@
    },
    "missing": []
   }
+ },
+ "jf-open-huninn": {
+  "Regular": {
+   "targets": {
+    "blei00d": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ],
+    "bKAI00M": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ],
+    "arheiuhk_bd": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ],
+    "bHEI00M": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ],
+    "bHEI01B": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ],
+    "FRIZQT__": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ],
+    "MORPHEUS": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ],
+    "skurri": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ],
+    "FRIZQT___CYR": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ],
+    "MORPHEUS_CYR": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ],
+    "SKURRI_CYR": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ],
+    "ARIALN": [
+     "https://raw.githubusercontent.com/justfont/open-huninn-font/v2.1/font/jf-openhuninn-2.1.ttf",
+     ""
+    ]
+   },
+   "coverage": {
+    "tc": {
+     "big5_1": 0.9913,
+     "big5": 0.6341,
+     "gb_1": 0.7236,
+     "gb": 0.6907,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "sc": {
+     "big5_1": 0.9913,
+     "big5": 0.6341,
+     "gb_1": 0.7236,
+     "gb": 0.6907,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "ko": {
+     "big5_1": 0.9913,
+     "big5": 0.6341,
+     "gb_1": 0.7236,
+     "gb": 0.6907,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "latin": {
+     "big5_1": 0.9913,
+     "big5": 0.6341,
+     "gb_1": 0.7236,
+     "gb": 0.6907,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    },
+    "cyr": {
+     "big5_1": 0.9913,
+     "big5": 0.6341,
+     "gb_1": 0.7236,
+     "gb": 0.6907,
+     "hangul": 0.0,
+     "ascii": 1.0,
+     "latin1": 1.0,
+     "cyrillic": 1.0,
+     "kana": 1.0,
+     "punct": 1.0
+    }
+   },
+   "missing": [
+    "ARKai_T",
+    "ARKai_C",
+    "ARHei",
+    "2002",
+    "2002B",
+    "K_Damage",
+    "K_Pagetext"
+   ]
+  }
  }
 }

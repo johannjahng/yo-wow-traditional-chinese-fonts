@@ -1,4 +1,4 @@
-"""Build 珍奶圓體 (Boba Tea Rounded): jf open 粉圓 with the characters it lacks from 資源圓體.
+"""Build 珍奶圓體 (Boba Tea): jf open 粉圓 with the characters it lacks from 資源圓體.
 
     uv run --group fonts python tools/bobatea.py
 
@@ -10,7 +10,7 @@ font for Simplified characters, then its Korean font for Hangul. The filled glyp
 粉圓's units per em and moved to line up with its ideographs.
 
 Both fonts are under the SIL Open Font License 1.1, so the result is too, under a name that neither
-reserves. It writes .cache/build/BobaTeaRounded-Regular.ttf and its OFL.txt; publish them as a
+reserves. It writes .cache/build/BobaTea-Regular.ttf and its OFL.txt; publish them as a
 release of this repository, then point data/fonts.toml at the release.
 """
 
@@ -56,12 +56,12 @@ NAMES = {
     "'huninn'). Copyright 2010 MOTOYA CO.,LTD. (Kosugi Maru, Apache-2.0). Copyright 2011-2016 The Varela "
     "Round Project Authors. Copyright 2018-2022 Cyano Hao (Resource Han Rounded). Portions Copyright "
     "2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.",
-    1: "Boba Tea Rounded",
+    1: "Boba Tea",
     2: "Regular",
-    3: f"{VERSION};YOWF;BobaTeaRounded-Regular",
-    4: "Boba Tea Rounded Regular",
+    3: f"{VERSION};YOWF;BobaTea-Regular",
+    4: "Boba Tea Regular",
     5: f"Version {VERSION}",
-    6: "BobaTeaRounded-Regular",
+    6: "BobaTea-Regular",
     9: "justfont; Cyano Hao; merged by Johann",
     10: "jf open huninn with the characters it lacks from Resource Han Rounded Medium. "
     "https://github.com/johannjahng/yo-wow-traditional-chinese-fonts",
@@ -150,7 +150,7 @@ def main() -> None:
 
     out = CACHE / "build"
     out.mkdir(parents=True, exist_ok=True)
-    path = out / "BobaTeaRounded-Regular.ttf"
+    path = out / "BobaTea-Regular.ttf"
     base.save(path)
     # The OFL with every copyright the font carries, and the Apache License that the Kosugi Maru
     # parts of jf open huninn come under.

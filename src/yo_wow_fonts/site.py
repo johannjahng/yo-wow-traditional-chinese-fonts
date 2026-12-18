@@ -199,6 +199,8 @@ def build(out: pathlib.Path) -> str:
     assets = hashlib.sha1(b"".join(p.read_bytes() for p in sorted((SITE / "static").glob("[cj]s*/*.*")))).hexdigest()[
         :10
     ]
+    # The link preview image's address carries a hash of it too, so sites that cached it fetch it again.
+    og_version = hashlib.sha1((SITE / "static" / "og.jpg").read_bytes()).hexdigest()[:10]
     display = []
     for lang, folder in LANGS.items():
         t = strings(lang)
@@ -214,6 +216,7 @@ def build(out: pathlib.Path) -> str:
             "langs": LANGS,
             "v": assets,
             "site_url": SITE_URL,
+            "og_image": f"{SITE_URL}static/og.jpg?v={og_version}",
             "og_locale": OG_LOCALE[lang],
             "repo": REPO,
             "flavors": list(wow.FLAVORS),
@@ -246,6 +249,7 @@ def build(out: pathlib.Path) -> str:
         "root",
         root="",
         site_url=SITE_URL,
+        og_image=f"{SITE_URL}static/og.jpg?v={og_version}",
         og=strings("zh-TW"),
         langs=LANGS,
         names={lang: strings(lang)["lang_name"] for lang in LANGS},

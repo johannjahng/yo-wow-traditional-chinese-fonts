@@ -30,6 +30,17 @@ Which file each part of the game uses, per client language, comes from the
 game's interface code (Gethe/wow-ui-source) and decides the parts on the
 preview page: `SLOTS`, `SLOT_OF` and `PREVIEW_FILE` in `wow.py`.
 
+## 珍奶圓體, the Site's Own Font
+
+珍奶圓體 (Bubble Tea Rounded) is jf open 粉圓 with the characters it lacks
+(Simplified Chinese, rare Traditional Chinese and Korean) filled in from
+資源圓體 Medium. `tools/bubbletea.py` builds it into `.cache/build/` with its
+`OFL.txt` and the Apache License its Kosugi Maru parts come under. It is
+published as a release of this repository, such as `bubble-tea-rounded-v1.000`,
+which `data/fonts.toml` and the body font in `tools/fonts.py` download from. To
+update it, raise `VERSION` in the script, build it, publish a new release with
+the three files, and point both at the new release.
+
 ## Adding or Updating a Font
 
 1. Add the family to `data/fonts.toml`, or change its URLs. Pin each URL to a
